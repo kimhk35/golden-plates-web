@@ -328,3 +328,98 @@ body[data-screen=overland] :is(.masthead,.top-glow,.footer){display:none}
 .ow-profile .ow-crest{flex:none;display:grid;place-items:center;width:39px;aspect-ratio:1;background:radial-gradient(#486b69,#142f38);border:1px solid #ccaf75;outline:1px solid #b1985c72;outline-offset:-5px;border-radius:50%}
 .ow-profile .ow-crest svg{width:20px;height:20px;fill:#f4d49488}
 @media(max-width:740px),(max-height:565px){.ow-profile .ow-crest{width:31px}.ow-profile .ow-crest svg{width:16px;height:16px}}
+
+/* The relief shares the overland coordinates. Keep pins as focusable buttons. */
+.ow-regions{grid-template-columns:.7fr 1.03fr 1.18fr 1.1fr}
+.ow-map-stage{display:grid;gap:9px;width:100%;min-width:0}
+.ow-atlas-body .ow-map-stage .ow-chart{max-width:100%;max-height:55dvh;justify-self:center}
+.ow-map-stage .ow-chart>canvas[hidden]{display:none}
+.has-relief{isolation:isolate;overflow:hidden}
+.has-relief .relief-image{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;touch-action:none;cursor:grab}
+.has-relief .relief-image:active{cursor:grabbing}
+.has-relief .relief-image:focus-visible{outline:2px solid #ffe594;outline-offset:-3px}
+.chart-land.has-relief img{visibility:hidden}
+.has-relief .relief-compass{position:absolute;top:8px;right:8px;display:grid;justify-items:center;gap:1px;padding:4px 6px;border:1px solid #ffe4aa7a;border-radius:13px;color:#ffe4a1;background:#06141ec9;pointer-events:none;font:700 10px Georgia,serif}
+.relief-compass svg{fill:#efce85;stroke-width:1}
+.ow-pop .relief-tools,.gp-chart .relief-tools{display:flex;align-items:center;gap:5px;justify-content:center;flex-wrap:wrap}
+.gp-chart .relief-tools{margin-top:10px}
+.ow-pop .relief-tools button,.gp-chart .relief-tools button{display:grid;place-items:center;background:#162c3c;border:1px solid #c7ad727d;padding:0;color:#ffe6b3;border-radius:10px;max-width:54px;flex:1 1 0;min-width:34px;min-height:40px;cursor:pointer}
+.relief-tools button:is(:hover,:focus-visible){filter:brightness(1.45)}
+.relief-hint{font-size:12px;color:#dfd6bc;margin-right:auto}
+.ow-atlas-note{display:grid;gap:8px}
+.ow-atlas-note small{line-height:1.55}
+.ow-pop .ow-map-stage .ow-mapgem{width:9px;height:9px;filter:drop-shadow(0 1px 2px #372009)}
+.ow-map-stage .ow-pin{min-height:32px;width:32px;height:32px}
+.ow-map-stage .ow-pin b{width:26px;height:26px;font-size:14px}
+.ow-map-stage .ow-you{width:37px;height:37px}
+@media(max-width:720px){
+ .ow-regions .ow-region{min-width:0;min-height:42px;padding:3px 2px;font-size:12px;word-break:keep-all}
+ .ow-pop .ow-map-stage .ow-pin{min-height:27px;width:27px;height:27px}
+ .ow-pop .ow-map-stage .ow-pin b{width:23px;height:23px;font-size:13px}
+ .ow-pop .ow-map-stage .ow-pin span{display:none}
+ .ow-pop .ow-map-stage .ow-you{width:32px;height:32px}
+ .ow-pop .ow-map-stage .ow-mapgem{width:6px;height:6px}
+ .relief-hint{font-size:11px}
+}
+@media(max-width:375px),(min-width:720px) and (max-width:990px){.relief-hint{display:none}}
+.ow-arabia.ow-topography{margin-bottom:49px;container-type:inline-size;background:radial-gradient(ellipse at 50% 60%,#22566a,#0e2f3b 65%,#091e2d);box-shadow:inset 0 0 24px #00172399,0 0 0 1px #ac9565}
+.ow-topography>canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit;pointer-events:none}
+.ow-topography>svg,.ow-topography:before{display:none}
+.ow-topography .ow-suggested,.ow-topography .ow-scale{background:#0d2a37df;border-radius:5px;color:#fff3d3;font-size:11px;pointer-events:none;text-shadow:none;line-height:1.4}
+.ow-topography .ow-suggested{max-width:44%;text-align:center;text-wrap:balance}
+.ow-topography .ow-scale{left:4%;bottom:3%;text-align:center;border-color:#ffcf80;font-size:10px}
+.ow-topography .ow-terrain-nav{position:absolute;display:flex;align-items:center;gap:5px;inset:calc(100% + 8px) 0 auto 0}
+.ow-topography .ow-terrain-nav button{position:static;transform:none;min-height:38px;width:auto;min-width:38px;padding:4px 8px;color:#ffe9b2;background:#102932;border:1px solid #809d98;border-radius:8px;box-shadow:none;font-size:13px;font-weight:600;line-height:1.4;white-space:nowrap}
+.ow-terrain-nav button:first-child{margin-right:auto}
+.ow-topography .ow-terrain-nav button[disabled]{opacity:.5}
+.ow-topography .ow-terrain-nav button:enabled:hover{background:#25525a}
+.ow-topography .ow-terrain-nav button:focus-visible{outline:3px solid #ffcd72;outline-offset:1px}
+.ow-topography .ow-relief-status{position:absolute;overflow:hidden;width:1px;height:1px;clip-path:inset(50%)}
+.ow-topography .ow-route-lead{height:2px;background:#814127;border-block:1px solid #fff1cd;box-sizing:content-box;transform:translateY(-50%)}
+.ow-topography .ow-arabiansea,.ow-topography .ow-redsea{right:auto;bottom:auto;white-space:nowrap;transform:translate(-50%,-50%);letter-spacing:0;font-size:clamp(9px,2.45cqw,12px)}
+.ow-topography .ow-redsea{transform:translate(-50%,-50%) rotate(56deg)}
+.ow-topography button:nth-of-type(2) span{width:max-content;max-width:min(74px,23cqw);white-space:normal;text-align:center}
+.ow-topography button:nth-of-type(5) span{left:50%;transform:translate(-50%,-95%);width:max-content;max-width:24cqw;white-space:normal;text-align:center;word-break:keep-all}
+@container(max-width:680px){
+ .ow-topography>button:nth-of-type(3) span{top:60%}
+ .ow-topography>button:nth-of-type(2) span{top:100%;right:auto;transform:translateX(-50%);word-break:keep-all;text-wrap:balance}
+}
+@container(max-width:510px){
+ .ow-topography .ow-suggested{font-size:10px}
+ .ow-topography>button[data-testid]{width:28px;min-height:28px}
+ .ow-topography>button span{font-size:11px;padding:2px 4px}
+}
+.has-relief .relief-image canvas{width:100%;height:100%;display:block;pointer-events:none}
+.ow[data-page=map] .ow-land:empty{background:#173c46 url(../img/world-map.webp) center/cover}
+.ow-map-stage .ow-chart.has-relief{background:#1a5262}
+.ow-pop .ow-regions button{padding-inline:5px}
+.ow-map-stage [data-testid=world-exhibits]{order:2;background:linear-gradient(135deg,#284654,#133541);border-color:#e4bc76;color:#ffdf9c;font-weight:780}
+.ow-pop[data-kind=exhibits]{width:min(885px,96vw)}
+.ow[data-page=exhibits] .ow-land:empty{background:#173c46 url(../img/world-map.webp) center/cover}
+.cabinet{display:grid;grid-template-columns:1.22fr 1fr;gap:18px}
+.cabinet-frame{isolation:isolate;position:relative;border-radius:15px;overflow:hidden;min-height:240px;border:1px solid #aa8d54;background:radial-gradient(ellipse at 55% 39%,#526872 1%,#253c49 44%,#081826 92%)}
+.cabinet-stage,.cabinet-status{position:absolute;inset:0;display:grid;place-items:center}
+.cabinet-status{pointer-events:none;color:#ffdf9b}
+.cabinet-status[hidden],.cabinet-info button[hidden]{display:none}
+.cabinet-stage{cursor:grab;touch-action:none}
+.cabinet-stage:active{cursor:grabbing}
+.cabinet-stage canvas{display:block;width:100%;height:100%}
+.cabinet-frame>button{position:absolute;top:48%;transform:translateY(-50%);border-radius:50%;width:40px;min-height:40px;background:#091d28ba;color:#fce7af;font-size:24px}
+.cabinet-frame button:first-of-type{left:6px}
+.cabinet-frame button:last-of-type{right:6px}
+.cabinet-frame small{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);color:#e8dbbc;pointer-events:none}
+.cabinet-info{display:grid;align-content:center;gap:8px}
+.cabinet-info h3{font-size:22px;margin:0;color:#ffe3a5}
+.cabinet-info p{font-size:14px;line-height:1.6}
+.cabinet-info button{background:#1c3542;color:#f8ecd0;border-color:#5f747c;border-radius:9px;padding:6px 4px;font-weight:650;min-height:40px;font-size:14px}
+.cabinet-set{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:5px 0}
+.cabinet-set button[aria-pressed=true]{background:#2d5b63;color:#ffe19b;border-color:#f4c77e}
+.cabinet-info [data-testid=exhibit-walk]{color:#362210;background:#ffda8f}
+.cabinet-info [data-testid=exhibit-self]{background:none;border-color:#af9b71}
+@media(max-width:690px){
+ .cabinet{grid-template-columns:1fr;gap:10px}
+ .cabinet-frame{height:32dvh;min-height:194px}
+ .cabinet-info{gap:6px}
+ .cabinet-info h3{font-size:18px}
+ .cabinet-info p,.cabinet-set button{font-size:13px}
+}

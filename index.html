@@ -48,13 +48,13 @@
 </header>
 <main>
  <section class="world-shelf wrap" aria-labelledby="worldTitle">
-  <a class="world-callout" id="worldBanner" href="play/#world">
+  <a class="world-callout" id="worldBanner" href="play/#map">
    <img src="play/img/world-map.webp" alt="" width="2000" height="1280" loading="lazy" decoding="async">
    <div class="world-heading">
     <span class="world-kind"><svg aria-hidden="true"><use href="#compass"/></svg><span data-t="worldKind">자유 탐험 RPG</span></span>
     <h2 id="worldTitle" data-t="worldTitle">아홉 시대를 걷는 길</h2>
     <p data-t="worldIntro">마을마다 주민의 부탁을 들어주고 열네 갈래 길에 숨은 빛 조각을 찾아보세요.</p>
-    <span class="world-cta"><span data-t="worldStart">탐험 시작</span><svg aria-hidden="true"><use href="#left"/></svg></span>
+    <span class="world-cta"><span data-t="worldStart">3D 전체 지도 열기</span><svg aria-hidden="true"><use href="#left"/></svg></span>
    </div>
   </a>
  </section>
@@ -189,7 +189,7 @@
 const EN = {
   ship: 'Nephi’s ship in 3D', world: 'World map', worldKind: 'Open world RPG', worldTitle: 'A walk through nine eras',
   worldIntro: 'Help villagers along the way and find the shards of light hidden on all fourteen trails.',
-  worldStart: 'Start exploring',
+  worldStart: 'Open 3D map',
   lampKind: 'Original fiction', lampTitle: 'The Ninth Lamp', lampStart: 'Start the story',
   lampStories: '<b>9</b> stories', lampClues: '<b>27</b> clues', lampEndings: '<b>36</b> endings',
   watch: 'Watch 3D intro', filmTitle: 'Chronicles of the Golden Plates',
@@ -228,7 +228,8 @@ function setLang(l) {
   document.querySelectorAll('[data-t]').forEach((el) => { if (T[el.dataset.t] != null) el.innerHTML = T[el.dataset.t]; });
   document.documentElement.lang = l;
   document.getElementById('manual').href = l === 'en' ? 'manual/en.html' : 'manual/ko.html';
-  for (const id of ['worldLaunch','worldBanner']) document.getElementById(id).href = l === 'en' ? 'play/#world-en' : 'play/#world';
+  document.getElementById('worldBanner').href = l === 'en' ? 'play/#map-en' : 'play/#map';
+  document.getElementById('worldLaunch').href = l === 'en' ? 'play/#world-en' : 'play/#world';
   document.getElementById('shipLaunch').href = l === 'en' ? 'play/#ship-en' : 'play/#ship';
   document.getElementById('lampLaunch').href = l === 'en' ? 'play/#lantern-en' : 'play/#lantern';
   document.dispatchEvent(new Event('languagechange'));
