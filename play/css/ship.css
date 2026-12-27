@@ -33,7 +33,7 @@ body[data-screen=ship] :is(.masthead,.top-glow,.footer){display:none}
 #screen-ship button[data-testid=ship-retry]{margin-left:12px;padding:0 12px}
 .wake-name{text-shadow:0 2px 10px #0c1c2c,0 1px 2px #182530ab}
 .wake-name span{font-size:12px;letter-spacing:.24em;color:#ffe6a3;font-weight:800}
-#screen-ship .wake-name h1{font-family:'Noto Serif KR',Georgia,serif;letter-spacing:-.04em;font-size:clamp(23px,2.3vw,38px);font-weight:760;margin:1px 0 0;line-height:1.2;outline:none;color:#fff6de}
+#screen-ship .wake-name h1{font-family:var(--gp-serif);letter-spacing:-.04em;font-size:clamp(23px,2.3vw,38px);font-weight:760;margin:1px 0 0;line-height:1.2;outline:none;color:#fff6de}
 .wake-tools{position:absolute;top:45%;right:var(--g);transform:translateY(-50%);flex-direction:column;gap:8px}
 .wake-tools svg{height:21px;width:21px}
 .wake-log{position:absolute;left:50%;bottom:calc(var(--bottom) + 25px);transform:translateX(-50%);width:min(750px,94vw);
@@ -52,7 +52,7 @@ body[data-screen=ship] :is(.masthead,.top-glow,.footer){display:none}
  .wake-caption{flex-direction:column;gap:4px;padding:9px 4px 2px;font-size:14px;min-height:72px}
  .wake-caption a{font-size:13px}
  .wake-stops{gap:3px}
- #screen-ship .wake-stops button{font-size:13px;flex-direction:column;gap:2px;padding-inline:2px;white-space:nowrap}
+ #screen-ship .wake-stops button{font-size:13px;flex-direction:column;gap:2px;padding-inline:2px;white-space:normal;line-height:1.15;overflow-wrap:normal}
  .wake-stops small{font-size:11px}
  .wake-hint{font-size:12px;bottom:calc(var(--bottom) + 173px)}
  .wake-tools{right:9px;top:calc(var(--top) + 63px);transform:none;flex-direction:row;gap:6px}

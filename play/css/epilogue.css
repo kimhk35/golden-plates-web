@@ -25,7 +25,7 @@
 .film-note{display:block;color:#abbcce;text-align:center;margin:12px 0 0;font-size:12px;word-break:keep-all}
 .film-finale{text-align:center;gap:20px;padding-inline:24px}
 .film-star{font-size:42px;color:#eabe62}
-.film-finale h2{margin:0 0 10px;word-break:keep-all;font-family:'Noto Serif KR',Georgia,serif;font-size:clamp(22px,3vw,34px)}
+.film-finale h2{margin:0 0 10px;word-break:keep-all;font-family:var(--gp-serif);font-size:clamp(22px,3vw,34px)}
 .film-finale summary{cursor:pointer;font-size:14px;color:#cebd9f}
 .film-finale ul{margin-top:16px;max-height:25dvh}
 @media(max-width:760px){.film-chapters{gap:6px}.film-chapters button{font-size:12px;padding:0 10px}.film-text{min-height:160px}.film-tools button{padding:0 10px}}

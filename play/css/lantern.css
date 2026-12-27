@@ -20,7 +20,7 @@ body[data-screen=lantern] .masthead :is(.eyebrow,.tiny-status,.ghost-button){col
 body[data-screen=lantern] .brand-seal{height:38px;width:38px;font-size:21px;border-radius:50%;color:#ffdf9b}
 body[data-screen=lantern] .brand strong{font-size:17px}
 body[data-screen=lantern] .footer{border-color:#bedee129;color:#9ab3ba}
-#screen-lantern{--nl-gold:#ffd892;--nl-dim:#b4cace;--nl-edge:1px solid #b9dce82b;--nl-serif:Georgia,'Noto Serif KR','Batang',serif;--nl-green:#a0e9d8;--nl-fill:#192f3c;line-height:1.58;letter-spacing:-.012em;padding-top:0}
+#screen-lantern{--nl-gold:#ffd892;--nl-dim:#b4cace;--nl-edge:1px solid #b9dce82b;--nl-serif:Georgia,var(--gp-serif);--nl-green:#a0e9d8;--nl-fill:#192f3c;line-height:1.58;letter-spacing:-.012em;padding-top:0}
 :where(#screen-lantern) :where(h1,h2,p,ol){margin:0}
 :where(#screen-lantern) :where(button,summary){font:inherit;cursor:pointer;letter-spacing:inherit;border:0;background:none;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
 #screen-lantern :where(button,summary):focus-visible{outline:3px solid #92ecde;outline-offset:3px}
@@ -36,6 +36,7 @@ body[data-screen=lantern] .footer{border-color:#bedee129;color:#9ab3ba}
 .nl-count .nl-lamp{width:27px;height:27px}
 .nl-bar .gp-route-bar{margin:0 0 0 auto;width:auto}
 .nl-bar .gp-display button{padding:6px 13px;min-height:38px}
+.nl-bar .gp-display button:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){font-size:12px;letter-spacing:-.02em;padding-inline:4px}
 .nl-body{position:relative;display:grid;grid-template-columns:minmax(0,46fr) minmax(0,54fr);gap:clamp(14px,2.2vw,32px);align-items:start}
 .nl-stage,.nl-text{border-radius:21px;min-width:0;border:var(--nl-edge);background:linear-gradient(155deg,#112838,#0a1c29);box-shadow:0 18px 48px #03091135}
 .nl-stage{overflow:hidden;position:sticky;top:14px;border-color:#ebc47e70;background:linear-gradient(160deg,#192e37,#0a1a26 80%)}

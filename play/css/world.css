@@ -132,3 +132,5 @@
 .gp-assembly-flat span{padding:10px 14px;border:1px dashed #b49653;border-radius:15px}
 .gp-assembly-flat .installed{background:#223e4a;color:#ffefc5;border:1px solid #bf9948}
 .gp-assembly-count{position:absolute;inset:8px 8px auto auto;background:#091729db;color:#ffdd97;padding:7px 12px;border-radius:10px;font-size:13px;pointer-events:none}
+
+@media(max-width:700px){.gp-editor footer button:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){font-size:12px;padding-inline:8px}.gp-editor .gp-save:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){white-space:nowrap;flex:none}}

@@ -62,10 +62,11 @@ body[data-screen=title] .title-stage.foyer{
 .foyer-kicker::after{content:'';width:70px;height:1px;background:linear-gradient(90deg,#f5cd76aa,transparent)}
 .foyer-kicker .foyer-icon{fill:currentColor}
 .foyer-heading h1{
-  display:block;position:relative;margin:9px 0 8px;font:800 clamp(49px,5.2vw,79px)/1.18 'Noto Serif KR',Georgia,serif;
+  display:block;position:relative;margin:9px 0 8px;font:800 clamp(49px,5.2vw,79px)/1.18 var(--gp-serif);
   letter-spacing:-.065em;color:var(--ivory);text-wrap:balance;outline:none
 }
 .foyer-heading h1:lang(en){font-size:clamp(46px,4.6vw,69px);line-height:1.02;letter-spacing:-.042em}
+.foyer-heading h1:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){font-size:clamp(38px,3.7vw,58px);line-height:1.06;letter-spacing:-.03em}
 .foyer.crown h1{color:#ffdf90;text-shadow:0 5px 22px #c5862361}
 .foyer-heading p{font-size:clamp(15px,1.25vw,19px);margin:0;color:#ebe3d5;letter-spacing:-.015em}
 .foyer-content .foyer-start{
@@ -198,6 +199,7 @@ body[data-screen=title] .title-stage.foyer{
  .foyer-heading{margin:0 0 5px;text-shadow:0 2px 9px #031213b3}
  .foyer-heading h1{margin:4px 0;font-size:clamp(36px,10.1vw,52px)}
  .foyer-heading h1:lang(en){font-size:clamp(35px,8.8vw,47px)}
+ .foyer-heading h1:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){font-size:clamp(32px,8.4vw,44px)}
  .foyer-heading p{font-size:14px;color:#e6ebf3}
  .foyer-content .foyer-start{min-height:52px;font-size:17px;padding-inline:15px}
  .foyer-tools{gap:7px;margin-bottom:4px}
@@ -290,3 +292,17 @@ body[data-screen=title] .title-stage.foyer{
  .prefs-heading{padding-block:8px}
 }
 :root[data-contrast] :is(#settingsDialog,#helpDialog,.prefs-heading,.settings button){background:#000;color:#fff;border-color:#fff}
+
+/* 긴 말을 쓰는 언어: 탭은 글자 길이만큼, 긴 단추는 하이픈으로 */
+.foyer-tabs:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){display:flex;justify-content:space-between}
+.foyer-tabs button:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){flex:1 1 auto;padding-inline:4px;white-space:nowrap;font-size:13px}
+.foyer-link:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){hyphens:auto}
+@media(max-width:700px){
+ .foyer-tabs button:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){font-size:12px;letter-spacing:-.02em;gap:3px;padding-inline:2px}
+ .foyer-link:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){font-size:12px}
+}
+
+/* 휴대폰 대문: 글이 긴 언어는 저장 표시를 ✓ 만 남겨 빛 단계가 가려지지 않게 */
+@media(max-width:700px){
+ body[data-screen=title] .tiny-status:not(.failed):is(:lang(tl),:lang(ru),:lang(vi)):after{content:none}
+}
