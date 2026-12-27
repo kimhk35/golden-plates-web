@@ -28,14 +28,14 @@
  <div class="topline wrap">
   <a href="./" class="brand"><svg aria-hidden="true"><use href="#crest"/></svg><span data-t="title">금판의 연대기</span></a>
   <nav class="nav"><a href="#gallery" data-t="gallery">시대별 그림</a><a href="#about" data-t="about">게임 소개</a><a href="#download" data-t="get">앱 받기</a></nav>
-  <div class="lang" role="group" aria-label="언어 / Language"><button type="button" data-lang="ko" lang="ko">한국어</button><button type="button" data-lang="en" lang="en">EN</button></div>
+  <label class="lang"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3.5 3 3.5 16 0 19M12 2.5c-3.5 3-3.5 16 0 19"/></svg><select id="siteLang" aria-label="언어 / Language"><option value="ko" lang="ko">한국어</option><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="ja" lang="ja">日本語</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="tl" lang="tl">Tagalog</option><option value="ru" lang="ru">Русский</option><option value="vi" lang="vi">Tiếng Việt</option></select></label>
  </div>
  <div class="in wrap">
   <div class="kicker" data-t="kicker">CHRONICLES OF THE GOLDEN PLATES</div>
   <h1 data-t="title">금판의 연대기</h1>
   <p data-t="tagline">한 사람의 선택이 천 년의 기록을 엽니다.<br>나만의 캐릭터로 몰몬경의 아홉 시대를 탐험하세요.</p>
   <div class="actions">
-   <a class="btn" href="play/"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3v18l16-9Z"/></svg><span data-t="play">게임 시작</span></a>
+   <a class="btn" data-play href="play/"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3v18l16-9Z"/></svg><span data-t="play">게임 시작</span></a>
    <a class="btn" id="worldLaunch" href="play/#world"><svg aria-hidden="true"><use href="#compass"/></svg><span data-t="world">월드 탐험</span></a>
    <button type="button" class="btn ghost" id="inspect" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#cube"/></svg><span data-t="inspect">금판 3D 보기</span></button>
   </div>
@@ -121,14 +121,14 @@
       <a class="dlbtn" data-os="mac" href="https://github.com/kimhk35/golden-plates-download/releases/latest/download/GoldenPlates-macOS-AppleSilicon.dmg"><b>macOS</b><small data-t="dl.mac1">애플 실리콘(M1~) / 약 265MB</small></a>
       <a class="dlbtn" data-os="mac" href="https://github.com/kimhk35/golden-plates-download/releases/latest/download/GoldenPlates-macOS-Intel.dmg"><b>macOS</b><small data-t="dl.mac2">인텔 맥 / 약 265MB</small></a>
       <a class="dlbtn" data-os="android" href="https://github.com/kimhk35/golden-plates-download/releases/latest/download/GoldenPlates-Android.apk"><b>Android</b><small data-t="dl.apk">APK / 약 206MB</small></a>
-      <a class="dlbtn" href="play/"><b data-t="dl.web.t">웹에서 바로 하기</b><small data-t="dl.web">설치 없이 브라우저에서 / 휴대폰은 「홈 화면에 추가」</small></a>
-      <a class="dlbtn" href="manual/manual-ko.pdf" download><b>사용설명서 PDF</b><small data-t="dl.pdfko">한국어 / 28쪽</small></a>
-      <a class="dlbtn" href="manual/manual-en.pdf" download><b>User Guide PDF</b><small>English / 28 pages</small></a>
+      <a class="dlbtn" data-play href="play/"><b data-t="dl.web.t">웹에서 바로 하기</b><small data-t="dl.web">설치 없이 브라우저에서 / 휴대폰은 「홈 화면에 추가」</small></a>
+      <a class="dlbtn" id="ownPdf" href="manual/manual-ko.pdf" download><b><span data-t="h.manual">사용설명서</span> PDF</b><small data-t="dl.pdfko">한국어 / 31쪽</small></a>
+      <a class="dlbtn" id="enPdf" href="manual/manual-en.pdf" download><b>User Guide PDF</b><small>English / 32 pages</small></a>
     </div>
     <details class="dlhelp"><summary data-t="dl.help.t">설치할 때 경고가 나와요</summary><div data-t="dl.help">개인이 만든 무료 앱이라 회사 서명이 없어서 나오는 정상 안내예요.<br><b>Windows</b>: 「Windows의 PC 보호」 → <b>추가 정보 → 실행</b><br><b>macOS</b>: dmg를 열어 앱을 「응용 프로그램」으로 끌어 놓고, 처음엔 앱을 <b>오른쪽 클릭 → 열기</b><br><b>안드로이드</b>: 받은 APK를 누르고 「출처를 알 수 없는 앱 설치」를 <b>허용</b></div></details>
   </section>
 
-  <div class="cta"><a class="btn" href="play/" data-t="play">게임 시작</a></div>
+  <div class="cta"><a class="btn" data-play href="play/" data-t="play">게임 시작</a></div>
 </div></div></main>
 
 <footer data-t="footer">
@@ -148,7 +148,7 @@
   <div class="film-caption"><span id="filmCaption" aria-live="polite" aria-atomic="true"></span></div>
   <div class="film-foot">
    <small>Sentinel by <a href="https://www.scottbuckley.com.au/" target="_blank" rel="noopener">Scott Buckley</a> / <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></small>
-   <a href="play/" data-t="play">게임 시작</a>
+   <a data-play href="play/" data-t="play">게임 시작</a>
   </div>
  </div>
 </dialog>
@@ -186,7 +186,7 @@
  </div>
 </dialog>
 <script>
-// 첫 화면 영어판: 브라우저 언어가 한국어가 아니면 영어, 단추로 바꾸면 기억한다(이 기기에만)
+// 언어: 브라우저 언어를 따르고(10개 밖이면 영어), 고르면 기억한다(이 기기에만). 한국어는 이 문서, 영어는 아래 EN, 나머지는 i18n/<언어>.json
 const EN = {
   ship: 'Nephi’s ship in 3D', world: 'World map', worldKind: 'Open world RPG', worldTitle: 'A walk through nine eras',
   worldIntro: 'Help villagers along the way and find the shards of light hidden on all fourteen trails.',
@@ -218,33 +218,53 @@ const EN = {
   'h.apps': 'Get the app',
   apps: 'The apps contain the whole game and the user guide, and work without the internet. Free, with no ads or sign-in. ',
   'dl.win': 'Installer / about 261MB', 'dl.mac1': 'Apple silicon (M1+) / about 265MB', 'dl.mac2': 'Intel Mac / about 265MB', 'dl.apk': 'APK / about 206MB',
-  'dl.web.t': 'Play on the web', 'dl.web': 'No install, in your browser / on a phone use “Add to Home Screen”', 'dl.pdfko': 'Korean / 28 pages',
+  'dl.web.t': 'Play on the web', 'dl.web': 'No install, in your browser / on a phone use “Add to Home Screen”', 'dl.pdfko': 'Korean / 31 pages',
   'dl.help.t': 'I see a warning when installing',
   'dl.help': 'This is a free personal app without a company signature, so these notices are normal.<br><b>Windows</b>: “Windows protected your PC” → <b>More info → Run anyway</b><br><b>macOS</b>: open the dmg, drag the app to Applications, then the first time <b>right-click the app → Open</b><br><b>Android</b>: tap the downloaded APK and <b>allow</b> “install unknown apps”',
   footer: 'This game is a personal creation and is not an official production of The Church of Jesus Christ of Latter-day Saints. Scripture quotations follow the Church’s official editions (churchofjesuschrist.org). The pictures are AI-created artwork; Jesus Christ and God the Father are shown only as light.',
 };
 const KO = {};
 document.querySelectorAll('[data-t]').forEach((el) => { KO[el.dataset.t] = el.innerHTML; });
-function setLang(l) {
-  const T = l === 'en' ? EN : KO;
-  document.querySelectorAll('[data-t]').forEach((el) => { if (T[el.dataset.t] != null) el.innerHTML = T[el.dataset.t]; });
+const LANGS = ["ko","en","es","fr","de","ja","zh-Hant","tl","ru","vi"];
+const loaded = { ko: { page: KO }, en: { page: EN } };
+let wanted = '';
+async function setLang(l) {
+  wanted = l;
+  if (!loaded[l]) {
+    try { const r = await fetch('i18n/' + l + '.json'); if (!r.ok) throw 0; loaded[l] = await r.json(); } catch { l = 'en'; }
+  }
+  if (wanted !== l && l !== 'en') return; // 그사이 다른 언어를 골랐다
+  const T = loaded[l].page;
+  window.GP_SITE = loaded[l];
+  document.querySelectorAll('[data-t]').forEach((el) => { const v = T[el.dataset.t] ?? EN[el.dataset.t]; if (v != null) el.innerHTML = v; });
   document.documentElement.lang = l;
-  document.getElementById('manual').href = l === 'en' ? 'manual/en.html' : 'manual/ko.html';
-  document.getElementById('worldBanner').href = l === 'en' ? 'play/#map-en' : 'play/#map';
-  document.getElementById('worldLaunch').href = l === 'en' ? 'play/#world-en' : 'play/#world';
-  document.getElementById('shipLaunch').href = l === 'en' ? 'play/#ship-en' : 'play/#ship';
-  document.getElementById('lampLaunch').href = l === 'en' ? 'play/#lantern-en' : 'play/#lantern';
+  const $ = (id) => document.getElementById(id), tail = l === 'en' ? '-en' : '', q = l === 'ko' || l === 'en' ? '' : '?lang=' + l;
+  $('manual').href = 'manual/' + l + '.html';
+  $('ownPdf').href = 'manual/manual-' + l + '.pdf'; $('ownPdf').hidden = l === 'en';
+  for (const [id, to] of [['worldBanner', 'map'], ['worldLaunch', 'world'], ['shipLaunch', 'ship'], ['lampLaunch', 'lantern']]) $(id).href = 'play/' + q + '#' + to + tail;
+  document.querySelectorAll('[data-play]').forEach((a) => { a.href = 'play/?lang=' + l; });
   document.dispatchEvent(new Event('languagechange'));
-  document.title = l === 'en' ? EN.title : '금판의 연대기';
-  document.querySelectorAll('[data-lang]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  document.title = l === 'ko' ? '금판의 연대기' : (T.title ?? EN.title);
+  $('siteLang').value = l;
+}
+function guess() {
+  for (const x of navigator.languages?.length ? navigator.languages : [navigator.language || '']) {
+    const c = x.toLowerCase();
+    if (/^zh\b/.test(c)) return /hans|-cn|-sg/.test(c) ? 'en' : 'zh-Hant';
+    if (/^(fil|tl)\b/.test(c)) return 'tl';
+    const hit = LANGS.find((l) => c.split('-')[0] === l);
+    if (hit) return hit;
+  }
+  return 'en';
 }
 let saved = null;
 try { saved = localStorage.getItem('gp-site-lang'); } catch {}
-setLang((['ko','en'].includes(saved) && saved) || (/^ko\b/i.test(navigator.language || '') ? 'ko' : 'en'));
-document.querySelectorAll('[data-lang]').forEach((b) => b.addEventListener('click', () => {
-  setLang(b.dataset.lang);
-  try { localStorage.setItem('gp-site-lang', b.dataset.lang); } catch {}
-}));
+const asked = new URLSearchParams(location.search).get('lang');
+setLang([asked, saved].find((l) => LANGS.includes(l)) || guess());
+document.getElementById('siteLang').addEventListener('change', (e) => {
+  setLang(e.target.value);
+  try { localStorage.setItem('gp-site-lang', e.target.value); } catch {}
+});
 </script>
 <script>
 // 내 기기에 맞는 받기 단추를 강조

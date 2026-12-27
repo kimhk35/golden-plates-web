@@ -209,8 +209,9 @@ const eras = [
 ];
 const $ = id => document.getElementById(id);
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-const en = () => document.documentElement.lang === 'en';
-const local = (ko, english) => en() ? english : ko;
+const lang = () => document.documentElement.lang;
+const local = (ko, english) => lang() === 'ko' ? ko : (window.GP_SITE?.words?.[english] ?? english);
+const languages = Object.fromEntries([...document.querySelectorAll('#siteLang option')].map(o => [o.value, o.textContent]));
 const pad = n => String(n).padStart(2, '0');
 const file = (id, thumb=false) => 'play/img/scenes' + (thumb ? '-s/' : '/') + id + '.webp';
 const rail = $('rail'), art = $('art'), exhibit = $('exhibit');
@@ -287,7 +288,7 @@ function select(i) {
   const [pic,ko,english]=entry.scenes[part];
   const title=local(ko,english);
   zoom(false);
-  $('period').textContent=local('제'+(era+1)+'시대','Era '+(era+1))+'  /  '+local(...entry.name);
+  $('period').textContent=(window.GP_SITE?.eras?.[era] ?? local('제'+(era+1)+'시대','Era '+(era+1)))+'  /  '+local(...entry.name);
   $('artTitle').textContent=title;
   $('pageIndex').textContent=pad(index+1)+' / 27';
   const painting=$('painting');
@@ -433,7 +434,7 @@ function openFilm(lang) {
   const track=activeTrack=document.createElement('track');
   track.kind='captions';
   track.srclang=lang;
-  track.label=lang==='ko'?'한국어':'English';
+  track.label=languages[lang];
   track.src='play/video/intro-'+lang+'.vtt';
   track.onload=()=>{
     if(activeTrack!==track)return;
@@ -450,7 +451,7 @@ function openFilm(lang) {
   // Some browsers require a second tap for links opened from another app.
   film.play().catch(()=>{ if(cinema.open&&activeTrack===track)film.focus({preventScroll:true}); });
 }
-$('watch').onclick=()=>openFilm(local('ko','en'));
+$('watch').onclick=()=>openFilm(lang());
 cinema.addEventListener('close',()=>{
   // A queued close event can arrive after the next language link has already opened.
   if(cinema.open)return;
@@ -509,8 +510,8 @@ exhibit.addEventListener('close',()=>model?.stop());
 // Shareable entries open in place and keep the original URL after closing.
 const entry=location.hash.match(/^#era-([1-9])$/);
 function filmEntry(){
-  const route=location.hash.match(/^#intro(?:-(ko|en))?$/);
-  if(route)openFilm(route[1]||local('ko','en'));
+  const route=location.hash.match(/^#intro(?:-(ko|en|es|fr|de|ja|zh-Hant|tl|ru|vi))?$/);
+  if(route)openFilm(route[1]||lang());
   else if(cinema.open)cinema.close();
 }
 filmEntry();

@@ -251,14 +251,14 @@ body[data-screen=title] .title-stage.foyer{
 }
 
 /* Settings and help keep their close button in view while scrolling. */
-#settingsDialog,#helpDialog{
+#settingsDialog,#helpDialog,.fix-note{
   --pad:clamp(15px,3vw,25px);color:#fff4de;background:linear-gradient(145deg,#162d41,#09192a 55%);
   width:min(740px,calc(100vw - 24px));max-width:none;max-height:92vh;max-height:92dvh;
   padding:0 var(--pad) var(--pad);border:1px solid #e5c3818c;border-radius:19px;
   box-shadow:0 25px 90px #010711a6;overscroll-behavior:contain;scroll-padding-top:78px;color-scheme:dark;
 }
 #helpDialog{width:min(480px,calc(100vw - 24px))}
-#settingsDialog::backdrop,#helpDialog::backdrop{background:#020913b8;backdrop-filter:blur(5px)}
+#settingsDialog::backdrop,#helpDialog::backdrop,.fix-note::backdrop{background:#020913b8;backdrop-filter:blur(5px)}
 .prefs-heading{
   position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;
   margin-inline:calc(-1 * var(--pad));padding:12px var(--pad);background:#112538;border-bottom:1px solid #e9c18d42
@@ -291,7 +291,7 @@ body[data-screen=title] .title-stage.foyer{
  .settings-actions{grid-template-columns:1fr;gap:15px}
  .prefs-heading{padding-block:8px}
 }
-:root[data-contrast] :is(#settingsDialog,#helpDialog,.prefs-heading,.settings button){background:#000;color:#fff;border-color:#fff}
+:root[data-contrast] :is(#settingsDialog,#helpDialog,.fix-note,.prefs-heading,.settings button){background:#000;color:#fff;border-color:#fff}
 
 /* 긴 말을 쓰는 언어: 탭은 글자 길이만큼, 긴 단추는 하이픈으로 */
 .foyer-tabs:is(:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(ru),:lang(vi)){display:flex;justify-content:space-between}
@@ -306,3 +306,16 @@ body[data-screen=title] .title-stage.foyer{
 @media(max-width:700px){
  body[data-screen=title] .tiny-status:not(.failed):is(:lang(tl),:lang(ru),:lang(vi)):after{content:none}
 }
+
+/* 말씀을 두 언어로 · 어색한 번역 알려 주기 */
+.settings-second{display:grid;gap:5px;margin-top:8px;font-size:15px}
+.settings-second select,.fix-note select,.fix-note textarea{width:100%;min-height:46px;padding:9px 12px;border:1px solid #ffffff3d;border-radius:9px;background:#10222e;color:#f8efdd;font:inherit;font-size:16px}
+.settings-second option,.fix-note option{background:#10222e;color:#f8efdd}
+.second-verse{max-width:760px;margin:10px auto;padding:13px 18px;border-top:1px solid #d9b56c;font-size:clamp(17px,2vw,20px);line-height:1.7;text-align:center}
+.second-verse p{margin:0}.second-verse cite{font-size:15px;font-style:normal;opacity:.8}
+.settings.fix-note{width:min(560px,calc(100vw - 24px))}.fix-note label{display:block;margin:14px 0 5px}.fix-note .fix-now{margin:8px 0;padding:10px 13px;border-radius:9px;background:#0c1a24;white-space:pre-wrap;max-height:22vh;overflow:auto}
+.fix-note .fix-hint{font-size:15px;opacity:.85}.fix-note .fix-msg:empty{display:none}
+.second-verse:lang(ko){font-family:'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif}
+.second-verse:is(:lang(en),:lang(es),:lang(fr),:lang(de),:lang(tl),:lang(fil),:lang(ru),:lang(vi)){font-family:'Segoe UI',Roboto,'Noto Sans',system-ui,sans-serif}
+.second-verse:lang(ja){font-family:'Hiragino Sans','Yu Gothic UI','Meiryo','Noto Sans JP',sans-serif}
+.second-verse:lang(zh){font-family:'PingFang TC','Microsoft JhengHei UI','Microsoft JhengHei','Noto Sans TC',sans-serif}

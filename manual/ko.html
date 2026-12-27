@@ -5,6 +5,11 @@
 :root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2117;--sub:#7a6a55;--gold:#a8741a;--line:#e3d6bf}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all}
+:root:lang(ja) {--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; --sans:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif}
+:root:lang(zh) {--serif:"Songti TC","Noto Serif TC","PMingLiU",serif; --sans:"PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:root:is(:lang(tl),:lang(ru),:lang(vi)) {--serif:"Noto Serif",Cambria,"Palatino Linotype","Times New Roman",serif; --sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+:root:not(:lang(ko)) body {font-family:var(--sans,"Noto Sans KR",system-ui,sans-serif)}
+:root:is(:lang(ja),:lang(zh)) body {word-break:normal;word-break:auto-phrase;line-break:strict}
 .wrap{display:grid;grid-template-columns:230px 1fr;gap:0;max-width:1180px;margin:0 auto}
 nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:20px 14px;border-right:1px solid var(--line);background:#f3ead8}
 nav b{display:block;color:var(--gold);margin-bottom:6px}nav ol{padding-left:1.1em;margin:0}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
@@ -38,7 +43,7 @@ main{padding:20px 28px 60px;min-width:0}
 <div class="wrap">
 <nav><b>차례</b><ol><li><a href="#start">1. 시작하기</a></li><li><a href="#title">2. 대문 둘러보기</a></li><li><a href="#adventure">3. 모험</a></li><li><a href="#word">4. 말씀 놀이</a></li><li><a href="#together">5. 함께</a></li><li><a href="#collection">6. 보관함</a></li><li><a href="#life">7. 나의 다짐과 주간 리포트</a></li><li><a href="#settings">8. 설정</a></li><li><a href="#teach">9. 선생님·부모님 활용</a></li><li><a href="#faq">10. 자주 묻는 질문</a></li></ol><button class="pr" type="button" onclick="window.print()" data-testid="manual-print">🖨 PDF로 저장 · 인쇄</button></nav>
 <main>
-<div class="cover"><img src="../img/icon-192.png" alt=""><h1>금판의 연대기 사용설명서</h1><p>몰몬경 아홉 시대를 여행하는 가족 모험 게임</p><p>1.1 판 · 2026년 11월</p><p>https://plates.mathmckay.kr</p></div>
+<div class="cover"><img src="../img/icon-192.png" alt=""><h1>금판의 연대기 사용설명서</h1><p>몰몬경 아홉 시대를 여행하는 가족 모험 게임</p><p>1.2 판 · 2026년 12월</p><p>https://plates.mathmckay.kr</p></div>
 <div class="toc-print"><h2>차례</h2><ol><li>시작하기</li><li>대문 둘러보기</li><li>모험</li><li>말씀 놀이</li><li>함께</li><li>보관함</li><li>나의 다짐과 주간 리포트</li><li>설정</li><li>선생님·부모님 활용</li><li>자주 묻는 질문</li></ol></div>
 
 <section class="ch" id="start"><h2><span>1</span>시작하기</h2>
@@ -49,12 +54,12 @@ main{padding:20px 28px 60px;min-width:0}
 
 </div><div class="sec"><h3>언어 고르기</h3>
 
-<figure class="shot"><img src="img/ko/language.webp" alt="" loading="lazy"><b class="mk" style="left:11.23%;top:32.06%">1</b></figure>
-<ol class="steps"><li><b class="n">①</b>한국어 또는 English를 눌러요. 나중에 설정에서 바꿀 수 있어요.</li></ol>
+<figure class="shot"><img src="img/ko/language.webp" alt="" loading="lazy"><b class="mk" style="left:10.65%;top:42.61%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>10개 언어 가운데 하나를 눌러요. 나중에 설정에서 바꿀 수 있어요.</li></ol>
 
 </div><div class="sec"><h3>누가 할지와 난이도</h3>
 
-<figure class="shot"><img src="img/ko/age.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:36.50%">1</b><b class="mk" style="left:31.04%;top:59.45%">2</b></figure>
+<figure class="shot"><img src="img/ko/age.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:48.88%">1</b><b class="mk" style="left:31.04%;top:77.65%">2</b></figure>
 <ol class="steps"><li><b class="n">①</b>어린이·청소년·성인 중에서 골라요. 어린이는 글이 쉬워지고, 놀이가 너그러워지며, 시간을 재지 않아요.</li><li><b class="n">②</b>난이도(쉬움·보통·어려움)를 골라요. 보통·어려움에서 받은 별은 빛이 더 많이 쌓여요.</li></ol>
 
 </div><div class="sec"><h3>가족 프로필</h3>
@@ -67,7 +72,7 @@ main{padding:20px 28px 60px;min-width:0}
 <section class="ch" id="title"><h2><span>2</span>대문 둘러보기</h2>
 <div class="sec"><h3>대문</h3>
 
-<figure class="shot"><img src="img/ko/title.webp" alt="" loading="lazy"><b class="mk" style="left:11.63%;top:73.61%">1</b><b class="mk" style="left:23.41%;top:58.81%">2</b><b class="mk" style="left:28.87%;top:84.11%">3</b><b class="mk" style="left:28.87%;top:94.17%">4</b><b class="mk" style="left:11.64%;top:17.50%">5</b><b class="mk" style="left:94.59%;top:5.50%">6</b><b class="mk" style="left:90.12%;top:5.50%">7</b></figure>
+<figure class="shot"><img src="img/ko/title.webp" alt="" loading="lazy"><b class="mk" style="left:36.49%;top:52.88%">1</b><b class="mk" style="left:26.30%;top:95.63%">2</b><b class="mk" style="left:22.48%;top:83.07%">3</b><b class="mk" style="left:31.79%;top:83.07%">4</b><b class="mk" style="left:11.99%;top:4.88%">5</b><b class="mk" style="left:92.71%;top:5.00%">6</b><b class="mk" style="left:86.52%;top:5.00%">7</b></figure>
 <ol class="steps"><li><b class="n">①</b>「모험 시작」 — 시대를 골라 임무를 해요(3장).</li><li><b class="n">②</b>「오늘 할 일」 — 이어서 할 임무·오늘의 말씀·오늘 읽을 장. 누르면 바로 그곳으로 가고, 한 것은 ✓로 바뀌어요.</li><li><b class="n">③</b>「말씀」 — 경전 놀이 모음(4장).</li><li><b class="n">④</b>「함께」 — 여럿이 하는 놀이(5장).</li><li><b class="n">⑤</b>지금 하는 사람(가족 프로필). 누르면 「누가 할까요?」</li><li><b class="n">⑥</b>설정(8장).</li><li><b class="n">⑦</b>❓ — 지금 화면 도움말. 어느 화면에서든 눌러 보세요.</li></ol>
 
 </div><div class="sec"><h3>빛 레벨</h3>
@@ -85,12 +90,12 @@ main{padding:20px 28px 60px;min-width:0}
 <section class="ch" id="adventure"><h2><span>3</span>모험</h2>
 <div class="sec"><h3>시대 고르기</h3>
 
-<figure class="shot"><img src="img/ko/era.webp" alt="" loading="lazy"><b class="mk" style="left:13.48%;top:51.69%">1</b><b class="mk" style="left:20.54%;top:27.56%">2</b><b class="mk" style="left:14.38%;top:27.56%">3</b><b class="mk" style="left:26.70%;top:27.56%">4</b></figure>
+<figure class="shot"><img src="img/ko/era.webp" alt="" loading="lazy"><b class="mk" style="left:13.54%;top:122.69%">1</b><b class="mk" style="left:19.91%;top:25.75%">2</b><b class="mk" style="left:14.07%;top:25.75%">3</b><b class="mk" style="left:25.76%;top:25.75%">4</b></figure>
 <ol class="steps"><li><b class="n">①</b>지도나 아래 목록에서 시대를 눌러요. 아홉 시대 모두 언제든 고를 수 있고, 마지막 임무 「기록을 묻다」는 여덟 시대를 다 마치면 열려요.</li><li><b class="n">②</b>읽기 계획 — 몰몬경 읽은 장 표시(4장).</li><li><b class="n">③</b>보관함 — 모은 것들(6장).</li><li><b class="n">④</b>안내서 — 선생님·부모님용 시대별 한 쪽 안내(9장).</li></ol>
 
 </div><div class="sec"><h3>인물 고르기</h3>
 <p>함께 모험할 경전 인물이나 게임 속 인물을 골라요. 악역은 고를 수 없고, 돌이킨 인물은 고를 수 있어요. 인물마다 레벨이 따로 올라요.</p>
-<figure class="shot"><img src="img/ko/hero.webp" alt="" loading="lazy"><b class="mk" style="left:37.08%;top:44.21%">1</b><b class="mk" style="left:87.96%;top:96.14%">2</b></figure>
+<figure class="shot"><img src="img/ko/hero.webp" alt="" loading="lazy"><b class="mk" style="left:72.18%;top:53.20%">1</b><b class="mk" style="left:18.61%;top:108.94%">2</b></figure>
 <ol class="steps"><li><b class="n">①</b>인물 카드를 누르면 아래에 소개와 경전 출처가 나와요.</li><li><b class="n">②</b>「모험 시작」으로 그 시대 임무 목록으로 가요.</li></ol>
 
 </div><div class="sec"><h3>인물의 재능과 믿음</h3>
@@ -105,17 +110,17 @@ main{padding:20px 28px 60px;min-width:0}
 
 </div><div class="sec"><h3>임무 목록</h3>
 <p>네 임무를 다 마치면 5번째 카드 「✨ 숨은 이야기」가 열려요. 잘 알려지지 않은 경전 이야기와 새 놀이(성전 짓기·밤이 없는 밤 등)가 있어요.</p>
-<figure class="shot"><img src="img/ko/adventure.webp" alt="" loading="lazy"><b class="mk" style="left:54.15%;top:84.56%">1</b><b class="mk" style="left:8.37%;top:79.81%">2</b></figure>
+<figure class="shot"><img src="img/ko/adventure.webp" alt="" loading="lazy"><b class="mk" style="left:61.37%;top:144.37%">1</b><b class="mk" style="left:8.41%;top:131.65%">2</b></figure>
 <ol class="steps"><li><b class="n">①</b>시대마다 임무 4개를 차례로 해요. 앞 임무를 마치면 다음이 열려요.</li><li><b class="n">②</b>별(최대 ★★★)과 ⏱ 최고 기록이 카드에 남아요. 다시 하면 더 좋은 기록만 남아요.</li></ol>
 
 </div><div class="sec"><h3>이야기와 대사</h3>
 
-<figure class="shot"><img src="img/ko/talk.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:87.76%">1</b><b class="mk" style="left:83.98%;top:92.87%">2</b></figure>
+<figure class="shot"><img src="img/ko/talk.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:94.79%">2</b></figure>
 <ol class="steps"><li><b class="n">①</b>말하는 사람의 이름. 경전 인물의 말은 경전 본문이거나 「풀어 씀」이라고 적은 것이고, 괄호 속에 출처가 있어요.</li><li><b class="n">②</b>▸ 또는 화면을 누르면 다음 줄. 키보드는 스페이스·엔터.</li></ol>
 
 </div><div class="sec"><h3>둘러보기</h3>
 
-<figure class="shot"><img src="img/ko/explore.webp" alt="" loading="lazy"><b class="mk" style="left:47.71%;top:70.50%">1</b></figure>
+<figure class="shot"><img src="img/ko/explore.webp" alt="" loading="lazy"><b class="mk" style="left:28.18%;top:50.35%">1</b></figure>
 <ol class="steps"><li><b class="n">①</b>반짝이는 곳을 눌러 물건을 모으거나 사람을 만나요. 어려움에서는 이름표가 숨어 있어요.</li></ol>
 
 </div><div class="sec"><h3>놀이 열여덟 가지</h3>
@@ -125,7 +130,7 @@ main{padding:20px 28px 60px;min-width:0}
 <ul class="list"><li>거룻배 짓기 — 부품을 순서대로</li><li>숨은 그림 — 장면 속에 숨은 것 찾기</li><li>항해·타이밍 — 큰 파도가 오면 덮개 닫기(스페이스도 돼요)</li><li>몰래 지나가기 — 보초가 보지 않을 때 움직이기</li><li>말씀 잇기 — 구절 조각을 차례대로</li><li>리아호나 — 바늘이 가리키는 길 고르기, 불평 대신 신앙</li><li>성전 짓기 — 설계도대로 아래 줄부터</li><li>밤이 없는 밤 — 하늘의 표적을 누르고 구름은 그대로</li><li>양 떼 모으기 — 바깥쪽으로 돌아가 양을 가운데로(어린이는 양을 누르기)</li><li>장막 돌리기 — 장막 문이 모두 성전을 보게</li><li>단서 잇기 — 단서와 그것이 알려 주는 것 잇기</li><li>근거 카드 토론 — 상대의 말에 꼭 맞는 경전 카드 내기</li><li>요새 쌓기 — 하루 일손을 나누어 세 성벽을 고르게</li><li>어둠 속 소리 길 — 부르는 소리가 나는 쪽으로(이어폰이 있으면 더 좋아요)</li><li>나눔 마을 — 넉넉한 집의 것을 모자란 집과 나누기</li><li>기억 판 — 글을 기억해 차례대로 새기거나 쓰기(앰마론의 부탁, 자유의 기치)</li><li>쇠막대 붙들기 — 단추를 꼭 누르고 나무까지(누르고 있기 힘들면 한 번 눌러 붙들기)</li><li>퀴즈와 선택 — 정답 보기의 출처는 정답을 공개할 때 나와요</li></ul>
 </div><div class="sec"><h3>임무 완료</h3>
 <p>임무를 도중에 그만두면 끝낸 단계까지 남아요. 대문이나 모험 화면의 「이어 하기」로 그 자리에서 이어 하고, 실수와 시간도 이어져요. 하던 놀이 하나는 다시 시작해요. 난이도·나이·인물을 바꾸면 처음부터 해요. 어려움 난이도에서는 실수가 3번 쌓이면 임무를 처음부터 다시 해요. 처음 마친 임무 뒤에는 역사 장면(그림 + 해설 목소리)이 한 번 나오고, 보관함에서 다시 볼 수 있어요.</p>
-<figure class="shot"><img src="img/ko/result.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:20.44%">1</b><b class="mk" style="left:50.00%;top:63.32%">2</b><b class="mk" style="left:53.20%;top:85.81%">3</b></figure>
+<figure class="shot"><img src="img/ko/result.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:13.50%">1</b><b class="mk" style="left:50.00%;top:56.37%">2</b><b class="mk" style="left:53.20%;top:94.00%">3</b></figure>
 <ol class="steps"><li><b class="n">①</b>별: 실수와 도움이 적을수록 많아요(보통·어려움은 실수·도움 없이 ★★★).</li><li><b class="n">②</b>가정의 밤 이야기 카드 — 함께 이야기할 질문과 이번 주 해 볼 일. 「나의 다짐에 담기」로 담아 둘 수 있어요(7장).</li><li><b class="n">③</b>다음 임무로 바로 가요.</li></ol>
 
 </div>
@@ -138,7 +143,7 @@ main{padding:20px 28px 60px;min-width:0}
 
 </div><div class="sec"><h3>말씀 외우기</h3>
 
-<figure class="shot"><img src="img/ko/memorize.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:36.68%">1</b><b class="mk" style="left:33.69%;top:51.23%">2</b></figure>
+<figure class="shot"><img src="img/ko/memorize.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:36.68%">1</b><b class="mk" style="left:33.11%;top:55.23%">2</b></figure>
 <ol class="steps"><li><b class="n">①</b>핵심 말씀 12구절. 1단계는 몇 낱말, 2단계는 절반, 3단계는 첫 글자만 보여요.</li><li><b class="n">②</b>아래 낱말 조각을 빈칸 차례대로 눌러요. 세 단계를 마치면 ●●●.</li></ol>
 
 </div><div class="sec"><h3>말씀 필사</h3>
@@ -148,7 +153,7 @@ main{padding:20px 28px 60px;min-width:0}
 
 </div><div class="sec"><h3>몰몬경 책 순서 놀이</h3>
 
-<figure class="shot"><img src="img/ko/shelf.webp" alt="" loading="lazy"><b class="mk" style="left:22.66%;top:42.50%">1</b><b class="mk" style="left:30.50%;top:60.38%">2</b></figure>
+<figure class="shot"><img src="img/ko/shelf.webp" alt="" loading="lazy"><b class="mk" style="left:26.56%;top:42.50%">1</b><b class="mk" style="left:31.93%;top:60.38%">2</b></figure>
 <ol class="steps"><li><b class="n">①</b>책꽂이의 빈칸. 1단계 3권 → 2단계 7권 → 3단계 15권 모두.</li><li><b class="n">②</b>아래에서 책을 고른 뒤 알맞은 빈칸을 눌러요. 3단계를 마치면 배지 「책꽂이 정리왕」.</li></ol>
 
 </div><div class="sec"><h3>몰몬경 읽기 계획</h3>
@@ -176,7 +181,7 @@ main{padding:20px 28px 60px;min-width:0}
 
 </div><div class="sec"><h3>가족 퀴즈쇼</h3>
 <p>TV·프로젝터·태블릿 한 화면에 문제를 크게 띄우고 2~4팀이 겨뤄요. 문제 범위는 모든 시대나 한 시대.</p>
-<figure class="shot"><img src="img/ko/quizshow.webp" alt="" loading="lazy"><b class="mk" style="left:38.21%;top:30.98%">1</b><b class="mk" style="left:50.00%;top:53.70%">2</b><b class="mk" style="left:61.05%;top:85.94%">3</b></figure>
+<figure class="shot"><img src="img/ko/quizshow.webp" alt="" loading="lazy"><b class="mk" style="left:38.21%;top:30.98%">1</b><b class="mk" style="left:50.00%;top:63.25%">2</b><b class="mk" style="left:61.05%;top:85.94%">3</b></figure>
 <ol class="steps"><li><b class="n">①</b>팀 점수.</li><li><b class="n">②</b>진행자가 「정답 보기」를 누르면 정답과 출처가 나와요. 맞힌 팀을 눌러 점수를 줘요(여러 팀도 돼요).</li><li><b class="n">③</b>다음 문제. 끝나면 등수가 나와요.</li></ol>
 
 </div><div class="sec"><h3>장면 꾸미기</h3>
@@ -186,7 +191,7 @@ main{padding:20px 28px 60px;min-width:0}
 
 </div><div class="sec"><h3>🌙 잠자리 이야기</h3>
 <p>놀이 없이 시대 이야기를 그림과 목소리로 차례로 들려줘요. 끝까지 들은 시대에는 🌙가 남아요.</p>
-<figure class="shot"><img src="img/ko/bedtime.webp" alt="" loading="lazy"><b class="mk" style="left:39.30%;top:93.69%">1</b><b class="mk" style="left:45.75%;top:93.69%">2</b><b class="mk" style="left:53.27%;top:93.69%">3</b></figure>
+<figure class="shot"><img src="img/ko/bedtime.webp" alt="" loading="lazy"><b class="mk" style="left:39.30%;top:94.94%">1</b><b class="mk" style="left:45.75%;top:94.94%">2</b><b class="mk" style="left:53.27%;top:94.94%">3</b></figure>
 <ol class="steps"><li><b class="n">①</b>⏸ 잠깐 / ▶ 계속</li><li><b class="n">②</b>⏭ 다음 줄</li><li><b class="n">③</b>⏲ 잠 타이머 — 10·20·30분 뒤 소리가 천천히 줄어들며 끝나요.</li></ol>
 
 </div>
@@ -220,7 +225,7 @@ main{padding:20px 28px 60px;min-width:0}
 <section class="ch" id="settings"><h2><span>8</span>설정</h2>
 <div class="sec"><h3>설정 창</h3>
 <p>언어·연령·난이도·소리·무대 소리·움직임 줄이기·또렷한 색(글자와 테두리를 진하게)도 여기서 바꿔요.</p>
-<figure class="shot"><img src="img/ko/settings.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:45.62%">1</b><b class="mk" style="left:50.00%;top:52.12%">2</b><b class="mk" style="left:50.00%;top:78.13%">3</b><b class="mk" style="left:50.00%;top:84.62%">4</b></figure>
+<figure class="shot"><img src="img/ko/settings.webp" alt="" loading="lazy"><b class="mk" style="left:36.09%;top:52.28%">1</b><b class="mk" style="left:63.91%;top:34.66%">2</b><b class="mk" style="left:63.91%;top:52.28%">3</b><b class="mk" style="left:63.91%;top:58.53%">4</b></figure>
 <ol class="steps"><li><b class="n">①</b>글자 크기 — 보통·크게·아주 크게.</li><li><b class="n">②</b>대사 읽어 주기 — 대사·퀴즈를 목소리로. 자동 넘김을 켜면 다 읽은 뒤 저절로 넘어가요.</li><li><b class="n">③</b>내 저장 칸 — 진행을 칸 3개에 저장·불러오기, 다른 기기로 옮기는 코드, 다시 시작.</li><li><b class="n">④</b>부모님 주간 리포트(7장).</li></ol>
 
 </div><div class="sec"><h3>어려운 낱말 풀이</h3>
@@ -230,6 +235,11 @@ main{padding:20px 28px 60px;min-width:0}
 
 </div><div class="sec"><h3>인터넷 없이 하기</h3>
 <p>홈페이지에서 할 때는 설정의 「전체 내려받기」를 한 번 누르면 그림·소리를 기기에 저장해 인터넷 없이도 할 수 있어요. 앱은 처음부터 인터넷 없이 돼요.</p>
+
+
+
+</div><div class="sec"><h3>말씀을 두 언어로 · 어색한 글 알려 주기</h3>
+<p>설정의 「함께 볼 언어(말씀)」에서 언어를 하나 더 고르면 「말씀 외우기」와 「가족 모임」에서 같은 말씀이 두 언어로 나와요. 다른 언어로 하다가 번역이 어색하면 설정의 「어색한 글 알려 주기」에서 글을 고르고 고칠 말을 적은 뒤 복사해 보내 주세요. 저절로 보내지는 것은 없어요.</p>
 
 
 

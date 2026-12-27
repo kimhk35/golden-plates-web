@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Las crónicas de las planchas de oro — Guía del usuario</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2117;--sub:#7a6a55;--gold:#a8741a;--line:#e3d6bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all}
+:root:lang(ja) {--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; --sans:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif}
+:root:lang(zh) {--serif:"Songti TC","Noto Serif TC","PMingLiU",serif; --sans:"PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:root:is(:lang(tl),:lang(ru),:lang(vi)) {--serif:"Noto Serif",Cambria,"Palatino Linotype","Times New Roman",serif; --sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+:root:not(:lang(ko)) body {font-family:var(--sans,"Noto Sans KR",system-ui,sans-serif)}
+:root:is(:lang(ja),:lang(zh)) body {word-break:normal;word-break:auto-phrase;line-break:strict}
+.wrap{display:grid;grid-template-columns:230px 1fr;gap:0;max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:20px 14px;border-right:1px solid var(--line);background:#f3ead8}
+nav b{display:block;color:var(--gold);margin-bottom:6px}nav ol{padding-left:1.1em;margin:0}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
+nav .pr{margin-top:14px;width:100%;min-height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+main{padding:20px 28px 60px;min-width:0}
+.cover{text-align:center;padding:40px 10px 30px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.cover img{width:120px;height:120px;border-radius:24px;box-shadow:0 8px 30px #0003}
+.cover h1{font-size:2rem;margin:.4em 0 .1em}.cover p{color:var(--sub);margin:.2em 0}
+.ch{padding-top:8px}.ch h2{display:flex;align-items:center;gap:10px;font-size:1.6rem;margin:28px 0 8px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.ch h2 span{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-size:1.2rem}
+.sec{margin:14px 0 22px}.sec h3{font-size:1.15rem;margin:.4em 0;color:#5a3d14}
+.shot{position:relative;margin:10px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 4px 14px #0001}
+.shot img{display:block;width:100%;height:auto}
+.mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#e8452c;color:#fff;font-weight:800;font-size:16px;line-height:30px;text-align:center;box-shadow:0 0 0 3px #fff,0 3px 8px #0006}
+.steps{list-style:none;padding:0;margin:8px 0}.steps li{display:flex;gap:8px;margin:6px 0}.steps .n{color:#e8452c;font-size:1.25rem;line-height:1.4;flex:0 0 auto}
+.list li{margin:4px 0}
+.note{color:var(--sub);font-size:.9rem;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:14px 16px 40px}.mk{width:24px;height:24px;line-height:24px;font-size:13px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151c;--card:#1b1f2a;--ink:#efe6d2;--sub:#b3a88f;--line:#343a4a}nav{background:#181c26}.sec h3{color:#e9c77d}}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  body{background:#fff;font-size:11.5pt}.wrap{display:block}nav{display:none}main{padding:0}
+  .cover{height:250mm;display:flex;flex-direction:column;justify-content:center;border:0;break-after:page}
+  .cover img{width:150px;height:150px}.cover h1{font-size:28pt}
+  .toc-print{display:block!important;break-after:page}.toc-print ol{font-size:14pt;line-height:2.2}
+  .ch{break-before:page}.ch h2{margin-top:0}.shot,.steps li,.sec h3{break-inside:avoid}.sec h3{break-after:avoid}
+  .shot{box-shadow:none}.mk{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 0 0 2px #fff}
+}
+.toc-print{display:none}
+</style></head><body>
+<div class="wrap">
+<nav><b>Índice</b><ol><li><a href="#start">1. Primeros pasos</a></li><li><a href="#title">2. La pantalla de inicio</a></li><li><a href="#adventure">3. La aventura</a></li><li><a href="#word">4. Juegos de las Escrituras</a></li><li><a href="#together">5. Juntos</a></li><li><a href="#collection">6. La Colección</a></li><li><a href="#life">7. Mis metas y el informe semanal</a></li><li><a href="#settings">8. Ajustes</a></li><li><a href="#teach">9. Para maestros y padres</a></li><li><a href="#faq">10. Preguntas y respuestas</a></li></ol><button class="pr" type="button" onclick="window.print()" data-testid="manual-print">🖨 Guardar como PDF · Imprimir</button></nav>
+<main>
+<div class="cover"><img src="../img/icon-192.png" alt=""><h1>Las crónicas de las planchas de oro — Guía del usuario</h1><p>Una aventura familiar por las nueve eras del Libro de Mormón</p><p>Versión 1.2 · Diciembre de 2026</p><p>https://plates.mathmckay.kr</p></div>
+<div class="toc-print"><h2>Índice</h2><ol><li>Primeros pasos</li><li>La pantalla de inicio</li><li>La aventura</li><li>Juegos de las Escrituras</li><li>Juntos</li><li>La Colección</li><li>Mis metas y el informe semanal</li><li>Ajustes</li><li>Para maestros y padres</li><li>Preguntas y respuestas</li></ol></div>
+
+<section class="ch" id="start"><h2><span>1</span>Primeros pasos</h2>
+<div class="sec"><h3>Dónde jugar</h3>
+<p>Juega de inmediato en plates.mathmckay.kr o instala la aplicación para Windows, macOS o Android. Las aplicaciones incluyen el juego completo y funcionan sin internet.</p><p>Al instalar, es posible que veas “Windows protegió su PC”, “desarrollador no identificado” (macOS) o “fuentes desconocidas” (Android). Se debe a que es una aplicación personal y gratuita, sin la firma de una empresa. En Windows, elige “Más información → Ejecutar de todas formas”; en macOS, haz clic derecho en la aplicación y elige “Abrir”; en Android, permite la instalación.</p>
+
+
+
+</div><div class="sec"><h3>Elegir el idioma</h3>
+
+<figure class="shot"><img src="img/es/language.webp" alt="" loading="lazy"><b class="mk" style="left:34.82%;top:42.61%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Toca tu idioma en la lista de diez idiomas. Puedes cambiarlo después en Ajustes.</li></ol>
+
+</div><div class="sec"><h3>Quién juega y con qué dificultad</h3>
+
+<figure class="shot"><img src="img/es/age.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:49.23%">1</b><b class="mk" style="left:31.04%;top:79.01%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Elige Niño, Joven o Adulto. Para los niños, el texto es más sencillo, los juegos son más fáciles y nunca hay límite de tiempo.</li><li><b class="n">②</b>Elige la dificultad (Fácil, Normal o Difícil). Las estrellas que ganas en Normal y Difícil dan más luz.</li></ol>
+
+</div><div class="sec"><h3>Perfiles de la familia</h3>
+<p>Si tu familia comparte un dispositivo, crea un perfil para cada persona (hasta 6). Cada una conserva por separado su progreso, estrellas, lectura, metas, informe y espacios de guardado.</p>
+<figure class="shot"><img src="img/es/profiles.webp" alt="" loading="lazy"><b class="mk" style="left:21.50%;top:43.00%">1</b><b class="mk" style="left:25.97%;top:36.25%">2</b><b class="mk" style="left:64.25%;top:43.00%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Toca una tarjeta para cambiar a esa persona.</li><li><b class="n">②</b>Usa ✏ para cambiar el nombre y la cara. También puedes quitar a alguien que no esté jugando en ese momento (toca dos veces para confirmar).</li><li><b class="n">③</b>Usa “Agregar persona” para sumar a más familiares. La persona nueva conserva el idioma y empieza por elegir su edad.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="title"><h2><span>2</span>La pantalla de inicio</h2>
+<div class="sec"><h3>Pantalla de inicio</h3>
+
+<figure class="shot"><img src="img/es/title.webp" alt="" loading="lazy"><b class="mk" style="left:36.49%;top:53.55%">1</b><b class="mk" style="left:26.30%;top:96.30%">2</b><b class="mk" style="left:22.64%;top:83.73%">3</b><b class="mk" style="left:32.86%;top:83.73%">4</b><b class="mk" style="left:14.64%;top:4.88%">5</b><b class="mk" style="left:91.69%;top:5.00%">6</b><b class="mk" style="left:84.27%;top:5.00%">7</b></figure>
+<ol class="steps"><li><b class="n">①</b>“Comenzar la aventura” — elige una era y juega sus misiones (capítulo 3).</li><li><b class="n">②</b>“Para hoy” — tu próxima misión, la Escritura de hoy y el capítulo que toca leer. Toca uno para ir directo; lo que ya hiciste se marca con ✓.</li><li><b class="n">③</b>“Escrituras” — juegos de las Escrituras (capítulo 4).</li><li><b class="n">④</b>“Juntos” — juegos para varias personas (capítulo 5).</li><li><b class="n">⑤</b>La persona que juega ahora (perfil de la familia). Tócala para abrir “¿Quién va a jugar?”.</li><li><b class="n">⑥</b>Ajustes (capítulo 8).</li><li><b class="n">⑦</b>❓ — ayuda sobre la pantalla en la que estás. Pruébalo en cualquier pantalla.</li></ol>
+
+</div><div class="sec"><h3>Nivel de luz</h3>
+<p>Terminar misiones, reunir estrellas, ver escenas de la historia, leer las Escrituras y cumplir metas te da “luz” y sube tu nivel. Toca la insignia de luz en la pantalla de inicio para ver el siguiente nivel y las recompensas (marcos dorados para las tarjetas, sala de música, versículos especiales y título dorado).</p>
+
+
+
+</div><div class="sec"><h3>Guía para quienes juegan por primera vez</h3>
+<p>Quienes juegan por primera vez ven cinco globos de texto en la pantalla de inicio. Toca “Omitir” para cerrarlos o vuelve a verlos con “Ver la guía de inicio otra vez” en Ajustes.</p>
+<figure class="shot"><img src="img/es/tour.webp" alt="" loading="lazy"></figure>
+
+
+</div>
+</section>
+<section class="ch" id="adventure"><h2><span>3</span>La aventura</h2>
+<div class="sec"><h3>Elige una era</h3>
+
+<figure class="shot"><img src="img/es/era.webp" alt="" loading="lazy"><b class="mk" style="left:13.54%;top:127.34%">1</b><b class="mk" style="left:28.51%;top:28.38%">2</b><b class="mk" style="left:19.91%;top:28.38%">3</b><b class="mk" style="left:35.80%;top:28.38%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Toca una era en el mapa o en la lista. Puedes jugar cualquier era cuando quieras; la última misión, “Enterrar las planchas de oro”, se abre después de terminar las otras ocho eras.</li><li><b class="n">②</b>Plan de lectura — marca los capítulos que ya leíste (capítulo 4).</li><li><b class="n">③</b>Colección — todo lo que has reunido (capítulo 6).</li><li><b class="n">④</b>Guía — un plan de una página por era para maestros y padres (capítulo 9).</li></ol>
+
+</div><div class="sec"><h3>Elige un personaje</h3>
+<p>Elige un personaje de las Escrituras o del juego para que te acompañe en la aventura. No se puede elegir a los villanos, pero sí a quienes cambiaron su corazón. Cada personaje sube de nivel por separado.</p>
+<figure class="shot"><img src="img/es/hero.webp" alt="" loading="lazy"><b class="mk" style="left:72.18%;top:54.38%">1</b><b class="mk" style="left:18.61%;top:109.93%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Toca una tarjeta para ver una breve descripción y la fuente en las Escrituras.</li><li><b class="n">②</b>“Comenzar la aventura con este personaje” te lleva a las misiones de esa era.</li></ol>
+
+</div><div class="sec"><h3>Talentos y fe</h3>
+<p>Cada clase tiene un talento. Úsalo durante una misión con el botón “✦” de la parte superior. El guardián te protege del próximo error, el escriba quita una respuesta equivocada o muestra la siguiente pieza, el explorador ilumina lo que hay que encontrar, el sanador borra un error, el emisario te da la Escritura de apoyo o una pista, y el comandante trae a un compañero o hace que el tiempo vaya más despacio.</p><p>La fe nunca se gasta; solo crece: cuando terminas misiones, tomas decisiones humildes, completas rompecabezas de versículos y ves escenas de luz. Al pasar de 34 y de 67, puedes usar tu talento dos o tres veces por misión. Usar un talento no te quita estrellas; solo que esa partida no guarda récord de tiempo.</p>
+
+
+
+</div><div class="sec"><h3>El corazón del pueblo</h3>
+<p>Tus decisiones llevan al pueblo por la prosperidad, el orgullo, la aflicción, la humildad y el arrepentimiento. Cambian los colores y las voces que te rodean. La prosperidad da un 10% más de experiencia y el arrepentimiento, un 20%; el orgullo hace que la fe crezca más despacio y quita una oportunidad de usar el talento; la aflicción acelera un poco los juegos de tocar en el momento justo; la humildad duplica el crecimiento de la fe y da una oportunidad más. Para los niños nunca se vuelve más difícil.</p>
+
+
+
+</div><div class="sec"><h3>Lista de misiones</h3>
+<p>Termina las cuatro y se abrirá una quinta tarjeta, “✨ Historia oculta”, con un relato menos conocido de las Escrituras y juegos nuevos (Construir el templo, La noche sin oscuridad y otros).</p>
+<figure class="shot"><img src="img/es/adventure.webp" alt="" loading="lazy"><b class="mk" style="left:61.37%;top:150.00%">1</b><b class="mk" style="left:8.41%;top:135.64%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Cada era tiene cuatro misiones en orden. Al terminar una, se abre la siguiente.</li><li><b class="n">②</b>Las estrellas (hasta ★★★) y los mejores tiempos ⏱ quedan en la tarjeta. Si vuelves a jugar, solo se guarda tu mejor resultado.</li></ol>
+
+</div><div class="sec"><h3>Historia y diálogos</h3>
+
+<figure class="shot"><img src="img/es/talk.webp" alt="" loading="lazy"><b class="mk" style="left:31.89%;top:75.78%">1</b><b class="mk" style="left:50.00%;top:94.81%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>El nombre de quien habla. Los personajes de las Escrituras dicen el texto de las Escrituras o líneas marcadas como paráfrasis, con la fuente entre paréntesis.</li><li><b class="n">②</b>Toca ▸ o la pantalla para pasar a la siguiente línea. En un teclado, presiona la barra espaciadora o Enter.</li></ol>
+
+</div><div class="sec"><h3>Explorar</h3>
+
+<figure class="shot"><img src="img/es/explore.webp" alt="" loading="lazy"><b class="mk" style="left:28.18%;top:46.47%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Toca los lugares que brillan para recoger objetos o conocer personajes. En Difícil, los nombres están ocultos.</li></ol>
+
+</div><div class="sec"><h3>Dieciocho tipos de juegos</h3>
+<p>Nueve de los juegos muestran un breve ejemplo la primera vez que aparecen. Presiona “?” para volver a verlo cuando quieras; el reloj se detiene mientras lo ves.</p>
+
+
+<ul class="list"><li>Construir el barco — coloca las partes en orden</li><li>Objetos ocultos — encuentra lo que está escondido en la escena</li><li>Navegación y ritmo — cierra la escotilla cuando venga una ola grande (también con la barra espaciadora)</li><li>Esconderse — avanza cuando el guardia no esté mirando</li><li>Rompecabezas de versículos — pon en orden las piezas del versículo</li><li>Liahona — sigue la aguja y elige la fe en lugar de la queja</li><li>Construir el templo — desde la fila de abajo, como en el plano</li><li>La noche sin oscuridad — toca las señales y deja las nubes</li><li>Reunir los rebaños — rodea a las ovejas y llévalas al centro (los niños tocan las ovejas)</li><li>Girar las tiendas — todas las puertas hacia el templo</li><li>Unir las pistas — une cada pista con lo que revela</li><li>Debate con tarjetas de las Escrituras — juega la tarjeta que de verdad responde</li><li>Levantar la fortaleza — reparte a los trabajadores del día y levanta las tres murallas por igual</li><li>Voces en la oscuridad — ve hacia la voz (mejor con audífonos)</li><li>La aldea que comparte — lleva lo que sobra en una casa a otra donde falta</li><li>La plancha de la memoria — recuerda las palabras y escríbelas en orden (el encargo de Ammarón, el estandarte de la libertad)</li><li>Aferrarse a la barra de hierro — mantén presionado hasta llegar al árbol (o toca una vez para sujetarte)</li><li>Preguntas y decisiones — la fuente aparece cuando se muestra la respuesta</li></ul>
+</div><div class="sec"><h3>Misión cumplida</h3>
+<p>Si dejas una misión, se conservan las partes que terminaste. Presiona “Continuar” en la pantalla de inicio o en la de aventura para seguir desde ahí; los errores y el tiempo se mantienen, y solo vuelve a empezar el juego en el que estabas. Si cambias la dificultad, la edad o el personaje, se empieza desde el principio. En Difícil, tres errores reinician la misión. La primera vez que terminas ciertas misiones se muestra una escena de la historia (ilustraciones con música y subtítulos); puedes volver a verla en la Colección.</p>
+<figure class="shot"><img src="img/es/result.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:13.50%">1</b><b class="mk" style="left:50.00%;top:62.47%">2</b><b class="mk" style="left:55.47%;top:94.00%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Estrellas: cuantos menos errores y pistas, más estrellas (en Normal y Difícil, ★★★ exige no tener ninguno).</li><li><b class="n">②</b>Tarjeta de la historia para la noche de hogar — una pregunta para conversar y algo para hacer esta semana. Guárdalo con “Añadir a mis metas” (capítulo 7).</li><li><b class="n">③</b>Pasa directo a la siguiente misión.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="word"><h2><span>4</span>Juegos de las Escrituras</h2>
+<div class="sec"><h3>Escritura de hoy · Desafío de las Escrituras</h3>
+<p>La Escritura de hoy son cinco preguntas que dependen de la fecha (ese día son las mismas para todos). Juega cada día para alargar tu racha.</p><p>El Desafío de las Escrituras son diez preguntas seguidas; una respuesta equivocada corta tu racha. Las preguntas salen de un grupo de 92.</p>
+<figure class="shot"><img src="img/es/challenge.webp" alt="" loading="lazy"></figure>
+
+
+</div><div class="sec"><h3>Memorizar las Escrituras</h3>
+
+<figure class="shot"><img src="img/es/memorize.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:36.68%">1</b><b class="mk" style="left:29.59%;top:55.23%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Doce versículos clave. El nivel 1 oculta algunas palabras; el nivel 2, la mitad; y el nivel 3 muestra solo la primera letra de cada una.</li><li><b class="n">②</b>Toca en orden las palabras que van en los espacios en blanco. Termina los tres niveles para obtener ●●●.</li></ol>
+
+</div><div class="sec"><h3>Copiar un versículo</h3>
+
+<figure class="shot"><img src="img/es/copywork.webp" alt="" loading="lazy"><b class="mk" style="left:9.59%;top:30.56%">1</b><b class="mk" style="left:21.89%;top:30.56%">2</b><b class="mk" style="left:56.66%;top:127.40%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Imprimir — una hoja para repasar las letras, con espacios para el nombre y la fecha. “Imprimir los 12 versículos”, en la lista, imprime doce hojas.</li><li><b class="n">②</b>Escribir en la pantalla — repasa las letras con el dedo o un lápiz en una tableta y guárdalo como imagen.</li><li><b class="n">③</b>Ya terminé — te permite saltarte el nivel 1 al memorizar ese versículo.</li></ol>
+
+</div><div class="sec"><h3>El orden de los libros</h3>
+
+<figure class="shot"><img src="img/es/shelf.webp" alt="" loading="lazy"><b class="mk" style="left:22.66%;top:42.50%">1</b><b class="mk" style="left:29.87%;top:60.38%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Los huecos del estante: primero 3 libros, luego 7 y al final los 15.</li><li><b class="n">②</b>Elige un libro de abajo y luego toca su hueco. Termina la etapa 3 para ganar la insignia “Maestro del estante”.</li></ol>
+
+</div><div class="sec"><h3>Plan de lectura del Libro de Mormón</h3>
+
+<figure class="shot"><img src="img/es/reading.webp" alt="" loading="lazy"><b class="mk" style="left:35.21%;top:42.35%">1</b><b class="mk" style="left:22.54%;top:57.10%">2</b><b class="mk" style="left:84.30%;top:50.60%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Plan: 1 o 3 capítulos al día, o a tu ritmo. Te muestra cuándo terminarás.</li><li><b class="n">②</b>Toca un capítulo que hayas leído para ponerlo en verde (toca otra vez para desmarcarlo). También cuenta tus días seguidos.</li><li><b class="n">③</b>📖 Leer — abre el siguiente capítulo en el sitio web de la Iglesia (el texto no está guardado en el juego).</li></ol>
+
+</div>
+</section>
+<section class="ch" id="together"><h2><span>5</span>Juntos</h2>
+<div class="sec"><h3>👨‍👩‍👧 Reunión familiar</h3>
+<p>Ábrela desde “Juntos” en la pantalla de inicio. Elige cuántos son y una era, y el juego les preparará unos 20 minutos juntos. Quien dirige muestra la pantalla y toca “Siguiente”. Pueden saltarse cualquier paso; al terminar, aparece como “Reunión familiar” en el informe semanal (las estrellas y el progreso no cambian).</p>
+
+<ol class="steps"><li><b class="n">①</b>Leer un versículo (2 min) — el versículo clave de la era, en letra grande.</li><li><b class="n">②</b>Escuchar la historia (5 min) — cinco minutos de la historia para dormir y luego de vuelta.</li><li><b class="n">③</b>Jugar todos juntos (7 min) — “Jugar juntos” si son dos, “Concurso familiar” si son tres o más, y siempre el “Patio de juegos”. Toca “Volver a la reunión familiar” para regresar.</li><li><b class="n">④</b>Conversar (4 min) — respondan por turnos. “Otra pregunta” muestra la siguiente.</li><li><b class="n">⑤</b>La meta de esta semana (2 min) — elijan una para “Mis metas”.</li></ol>
+
+</div><div class="sec"><h3>Patio de juegos</h3>
+<p>Ábrelo desde “Juntos” en la pantalla de inicio. Juega, sin la historia, cualquier juego de una misión que ya hayas terminado. Ahí mismo eliges la dificultad, y de cada juego se guarda el menor número de errores. Las estrellas y el progreso no cambian, así que es ideal para una clase o una noche en familia.</p>
+
+
+
+</div><div class="sec"><h3>Jugar juntos</h3>
+<p>Dos personas en un mismo dispositivo compiten (versículos, preguntas, olas) o juegan en equipo (versículos, navegar, girar las tiendas, leer y escribir). En equipo no hay ganador: las estrellas se ganan juntos.</p>
+
+
+
+</div><div class="sec"><h3>Concurso familiar</h3>
+<p>Muestra las preguntas en grande en un televisor, un proyector o una tableta para 2–4 equipos. Elige todas las eras o solo una.</p>
+<figure class="shot"><img src="img/es/quizshow.webp" alt="" loading="lazy"><b class="mk" style="left:37.58%;top:30.98%">1</b><b class="mk" style="left:50.00%;top:53.70%">2</b><b class="mk" style="left:62.20%;top:85.94%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Puntos de cada equipo.</li><li><b class="n">②</b>Quien dirige toca “Ver respuesta” para mostrarla con su fuente y luego toca los equipos que acertaron (puede ser más de uno).</li><li><b class="n">③</b>Siguiente pregunta. Al final aparece la clasificación.</li></ol>
+
+</div><div class="sec"><h3>Crear escenas</h3>
+
+<figure class="shot"><img src="img/es/stickers.webp" alt="" loading="lazy"><b class="mk" style="left:63.28%;top:-15.81%">1</b><b class="mk" style="left:9.02%;top:70.97%">2</b><b class="mk" style="left:56.37%;top:89.66%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Elige un fondo — al visitar una era se desbloquea el suyo.</li><li><b class="n">②</b>Personajes, objetos y globos de texto. Los personajes son los que ya conociste en las misiones. Arrástralos para moverlos; puedes hacerlos más grandes o más pequeños, voltearlos o quitarlos.</li><li><b class="n">③</b>Guardar imagen — la descarga como archivo de imagen.</li></ol>
+
+</div><div class="sec"><h3>🌙 Historias para dormir</h3>
+<p>Sigue la historia de una era con imágenes, texto y música, sin juegos (hay voces en coreano y en inglés). Las eras que terminas quedan marcadas con 🌙.</p>
+<figure class="shot"><img src="img/es/bedtime.webp" alt="" loading="lazy"><b class="mk" style="left:35.22%;top:94.94%">1</b><b class="mk" style="left:43.55%;top:94.94%">2</b><b class="mk" style="left:54.55%;top:94.94%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>⏸ Pausa / ▶ Continuar</li><li><b class="n">②</b>⏭ Siguiente línea</li><li><b class="n">③</b>⏲ Temporizador para dormir — después de 10, 20 o 30 minutos, el sonido baja poco a poco hasta apagarse.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="collection"><h2><span>6</span>La Colección</h2>
+<div class="sec"><h3>Secciones de la Colección</h3>
+<p>Los registros que has reunido, el libro de personajes, las insignias (18), las escenas de la historia para volver a verlas, las tarjetas de la historia, el linaje de los registros y el diccionario.</p>
+<figure class="shot"><img src="img/es/collection.webp" alt="" loading="lazy"><b class="mk" style="left:18.53%;top:32.12%">1</b><b class="mk" style="left:51.80%;top:32.12%">2</b><b class="mk" style="left:65.11%;top:32.12%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Libro de personajes — toca una tarjeta para ver una descripción y las misiones en las que aparece.</li><li><b class="n">②</b>Tarjetas de la historia — vuelve a ver las tarjetas para la noche de hogar y añádelas a tus metas.</li><li><b class="n">③</b>Linaje de los registros — mira más abajo.</li></ol>
+
+</div><div class="sec"><h3>Linaje de los registros</h3>
+<p>Conoce a las 23 personas por cuyas manos pasó el registro, desde Nefi hasta Moroni y hasta José Smith en 1823. Quienes ya conociste muestran su cara; toca a cada una para ver una descripción y la fuente en las Escrituras.</p>
+<figure class="shot"><img src="img/es/lineage.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:72.35%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Toca a una persona para abrir su descripción.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="life"><h2><span>7</span>Mis metas y el informe semanal</h2>
+<div class="sec"><h3>Mis metas</h3>
+<p>Guarda hasta tres metas de “Para hacer esta semana” de las tarjetas de la historia. Ábrelas con “Mis metas” en la pantalla de inicio.</p>
+<figure class="shot"><img src="img/es/promises.webp" alt="" loading="lazy"><b class="mk" style="left:71.17%;top:36.31%">1</b><b class="mk" style="left:50.00%;top:53.20%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Cuando la cumplas, toca “✓ Lo hice”, escribe una línea si quieres y regístrala. Cada meta cumplida da +5 de luz. Eres tú quien la marca.</li><li><b class="n">②</b>Las metas cumplidas se conservan con la fecha y lo que escribiste.</li></ol>
+
+</div><div class="sec"><h3>Informe semanal para los padres</h3>
+<p>Ajustes → “Informe semanal para los padres”. Una página con las misiones de esta semana (de lunes a domingo), las historias ocultas, los versículos, los capítulos leídos, la racha diaria, las metas y las metas cumplidas, además del total acumulado. El registro se queda en este dispositivo.</p>
+<figure class="shot"><img src="img/es/report.webp" alt="" loading="lazy"><b class="mk" style="left:10.69%;top:30.75%">1</b><b class="mk" style="left:21.60%;top:30.75%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Retrocede una semana a la vez.</li><li><b class="n">②</b>Imprimir — imprime solo el informe.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="settings"><h2><span>8</span>Ajustes</h2>
+<div class="sec"><h3>La ventana de Ajustes</h3>
+<p>Aquí también están el idioma, la edad, la dificultad, el sonido, los sonidos de escena, reducir movimiento y alto contraste (letras y bordes más marcados).</p>
+<figure class="shot"><img src="img/es/settings.webp" alt="" loading="lazy"><b class="mk" style="left:36.09%;top:52.28%">1</b><b class="mk" style="left:36.09%;top:40.91%">2</b><b class="mk" style="left:63.91%;top:52.28%">3</b><b class="mk" style="left:63.91%;top:58.53%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tamaño del texto — Normal, Grande o Muy grande.</li><li><b class="n">②</b>Leer diálogos en voz alta — las voces están disponibles en coreano y en inglés; en español, los diálogos y las preguntas se muestran como texto. Con el avance automático activado, los diálogos pasan solos.</li><li><b class="n">③</b>Mis espacios de guardado — guarda o carga en tres espacios, crea un código para pasar a otro dispositivo o empieza de nuevo.</li><li><b class="n">④</b>Informe semanal para los padres (capítulo 7).</li></ol>
+
+</div><div class="sec"><h3>Explicación de palabras</h3>
+<p>En las historias y las preguntas, 40 palabras difíciles (estandarte, vidente, convenio…) llevan un subrayado de puntos. Toca una para ver un significado sencillo y un versículo donde aparece; la historia no avanza. Cada palabra se subraya solo la primera vez en una misión, y puedes desactivarlo con “Explicación de palabras” en Ajustes. El “Diccionario” de la Colección las muestra todas. Los significados son explicaciones sencillas que añadió el juego, basadas en la Guía para el Estudio de las Escrituras de la Iglesia.</p>
+
+
+
+</div><div class="sec"><h3>Jugar sin internet</h3>
+<p>En el sitio web, toca una vez “Jugar sin internet: descargar todo” en Ajustes para guardar las imágenes y los sonidos y poder jugar sin conexión. Las aplicaciones funcionan sin internet desde el principio.</p>
+
+
+
+</div><div class="sec"><h3>Las Escrituras en dos idiomas · avisar de una traducción</h3>
+<p>Elige un «Segundo idioma para las Escrituras» en Ajustes y el mismo versículo aparecerá en los dos idiomas al memorizar y en la reunión familiar. Si una traducción suena rara, abre «Avisar de una traducción rara» en Ajustes, elige el texto, escribe cómo debería decir y copia la nota para enviárnosla. No se envía nada automáticamente.</p>
+
+
+
+</div>
+</section>
+<section class="ch" id="teach"><h2><span>9</span>Para maestros y padres</h2>
+<div class="sec"><h3>La guía</h3>
+<p>La “Guía” de la pantalla de eras: una página por era con la historia, el versículo clave, preguntas para cada misión, la historia oculta y un plan de 15 minutos. Al imprimir, solo sale la guía. También está en el sitio web.</p>
+<figure class="shot"><img src="img/es/guide.webp" alt="" loading="lazy"><b class="mk" style="left:20.39%;top:41.38%">1</b><b class="mk" style="left:9.59%;top:33.19%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Toca el número de una era para cambiar.</li><li><b class="n">②</b>Imprimir.</li></ol>
+
+</div><div class="sec"><h3>Una noche de hogar de 15 minutos</h3>
+
+
+
+<ul class="list"><li>Leer (3 min) — lean juntos en voz alta el versículo clave de la era</li><li>Jugar (8 min) — una persona juega una misión y los demás la animan</li><li>Conversar (3 min) — usen la pregunta de la tarjeta de la historia en la pantalla de resultados</li><li>Esta semana (1 min) — “Añadir a mis metas”</li></ul>
+</div><div class="sec"><h3>En clase o en Seminario</h3>
+
+
+
+<ul class="list"><li>El Concurso familiar en el televisor del aula — repasen una era</li><li>Las hojas de Copiar un versículo como tarea — “Imprimir los 12 versículos”</li><li>El orden de los libros, para practicar cómo encontrar pasajes de las Escrituras</li><li>Una historia para dormir como introducción a la lección</li></ul>
+</div>
+</section>
+<section class="ch" id="faq"><h2><span>10</span>Preguntas y respuestas</h2>
+<div class="sec"><h3>Mi progreso desapareció</h3>
+<p>El progreso se guarda solo en el navegador (o la aplicación) de ese dispositivo. Si borras los datos del navegador, puede perderse. Para mayor seguridad, guárdalo en “Mis espacios de guardado” o crea un código de transferencia. Si cambiaste de perfil familiar, vuelve a elegir a la persona original con el botón del nombre en la pantalla de inicio.</p>
+
+
+
+</div><div class="sec"><h3>No hay sonido</h3>
+<p>Comprueba que el sonido esté activado en Ajustes y que tu teléfono no esté en silencio. Los navegadores solo pueden reproducir sonido después de que tocas la pantalla una vez.</p>
+
+
+
+</div><div class="sec"><h3>El texto es pequeño o se ve mal</h3>
+<p>Prueba “Tamaño del texto” y “Alto contraste” en Ajustes. Toca una palabra subrayada para ver qué significa.</p>
+
+
+
+</div><div class="sec"><h3>Es muy fácil o muy difícil</h3>
+<p>Cambia la dificultad en Ajustes. En Difícil, los avisos son más cortos, las opciones aparecen mezcladas y la misión se reinicia tras tres errores.</p>
+
+
+
+</div><div class="sec"><h3>Privacidad</h3>
+<p>Sin anuncios, sin herramientas de análisis y sin inicio de sesión; no se recopila ni se envía ninguna información. Más detalles: plates.mathmckay.kr/privacy.html · Contacto: kimhk35@ajou.ac.kr</p>
+
+
+
+</div>
+</section>
+<p class="note">Este juego es una obra creativa personal y no es un producto oficial de La Iglesia de Jesucristo de los Santos de los Últimos Días. Las citas de las Escrituras siguen los textos oficiales de la Iglesia, y Jesucristo y Dios el Padre se representan únicamente como luz.</p>
+</main></div>
+</body></html>

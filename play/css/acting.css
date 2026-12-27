@@ -85,5 +85,5 @@ body[data-screen=quest]{
  .quest-area.story-on.gp-live .story-shade{pointer-events:none}
  [data-screen=quest]:has(.story-on) .footer{padding-bottom:20px}
 }
-[data-screen=quest]:has(.story-on) .quest-bar:has(.quest-goal:empty){display:none}
+[data-screen=quest]:has(.story-on) .quest-bar:has(.quest-goal:empty):not(:has(.talent-button:enabled)){display:none}
 [data-screen=quest] .footer{border-color:#edce932b}

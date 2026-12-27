@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biên Niên Sử Bảng Khắc Vàng — Hướng dẫn sử dụng</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2117;--sub:#7a6a55;--gold:#a8741a;--line:#e3d6bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all}
+:root:lang(ja) {--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; --sans:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif}
+:root:lang(zh) {--serif:"Songti TC","Noto Serif TC","PMingLiU",serif; --sans:"PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:root:is(:lang(tl),:lang(ru),:lang(vi)) {--serif:"Noto Serif",Cambria,"Palatino Linotype","Times New Roman",serif; --sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+:root:not(:lang(ko)) body {font-family:var(--sans,"Noto Sans KR",system-ui,sans-serif)}
+:root:is(:lang(ja),:lang(zh)) body {word-break:normal;word-break:auto-phrase;line-break:strict}
+.wrap{display:grid;grid-template-columns:230px 1fr;gap:0;max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:20px 14px;border-right:1px solid var(--line);background:#f3ead8}
+nav b{display:block;color:var(--gold);margin-bottom:6px}nav ol{padding-left:1.1em;margin:0}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
+nav .pr{margin-top:14px;width:100%;min-height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+main{padding:20px 28px 60px;min-width:0}
+.cover{text-align:center;padding:40px 10px 30px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.cover img{width:120px;height:120px;border-radius:24px;box-shadow:0 8px 30px #0003}
+.cover h1{font-size:2rem;margin:.4em 0 .1em}.cover p{color:var(--sub);margin:.2em 0}
+.ch{padding-top:8px}.ch h2{display:flex;align-items:center;gap:10px;font-size:1.6rem;margin:28px 0 8px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.ch h2 span{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-size:1.2rem}
+.sec{margin:14px 0 22px}.sec h3{font-size:1.15rem;margin:.4em 0;color:#5a3d14}
+.shot{position:relative;margin:10px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 4px 14px #0001}
+.shot img{display:block;width:100%;height:auto}
+.mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#e8452c;color:#fff;font-weight:800;font-size:16px;line-height:30px;text-align:center;box-shadow:0 0 0 3px #fff,0 3px 8px #0006}
+.steps{list-style:none;padding:0;margin:8px 0}.steps li{display:flex;gap:8px;margin:6px 0}.steps .n{color:#e8452c;font-size:1.25rem;line-height:1.4;flex:0 0 auto}
+.list li{margin:4px 0}
+.note{color:var(--sub);font-size:.9rem;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:14px 16px 40px}.mk{width:24px;height:24px;line-height:24px;font-size:13px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151c;--card:#1b1f2a;--ink:#efe6d2;--sub:#b3a88f;--line:#343a4a}nav{background:#181c26}.sec h3{color:#e9c77d}}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  body{background:#fff;font-size:11.5pt}.wrap{display:block}nav{display:none}main{padding:0}
+  .cover{height:250mm;display:flex;flex-direction:column;justify-content:center;border:0;break-after:page}
+  .cover img{width:150px;height:150px}.cover h1{font-size:28pt}
+  .toc-print{display:block!important;break-after:page}.toc-print ol{font-size:14pt;line-height:2.2}
+  .ch{break-before:page}.ch h2{margin-top:0}.shot,.steps li,.sec h3{break-inside:avoid}.sec h3{break-after:avoid}
+  .shot{box-shadow:none}.mk{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 0 0 2px #fff}
+}
+.toc-print{display:none}
+</style></head><body>
+<div class="wrap">
+<nav><b>Mục lục</b><ol><li><a href="#start">1. Bắt đầu</a></li><li><a href="#title">2. Màn hình chính</a></li><li><a href="#adventure">3. Cuộc phiêu lưu</a></li><li><a href="#word">4. Trò chơi thánh thư</a></li><li><a href="#together">5. Cùng nhau</a></li><li><a href="#collection">6. Bộ sưu tập</a></li><li><a href="#life">7. Mục tiêu của tôi và báo cáo hằng tuần</a></li><li><a href="#settings">8. Cài đặt</a></li><li><a href="#teach">9. Dành cho thầy cô và cha mẹ</a></li><li><a href="#faq">10. Hỏi và đáp</a></li></ol><button class="pr" type="button" onclick="window.print()" data-testid="manual-print">🖨 Lưu thành PDF · In</button></nav>
+<main>
+<div class="cover"><img src="../img/icon-512.png" alt=""><h1>Biên Niên Sử Bảng Khắc Vàng — Hướng dẫn sử dụng</h1><p>Cuộc phiêu lưu của cả gia đình qua chín thời đại trong Sách Mặc Môn</p><p>Phiên bản 1.2 · Tháng Mười Hai năm 2026</p><p>https://plates.mathmckay.kr</p></div>
+<div class="toc-print"><h2>Mục lục</h2><ol><li>Bắt đầu</li><li>Màn hình chính</li><li>Cuộc phiêu lưu</li><li>Trò chơi thánh thư</li><li>Cùng nhau</li><li>Bộ sưu tập</li><li>Mục tiêu của tôi và báo cáo hằng tuần</li><li>Cài đặt</li><li>Dành cho thầy cô và cha mẹ</li><li>Hỏi và đáp</li></ol></div>
+
+<section class="ch" id="start"><h2><span>1</span>Bắt đầu</h2>
+<div class="sec"><h3>Chơi ở đâu</h3>
+<p>Bạn có thể chơi ngay tại plates.mathmckay.kr, hoặc cài ứng dụng cho Windows, macOS hay Android. Ứng dụng có sẵn toàn bộ trò chơi và chơi được khi không có mạng.</p><p>Khi cài đặt, bạn có thể thấy thông báo “Windows đã bảo vệ PC của bạn”, “nhà phát triển không xác định” (macOS) hoặc “nguồn không xác định” (Android). Lý do là đây là ứng dụng miễn phí do cá nhân làm, không có chữ ký số của công ty. Trên Windows, chọn “Thông tin thêm → Vẫn chạy”; trên macOS, bấm chuột phải vào ứng dụng rồi chọn “Mở”; trên Android, hãy cho phép cài đặt.</p>
+
+
+
+</div><div class="sec"><h3>Chọn ngôn ngữ</h3>
+
+<figure class="shot"><img src="img/vi/language.webp" alt="" loading="lazy"><b class="mk" style="left:10.65%;top:73.36%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chạm vào ngôn ngữ của bạn trong danh sách. Sau này bạn có thể đổi trong Cài đặt.</li></ol>
+
+</div><div class="sec"><h3>Ai chơi và độ khó</h3>
+
+<figure class="shot"><img src="img/vi/age.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:49.79%">1</b><b class="mk" style="left:31.04%;top:80.26%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chọn Trẻ em, Thanh thiếu niên hoặc Người lớn. Với trẻ em, lời văn dễ hiểu hơn, trò chơi nhẹ nhàng hơn và không tính giờ.</li><li><b class="n">②</b>Chọn độ khó (Dễ, Vừa, Khó). Sao nhận được ở mức Vừa và Khó cho thêm nhiều ánh sáng hơn.</li></ol>
+
+</div><div class="sec"><h3>Hồ sơ gia đình</h3>
+<p>Nếu cả nhà dùng chung một thiết bị, hãy tạo hồ sơ cho từng người (tối đa 6). Mỗi người có tiến trình, sao, phần đọc, mục tiêu, báo cáo và ô lưu riêng.</p>
+<figure class="shot"><img src="img/vi/profiles.webp" alt="" loading="lazy"><b class="mk" style="left:21.50%;top:40.81%">1</b><b class="mk" style="left:25.97%;top:33.81%">2</b><b class="mk" style="left:64.25%;top:40.81%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chạm vào thẻ để đổi sang người đó.</li><li><b class="n">②</b>Dùng ✏ để đổi tên và hình khuôn mặt. Có thể xóa người hiện không chơi (chạm hai lần để xác nhận).</li><li><b class="n">③</b>Dùng “Thêm người” để thêm người trong gia đình. Người mới giữ nguyên ngôn ngữ và bắt đầu từ bước chọn độ tuổi.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="title"><h2><span>2</span>Màn hình chính</h2>
+<div class="sec"><h3>Các nút trên màn hình chính</h3>
+
+<figure class="shot"><img src="img/vi/title.webp" alt="" loading="lazy"><b class="mk" style="left:36.49%;top:53.55%">1</b><b class="mk" style="left:26.30%;top:96.30%">2</b><b class="mk" style="left:23.20%;top:83.73%">3</b><b class="mk" style="left:33.18%;top:83.73%">4</b><b class="mk" style="left:13.38%;top:4.88%">5</b><b class="mk" style="left:91.82%;top:5.00%">6</b><b class="mk" style="left:83.95%;top:5.00%">7</b></figure>
+<ol class="steps"><li><b class="n">①</b>“Bắt đầu” — chọn một thời đại và làm nhiệm vụ (chương 3).</li><li><b class="n">②</b>“Việc hôm nay” — nhiệm vụ tiếp theo, câu thánh thư hôm nay và chương cần đọc hôm nay. Chạm để đến ngay phần đó; việc đã xong có dấu ✓.</li><li><b class="n">③</b>“Thánh thư” — các trò chơi thánh thư (chương 4).</li><li><b class="n">④</b>“Cùng nhau” — các trò chơi nhiều người (chương 5).</li><li><b class="n">⑤</b>Người đang chơi (hồ sơ gia đình). Chạm vào để mở “Ai chơi nào?”</li><li><b class="n">⑥</b>Cài đặt (chương 8).</li><li><b class="n">⑦</b>❓ — trợ giúp cho màn hình hiện tại. Bạn có thể chạm vào ở bất cứ màn hình nào.</li></ol>
+
+</div><div class="sec"><h3>Cấp Ánh sáng</h3>
+<p>Hoàn thành nhiệm vụ, gom sao, xem cảnh lịch sử, đọc thánh thư và thực hiện mục tiêu đều cho thêm “ánh sáng” và giúp bạn lên cấp. Chạm vào huy hiệu ánh sáng trên màn hình chính để xem cấp tiếp theo và phần thưởng (khung vàng cho thẻ nhân vật, phòng âm nhạc, câu thánh thư đặc biệt, tựa đề màu vàng).</p>
+
+
+
+</div><div class="sec"><h3>Chỉ dẫn cho người mới</h3>
+<p>Người chơi mới sẽ lần lượt thấy năm bong bóng chỉ dẫn trên màn hình chính. Chạm “Bỏ qua” để tắt, hoặc xem lại bằng “Xem lại phần chỉ dẫn” trong Cài đặt.</p>
+<figure class="shot"><img src="img/vi/tour.webp" alt="" loading="lazy"></figure>
+
+
+</div>
+</section>
+<section class="ch" id="adventure"><h2><span>3</span>Cuộc phiêu lưu</h2>
+<div class="sec"><h3>Chọn một thời đại</h3>
+
+<figure class="shot"><img src="img/vi/era.webp" alt="" loading="lazy"><b class="mk" style="left:13.54%;top:127.34%">1</b><b class="mk" style="left:28.94%;top:28.38%">2</b><b class="mk" style="left:20.33%;top:28.38%">3</b><b class="mk" style="left:37.64%;top:28.38%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chạm vào một thời đại trên bản đồ hoặc trong danh sách. Bạn có thể chơi thời đại nào cũng được, bất cứ lúc nào; nhiệm vụ cuối “Chôn giấu các bảng khắc bằng vàng” sẽ mở khi bạn xong tám thời đại kia.</li><li><b class="n">②</b>Kế hoạch đọc — đánh dấu các chương bạn đã đọc (chương 4).</li><li><b class="n">③</b>Bộ sưu tập — mọi thứ bạn đã gom được (chương 6).</li><li><b class="n">④</b>Hướng dẫn — mỗi thời đại một trang dành cho thầy cô và cha mẹ (chương 9).</li></ol>
+
+</div><div class="sec"><h3>Chọn nhân vật</h3>
+<p>Chọn một nhân vật trong thánh thư hoặc của trò chơi để cùng phiêu lưu. Không chọn được nhân vật phản diện, nhưng chọn được những người đã thay đổi tấm lòng. Mỗi nhân vật lên cấp riêng.</p>
+<figure class="shot"><img src="img/vi/hero.webp" alt="" loading="lazy"><b class="mk" style="left:72.18%;top:54.63%">1</b><b class="mk" style="left:18.61%;top:108.94%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chạm vào thẻ để xem lời giới thiệu ngắn và nguồn thánh thư.</li><li><b class="n">②</b>“Bắt đầu” đưa bạn đến các nhiệm vụ của thời đại đó.</li></ol>
+
+</div><div class="sec"><h3>Tài năng và đức tin</h3>
+<p>Mỗi vai có một tài năng. Trong lúc làm nhiệm vụ, hãy dùng tài năng bằng nút “✦” ở phía trên. Người bảo vệ che chở bạn khỏi lỗi kế tiếp, Người ghi chép bỏ bớt một đáp án sai hoặc chỉ ra mảnh kế tiếp, Nhà thám hiểm làm sáng lên những thứ cần tìm, Người chữa lành xóa một lỗi đã mắc, Sứ giả cho biết câu thánh thư làm căn cứ hoặc gợi ý, còn Người chỉ huy gọi bạn đồng hành đến giúp hoặc làm thời gian trôi chậm lại.</p><p>Đức tin không bao giờ bị tiêu hao mà chỉ tăng lên: khi bạn hoàn thành nhiệm vụ, chọn điều khiêm nhường, ghép xong câu thánh thư và xem các cảnh ánh sáng. Khi đức tin vượt 34 và 67, bạn được dùng tài năng hai hoặc ba lần trong mỗi nhiệm vụ. Dùng tài năng không làm giảm số sao; lượt chơi đó chỉ không được tính kỷ lục thời gian.</p>
+
+
+
+</div><div class="sec"><h3>Tấm lòng dân chúng</h3>
+<p>Lựa chọn của bạn đưa dân chúng qua các giai đoạn thịnh vượng, kiêu ngạo, gian khổ, khiêm nhường và hối cải. Màu sắc và những lời nói quanh bạn cũng đổi theo. Thịnh vượng cho thêm 10% điểm kinh nghiệm, hối cải cho thêm 20%; kiêu ngạo làm đức tin tăng chậm và bớt một lượt dùng tài năng; gian khổ làm các trò chơi canh đúng lúc nhanh hơn một chút; khiêm nhường làm đức tin tăng gấp đôi và thêm một lượt dùng tài năng. Với trẻ em, trò chơi không bao giờ khó hơn.</p>
+
+
+
+</div><div class="sec"><h3>Danh sách nhiệm vụ</h3>
+<p>Xong cả bốn nhiệm vụ thì thẻ thứ năm, “✨ Câu chuyện ẩn”, sẽ mở ra với một câu chuyện thánh thư ít người biết và các trò chơi mới (Xây đền thờ, Đêm không bóng tối và nhiều trò khác).</p>
+<figure class="shot"><img src="img/vi/adventure.webp" alt="" loading="lazy"><b class="mk" style="left:61.37%;top:147.15%">1</b><b class="mk" style="left:8.48%;top:132.80%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Mỗi thời đại có bốn nhiệm vụ theo thứ tự. Xong nhiệm vụ trước thì mở nhiệm vụ sau.</li><li><b class="n">②</b>Số sao (tối đa ★★★) và ⏱ thời gian tốt nhất được giữ trên thẻ. Khi chơi lại, chỉ kết quả tốt nhất được giữ.</li></ol>
+
+</div><div class="sec"><h3>Câu chuyện và lời thoại</h3>
+
+<figure class="shot"><img src="img/vi/talk.webp" alt="" loading="lazy"><b class="mk" style="left:30.65%;top:79.66%">1</b><b class="mk" style="left:50.00%;top:94.79%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tên người đang nói. Nhân vật trong thánh thư nói đúng nguyên văn thánh thư, hoặc nói những lời được ghi là “phỏng theo”, có nguồn trong ngoặc.</li><li><b class="n">②</b>Chạm ▸ hoặc chạm màn hình để sang câu tiếp theo. Trên bàn phím, bấm phím cách hoặc Enter.</li></ol>
+
+</div><div class="sec"><h3>Khám phá</h3>
+
+<figure class="shot"><img src="img/vi/explore.webp" alt="" loading="lazy"><b class="mk" style="left:28.18%;top:50.35%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chạm vào những chỗ lấp lánh để gom đồ vật hoặc gặp nhân vật. Ở mức Khó, nhãn tên được ẩn đi.</li></ol>
+
+</div><div class="sec"><h3>Mười tám loại trò chơi</h3>
+<p>Chín trò trong số này có phần làm mẫu ngắn khi bạn gặp lần đầu. Bấm “?” để xem lại bất cứ lúc nào; đồng hồ sẽ dừng trong lúc bạn xem.</p>
+
+
+<ul class="list"><li>Đóng thuyền — lắp các bộ phận theo thứ tự</li><li>Tìm đồ vật ẩn — tìm những thứ được giấu trong cảnh</li><li>Vượt biển và canh đúng lúc — đóng nắp khi sóng lớn đến (dùng phím cách cũng được)</li><li>Ẩn nấp — di chuyển khi lính canh không nhìn</li><li>Ghép câu thánh thư — xếp các mảnh của câu theo thứ tự</li><li>Li A Hô Na — đi theo cây kim, và chọn đức tin thay vì than phiền</li><li>Xây đền thờ — xếp từ hàng dưới cùng, đúng theo bản vẽ</li><li>Đêm không bóng tối — chạm vào các điềm triệu, đừng chạm vào mây</li><li>Gom đàn cừu — đi vòng ra phía ngoài và lùa cừu vào giữa (trẻ em chỉ cần chạm vào cừu)</li><li>Xoay lều — cho mọi cửa lều hướng về đền thờ</li><li>Nối manh mối — nối mỗi manh mối với điều nó cho biết</li><li>Tranh luận bằng thẻ thánh thư — đưa ra thẻ trả lời đúng nhất</li><li>Đắp đồn lũy — chia người làm việc mỗi ngày và đắp ba bức tường cho đều</li><li>Theo tiếng gọi trong bóng tối — đi về phía có tiếng gọi (có tai nghe thì càng tốt)</li><li>Ngôi làng sẻ chia — chia từ nhà có dư sang nhà đang thiếu</li><li>Bảng khắc ghi nhớ — ghi nhớ các dòng chữ rồi viết lại theo thứ tự (lời dặn của Am Ma Rôn, lá cờ tự do)</li><li>Nắm chặt thanh sắt — nhấn giữ nút cho đến khi tới cây sự sống (hoặc chạm một lần để nắm)</li><li>Câu đố và lựa chọn — nguồn thánh thư hiện ra cùng với đáp án</li></ul>
+</div><div class="sec"><h3>Hoàn thành nhiệm vụ</h3>
+<p>Nếu bạn rời nhiệm vụ giữa chừng, những phần đã xong vẫn được giữ lại. Bấm “Chơi tiếp” ở màn hình chính hoặc màn hình phiêu lưu để tiếp tục từ đó; số lỗi và thời gian được tính tiếp, chỉ trò chơi đang dở phải chơi lại. Nếu đổi độ khó, độ tuổi hoặc nhân vật thì nhiệm vụ bắt đầu lại từ đầu. Ở mức Khó, sai ba lần thì phải làm lại nhiệm vụ. Khi bạn hoàn thành một số nhiệm vụ lần đầu, một cảnh lịch sử (tranh kèm nhạc và phụ đề) sẽ hiện ra một lần; bạn có thể xem lại trong Bộ sưu tập.</p>
+<figure class="shot"><img src="img/vi/result.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:13.50%">1</b><b class="mk" style="left:50.00%;top:60.92%">2</b><b class="mk" style="left:56.28%;top:93.81%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Sao: càng ít lỗi và ít dùng gợi ý thì càng nhiều sao (ở mức Vừa và Khó, muốn đạt ★★★ thì không được có lỗi hay gợi ý nào).</li><li><b class="n">②</b>Thẻ câu chuyện cho buổi họp tối gia đình — một câu hỏi để cùng trò chuyện và một việc để thử làm trong tuần này. Bấm “Thêm vào mục tiêu của tôi” để giữ lại (chương 7).</li><li><b class="n">③</b>Đi thẳng đến nhiệm vụ tiếp theo.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="word"><h2><span>4</span>Trò chơi thánh thư</h2>
+<div class="sec"><h3>Câu thánh thư hôm nay · Thử thách thánh thư</h3>
+<p>Câu thánh thư hôm nay gồm năm câu hỏi chọn theo ngày (cùng một ngày thì ai cũng có câu hỏi giống nhau). Chơi mỗi ngày để nối dài chuỗi ngày liên tiếp.</p><p>Thử thách thánh thư gồm mười câu hỏi liền nhau; trả lời sai thì chuỗi đúng bị ngắt. Câu hỏi được lấy từ kho 92 câu.</p>
+<figure class="shot"><img src="img/vi/challenge.webp" alt="" loading="lazy"></figure>
+
+
+</div><div class="sec"><h3>Học thuộc thánh thư</h3>
+
+<figure class="shot"><img src="img/vi/memorize.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:39.08%">1</b><b class="mk" style="left:26.05%;top:60.03%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Mười hai câu then chốt. Cấp 1 chỉ trống vài từ, cấp 2 trống một nửa, cấp 3 chỉ còn chữ cái đầu.</li><li><b class="n">②</b>Chạm vào các từ bên dưới theo đúng thứ tự chỗ trống. Xong cả ba cấp thì được ●●●.</li></ol>
+
+</div><div class="sec"><h3>Chép câu thánh thư</h3>
+
+<figure class="shot"><img src="img/vi/copywork.webp" alt="" loading="lazy"><b class="mk" style="left:7.96%;top:30.56%">1</b><b class="mk" style="left:18.18%;top:30.56%">2</b><b class="mk" style="left:55.59%;top:127.59%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>In — tờ giấy có chữ mờ để viết theo, kèm chỗ ghi tên và ngày. Nút “In cả 12 câu” trong danh sách sẽ in mười hai tờ.</li><li><b class="n">②</b>Viết trên màn hình — viết theo bằng ngón tay hoặc bút trên máy tính bảng rồi lưu thành hình.</li><li><b class="n">③</b>Viết xong rồi — bỏ qua cấp 1 khi học thuộc câu đó.</li></ol>
+
+</div><div class="sec"><h3>Xếp thứ tự sách</h3>
+
+<figure class="shot"><img src="img/vi/shelf.webp" alt="" loading="lazy"><b class="mk" style="left:26.56%;top:42.50%">1</b><b class="mk" style="left:30.92%;top:60.38%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chỗ trống trên kệ: 3 quyển, rồi 7 quyển, rồi đủ cả 15 quyển.</li><li><b class="n">②</b>Chọn một quyển ở dưới rồi chạm vào chỗ trống của nó. Xong chặng 3 thì nhận huy hiệu “Bậc thầy xếp sách”.</li></ol>
+
+</div><div class="sec"><h3>Kế hoạch đọc Sách Mặc Môn</h3>
+
+<figure class="shot"><img src="img/vi/reading.webp" alt="" loading="lazy"><b class="mk" style="left:35.21%;top:42.47%">1</b><b class="mk" style="left:22.54%;top:57.35%">2</b><b class="mk" style="left:84.36%;top:50.85%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Kế hoạch: 1 hoặc 3 chương mỗi ngày, hay theo nhịp của bạn. Trò chơi cho biết ngày bạn sẽ đọc xong.</li><li><b class="n">②</b>Chạm vào chương đã đọc để chuyển sang màu xanh lá (chạm lần nữa để bỏ đánh dấu). Số ngày đọc liên tiếp cũng được đếm.</li><li><b class="n">③</b>📖 Đọc — mở chương tiếp theo trên trang mạng của Giáo Hội (trò chơi không chứa sẵn phần văn bản này).</li></ol>
+
+</div>
+</section>
+<section class="ch" id="together"><h2><span>5</span>Cùng nhau</h2>
+<div class="sec"><h3>👨‍👩‍👧 Buổi họp tối gia đình</h3>
+<p>Mở từ mục “Cùng nhau” trên màn hình chính. Chọn số người tham gia và một thời đại, trò chơi sẽ sắp sẵn các phần để cả nhà cùng làm trong khoảng 20 phút. Người hướng dẫn cho mọi người xem màn hình và bấm “Tiếp”. Phần nào cũng có thể bỏ qua; khi làm xong, buổi này được ghi là “Buổi họp tối gia đình” trong báo cáo hằng tuần (số sao và tiến trình không thay đổi).</p>
+
+<ol class="steps"><li><b class="n">①</b>Cùng đọc câu thánh thư (2 phút) — câu thánh thư chính của thời đại hiện ra với chữ lớn.</li><li><b class="n">②</b>Nghe câu chuyện (5 phút) — theo dõi chuyện kể trước giờ ngủ trong năm phút rồi quay lại.</li><li><b class="n">③</b>Cùng chơi (7 phút) — “Chơi hai người” nếu có hai người, “Đố vui gia đình” nếu có từ ba người trở lên, và lúc nào cũng có “Sân chơi”. Chạm “Về buổi họp tối gia đình” để quay lại.</li><li><b class="n">④</b>Chia sẻ (4 phút) — lần lượt trả lời câu hỏi. “Câu hỏi khác” sẽ hiện câu tiếp theo.</li><li><b class="n">⑤</b>Mục tiêu tuần này (2 phút) — chọn một việc để thêm vào “Mục tiêu của tôi”.</li></ol>
+
+</div><div class="sec"><h3>Sân chơi</h3>
+<p>Mở từ mục “Cùng nhau” trên màn hình chính. Bạn có thể chơi ngay bất cứ trò nào thuộc nhiệm vụ đã hoàn thành mà không cần xem câu chuyện. Chọn độ khó ngay tại đó; mỗi trò giữ lại kết quả ít lỗi nhất. Số sao và tiến trình không thay đổi, nên rất hợp cho lớp học hoặc buổi tối gia đình.</p>
+
+
+
+</div><div class="sec"><h3>Chơi hai người</h3>
+<p>Hai người trên một thiết bị thi đua (ghép câu thánh thư, đố vui, vượt sóng) hoặc hợp sức (ghép câu thánh thư, vượt biển, xoay lều, người đọc và người viết). Khi hợp sức thì không có thắng thua; hai người cùng nhận sao.</p>
+
+
+
+</div><div class="sec"><h3>Đố vui gia đình</h3>
+<p>Hiện câu hỏi thật lớn trên một tivi, máy chiếu hoặc máy tính bảng cho 2–4 đội. Chọn mọi thời đại hoặc một thời đại.</p>
+<figure class="shot"><img src="img/vi/quizshow.webp" alt="" loading="lazy"><b class="mk" style="left:34.66%;top:30.98%">1</b><b class="mk" style="left:50.00%;top:69.97%">2</b><b class="mk" style="left:65.03%;top:92.85%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Điểm của các đội.</li><li><b class="n">②</b>Người dẫn chạm “Xem đáp án” để hiện đáp án cùng nguồn, rồi chạm vào đội trả lời đúng (có thể chọn nhiều đội).</li><li><b class="n">③</b>Câu tiếp theo. Thứ hạng hiện ra khi kết thúc.</li></ol>
+
+</div><div class="sec"><h3>Trang trí cảnh</h3>
+
+<figure class="shot"><img src="img/vi/stickers.webp" alt="" loading="lazy"><b class="mk" style="left:63.28%;top:-15.81%">1</b><b class="mk" style="left:8.59%;top:70.97%">2</b><b class="mk" style="left:55.91%;top:89.66%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chọn phông nền — vào thời đại nào thì phông nền của thời đại đó được mở.</li><li><b class="n">②</b>Nhân vật, đồ vật và bong bóng thoại. Nhân vật là những người bạn đã gặp trong nhiệm vụ. Kéo để di chuyển; có thể phóng lớn, thu nhỏ, lật hoặc xóa.</li><li><b class="n">③</b>Lưu thành hình — tải về dưới dạng tệp hình ảnh.</li></ol>
+
+</div><div class="sec"><h3>🌙 Chuyện kể trước giờ ngủ</h3>
+<p>Thưởng thức câu chuyện của một thời đại qua tranh, nhạc và phụ đề, không có trò chơi. Giọng đọc hiện có bằng tiếng Hàn và tiếng Anh. Thời đại nào xem hết sẽ có dấu 🌙.</p>
+<figure class="shot"><img src="img/vi/bedtime.webp" alt="" loading="lazy"><b class="mk" style="left:36.95%;top:94.94%">1</b><b class="mk" style="left:45.20%;top:94.94%">2</b><b class="mk" style="left:54.61%;top:94.94%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>⏸ Tạm dừng / ▶ Tiếp tục</li><li><b class="n">②</b>⏭ Câu tiếp theo</li><li><b class="n">③</b>⏲ Hẹn giờ ngủ — sau 10, 20 hoặc 30 phút, âm thanh nhỏ dần rồi tắt.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="collection"><h2><span>6</span>Bộ sưu tập</h2>
+<div class="sec"><h3>Các mục trong Bộ sưu tập</h3>
+<p>Gồm các biên sử bạn đã gom được, sổ nhân vật, huy hiệu (18 huy hiệu), cảnh lịch sử để xem lại, thẻ câu chuyện, những người giữ biên sử và từ điển nhỏ.</p>
+<figure class="shot"><img src="img/vi/collection.webp" alt="" loading="lazy"><b class="mk" style="left:15.74%;top:32.12%">1</b><b class="mk" style="left:41.59%;top:32.12%">2</b><b class="mk" style="left:54.61%;top:32.12%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Sổ nhân vật — chạm vào thẻ để xem lời giới thiệu và các nhiệm vụ có nhân vật đó.</li><li><b class="n">②</b>Thẻ câu chuyện — xem lại các thẻ dành cho buổi họp tối gia đình và thêm vào mục tiêu của bạn.</li><li><b class="n">③</b>Những người giữ biên sử — xem phần bên dưới.</li></ol>
+
+</div><div class="sec"><h3>Những người giữ biên sử</h3>
+<p>Xem 23 người đã truyền lại biên sử, từ Nê Phi đến Mô Rô Ni và đến Joseph Smith vào năm 1823. Người bạn đã gặp sẽ hiện khuôn mặt; chạm vào để xem lời giới thiệu và nguồn thánh thư.</p>
+<figure class="shot"><img src="img/vi/lineage.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:72.35%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chạm vào một người để mở lời giới thiệu.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="life"><h2><span>7</span>Mục tiêu của tôi và báo cáo hằng tuần</h2>
+<div class="sec"><h3>Mục tiêu của tôi</h3>
+<p>Giữ tối đa ba việc “thử làm trong tuần này” lấy từ thẻ câu chuyện. Mở bằng “Mục tiêu của tôi” trên màn hình chính.</p>
+<figure class="shot"><img src="img/vi/promises.webp" alt="" loading="lazy"><b class="mk" style="left:70.23%;top:40.25%">1</b><b class="mk" style="left:50.00%;top:58.63%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Khi đã làm xong, chạm “Tôi đã làm”, viết thêm một dòng cảm nghĩ nếu muốn, rồi bấm “✓ Ghi lại”. Mỗi mục tiêu đã thực hiện được +5 ánh sáng. Bạn tự đánh dấu việc mình đã làm.</li><li><b class="n">②</b>Mục tiêu đã thực hiện được giữ lại cùng ngày tháng và cảm nghĩ của bạn.</li></ol>
+
+</div><div class="sec"><h3>Báo cáo hằng tuần cho cha mẹ</h3>
+<p>Cài đặt → “Báo cáo hằng tuần cho cha mẹ”. Một trang ghi lại nhiệm vụ, câu chuyện ẩn, câu đã thuộc, chương đã đọc, chuỗi ngày liên tiếp, mục tiêu và mục tiêu đã thực hiện trong tuần này (thứ Hai đến Chủ Nhật), cùng tổng cộng từ trước đến nay. Bản ghi này chỉ nằm trong thiết bị này.</p>
+<figure class="shot"><img src="img/vi/report.webp" alt="" loading="lazy"><b class="mk" style="left:9.49%;top:30.75%">1</b><b class="mk" style="left:17.56%;top:30.75%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Lùi lại từng tuần một.</li><li><b class="n">②</b>In — chỉ in trang báo cáo.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="settings"><h2><span>8</span>Cài đặt</h2>
+<div class="sec"><h3>Cửa sổ cài đặt</h3>
+<p>Bạn cũng đổi được ngôn ngữ, độ tuổi, độ khó, âm thanh, âm thanh cảnh, giảm chuyển động và màu rõ nét (chữ và viền đậm hơn) tại đây.</p>
+<figure class="shot"><img src="img/vi/settings.webp" alt="" loading="lazy"><b class="mk" style="left:36.09%;top:52.28%">1</b><b class="mk" style="left:36.09%;top:40.91%">2</b><b class="mk" style="left:63.91%;top:52.28%">3</b><b class="mk" style="left:63.91%;top:58.53%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Cỡ chữ — Vừa, Lớn, Rất lớn.</li><li><b class="n">②</b>Đọc to lời thoại — giọng đọc hiện chỉ có bằng tiếng Hàn và tiếng Anh; trong tiếng Việt, lời thoại hiện bằng chữ. Khi bật “Tự động chuyển lời thoại”, câu tiếp theo sẽ tự hiện ra.</li><li><b class="n">③</b>Ô lưu của tôi — lưu hoặc tải tiến trình trong ba ô, tạo mã để chuyển sang thiết bị khác, và chơi lại từ đầu.</li><li><b class="n">④</b>Báo cáo hằng tuần cho cha mẹ (chương 7).</li></ol>
+
+</div><div class="sec"><h3>Giải thích từ</h3>
+<p>Trong câu chuyện và câu đố, 40 từ khó (lá cờ tự do, vị tiên kiến, giao ước…) có gạch chân bằng dấu chấm. Chạm vào từ để xem nghĩa đơn giản và một câu thánh thư có từ đó; câu chuyện sẽ không chuyển tiếp. Trong mỗi nhiệm vụ, một từ chỉ được gạch chân ở lần xuất hiện đầu tiên, và bạn có thể tắt bằng “Giải thích từ” trong Cài đặt. “Từ điển nhỏ” trong Bộ sưu tập có đủ tất cả các từ. Phần nghĩa là lời giải thích đơn giản của trò chơi, có tham khảo Sách Hướng Dẫn Thánh Thư của Giáo Hội.</p>
+
+
+
+</div><div class="sec"><h3>Chơi không cần mạng</h3>
+<p>Khi chơi trên trang web, hãy chạm “Chơi không cần mạng: tải tất cả về” trong Cài đặt một lần để lưu tranh và âm thanh vào thiết bị. Sau đó bạn có thể chơi mà không cần mạng. Ứng dụng thì chơi được không cần mạng ngay từ đầu.</p>
+
+
+
+</div><div class="sec"><h3>Thánh thư bằng hai ngôn ngữ · báo bản dịch</h3>
+<p>Chọn “Ngôn ngữ thứ hai cho thánh thư” trong Cài đặt, cùng một câu thánh thư sẽ hiện bằng cả hai ngôn ngữ khi học thuộc và trong giờ gia đình. Nếu bản dịch nghe chưa tự nhiên, hãy mở “Báo bản dịch chưa tự nhiên” trong Cài đặt, chọn câu, viết câu bạn đề nghị rồi sao chép để gửi cho chúng tôi. Trò chơi không tự gửi gì cả.</p>
+
+
+
+</div>
+</section>
+<section class="ch" id="teach"><h2><span>9</span>Dành cho thầy cô và cha mẹ</h2>
+<div class="sec"><h3>Trang hướng dẫn</h3>
+<p>“Hướng dẫn” ở màn hình thời đại — mỗi thời đại một trang, gồm cốt truyện, câu thánh thư chính, câu hỏi cho từng nhiệm vụ, câu chuyện ẩn và gợi ý cho 15 phút. Khi in, chỉ trang hướng dẫn được in ra. Trang web cũng có phần này.</p>
+<figure class="shot"><img src="img/vi/guide.webp" alt="" loading="lazy"><b class="mk" style="left:20.29%;top:41.38%">1</b><b class="mk" style="left:7.96%;top:33.19%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Chạm vào số của thời đại để chuyển trang.</li><li><b class="n">②</b>In.</li></ol>
+
+</div><div class="sec"><h3>Buổi họp tối gia đình trong 15 phút</h3>
+
+
+
+<ul class="list"><li>Đọc thánh thư (3 phút) — cùng nhau đọc to câu thánh thư chính của thời đại</li><li>Chơi (8 phút) — một người làm nhiệm vụ, những người còn lại cổ vũ</li><li>Chia sẻ (3 phút) — dùng câu hỏi trên thẻ câu chuyện ở màn hình kết quả</li><li>Mục tiêu tuần này (1 phút) — “Thêm vào mục tiêu của tôi”</li></ul>
+</div><div class="sec"><h3>Trong lớp học hoặc lớp giáo lý</h3>
+
+
+
+<ul class="list"><li>Đố vui gia đình trên tivi của lớp — ôn lại một thời đại</li><li>Dùng các tờ chép câu thánh thư làm bài tập về nhà — “In cả 12 câu”</li><li>Trò xếp thứ tự sách để luyện tra thánh thư</li><li>Dùng một chuyện kể trước giờ ngủ để mở đầu bài học</li></ul>
+</div>
+</section>
+<section class="ch" id="faq"><h2><span>10</span>Hỏi và đáp</h2>
+<div class="sec"><h3>Tiến trình của tôi bị mất</h3>
+<p>Tiến trình chỉ được lưu trong trình duyệt (hoặc ứng dụng) của thiết bị đó. Xóa dữ liệu trình duyệt có thể làm mất tiến trình. Để an toàn, hãy lưu vào “Ô lưu của tôi” hoặc tạo mã chuyển. Nếu bạn đã đổi hồ sơ gia đình, hãy chọn lại người ban đầu bằng nút tên trên màn hình chính.</p>
+
+
+
+</div><div class="sec"><h3>Không có âm thanh</h3>
+<p>Hãy kiểm tra xem “Âm thanh” trong Cài đặt đã bật chưa và điện thoại có đang ở chế độ im lặng không. Trình duyệt chỉ phát được âm thanh sau khi bạn chạm vào màn hình một lần.</p>
+
+
+
+</div><div class="sec"><h3>Chữ nhỏ hoặc khó đọc</h3>
+<p>Hãy thử “Cỡ chữ” và “Màu rõ nét” trong Cài đặt. Chạm vào từ được gạch chân để xem nghĩa.</p>
+
+
+
+</div><div class="sec"><h3>Quá dễ hoặc quá khó</h3>
+<p>Hãy đổi độ khó trong Cài đặt. Ở mức Khó, thời gian báo trước ngắn hơn, các đáp án được xáo trộn, và sai ba lần thì phải làm lại.</p>
+
+
+
+</div><div class="sec"><h3>Quyền riêng tư</h3>
+<p>Không có quảng cáo, công cụ phân tích hay đăng nhập; không thông tin nào bị thu thập hoặc gửi đi đâu cả. Chi tiết: plates.mathmckay.kr/privacy.html · Liên hệ: kimhk35@ajou.ac.kr</p>
+
+
+
+</div>
+</section>
+<p class="note">Trò chơi này là sáng tác cá nhân, không phải sản phẩm chính thức của Giáo Hội Các Thánh Hữu Ngày Sau của Chúa Giê Su Ky Tô. Các câu thánh thư được trích theo bản chính thức của Giáo Hội; Chúa Giê Su Ky Tô và Đức Chúa Cha chỉ được thể hiện bằng ánh sáng.</p>
+</main></div>
+</body></html>

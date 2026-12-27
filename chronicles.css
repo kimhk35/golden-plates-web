@@ -115,10 +115,13 @@ svg {width:1.35em;height:1.35em;fill:none;stroke:currentColor;stroke-width:1.5;s
 .brand {gap:12px;align-items:center;color:var(--gold);font:700 20px/1.2 var(--serif);margin-right:auto}
 .brand svg {height:41px;width:41px;stroke-width:1.7}
 .nav {gap:2.5vw;font-size:15px;color:#ffeecf;font-weight:550;text-shadow:0 2px 9px #000}
-.nav a,.shortcuts a,.lang button {min-height:44px;display:flex;align-items:center}
+.nav a,.shortcuts a {min-height:44px;display:flex;align-items:center}
 .lang {padding:1px;border:1px solid #ffdf973f;border-radius:8px;background:#020b18a8;font-size:13px}
-.lang button {min-width:44px;justify-content:center;padding:0 11px;border-radius:6px;color:#eee}
-.lang [aria-pressed=true] {color:#ffe0a0;background:#ffd58225;font-weight:750}
+.lang svg {width:20px;height:20px;margin-left:10px;flex:none;color:#ffe0a0;fill:none;stroke:currentColor;stroke-width:1.5}
+.lang select {min-height:44px;padding:0 8px;border:0;background:none;color:#ffe0a0;font:inherit;font-weight:650;cursor:pointer}
+.lang option {color:#eee;background:#0b1826}
+.lang:focus-within {outline:2px solid #ffe0a0;outline-offset:2px}
+.lang select:focus {outline:none}
 .in {width:100%;padding-block:clamp(50px,6vw,112px) clamp(62px,7vw,116px)}
 .kicker {display:flex;align-items:center;gap:14px;color:#edce94;font:600 clamp(11px,1vw,16px)/1.4 Georgia,serif;letter-spacing:.21em}
 .kicker:before {content:"";width:42px;height:1px;background:linear-gradient(90deg,#eacc8600,#eacc86)}
@@ -127,7 +130,7 @@ h1 {display:table;font-weight:750;font-size:clamp(54px,6.2vw,106px);letter-spaci
 @supports (background-clip:text) {
  h1 {background:linear-gradient(#fff9de 20%,#ffeaaf 46%,#e8bb74 82%,#ffecb3);background-clip:text;color:transparent}
 }
-:lang(en) h1 {font-size:clamp(44px,5.2vw,84px);max-width:11.6em;letter-spacing:-.048em;line-height:1.08}
+:root:not(:lang(ko)) h1 {font-size:clamp(44px,5.2vw,84px);max-width:11.6em;letter-spacing:-.048em;line-height:1.08}
 .in p {font-size:clamp(16px,1.32vw,21px);color:#eeeef0;margin:0 0 1.7em;max-width:min(46vw,25em);line-height:1.85;text-shadow:0 2px 10px #000;text-wrap:pretty}
 .actions {gap:14px;flex-wrap:wrap}
 .btn {width:fit-content;font-size:18px;font-weight:750;justify-content:center;gap:12px;min-height:59px;padding:13px 32px;border-radius:8px;background:linear-gradient(160deg,#ffeaac,#edc174 65%,#d9a14e);border:1px solid #fce4a1;color:#1d1812;box-shadow:0 4px 0 #885820,0 10px 28px #0b071466,inset 0 0 0 3px #ffeebb55;transition:transform .2s,filter .2s}
@@ -301,7 +304,7 @@ dialog::backdrop {background:#020810e6;}
 @media(max-width:760px) {
  .topline {padding-block:14px;gap:10px}
  .brand {max-width:60%;gap:8px;font-size:17px}
- :lang(en) .brand {font-size:15px;max-width:190px}
+ :root:not(:lang(ko)) .brand {font-size:15px;max-width:190px}
  .brand svg {width:33px;height:33px}
  .nav,.count {display:none}
  .hero {justify-content:flex-start;--height:clamp(330px,54svh,520px);min-height:0}
@@ -313,7 +316,7 @@ dialog::backdrop {background:#020810e6;}
  .kicker {font-size:10px;letter-spacing:.16em}
  .kicker:before {display:none}
  h1 {margin:8px auto;font-size:clamp(38px,11.5vw,65px)}
- :lang(en) h1 {font-size:clamp(35px,9vw,50px)}
+ :root:not(:lang(ko)) h1 {font-size:clamp(35px,9vw,50px)}
  .in p {max-width:27em;margin:10px auto 22px;font-size:15px;line-height:1.75;text-wrap:balance}
  .btn {padding:12px 15px;gap:7px;min-height:51px;font-size:16px;flex:1}
  .actions {max-width:530px;margin:auto;gap:10px}
@@ -370,7 +373,7 @@ dialog::backdrop {background:#020810e6;}
  :root {--space:15px}
  .btn {font-size:14px}
  .shortcuts {gap:6px;font-size:12px}
- .lang button {padding:0 8px}
+ .lang select {padding:0 2px}
  .viewer {padding:10px}
 }
 @media(max-height:510px) and (orientation:landscape) {
@@ -398,16 +401,16 @@ dialog::backdrop {background:#020810e6;}
  #art:has(.frame.zoom) #pageIndex {display:none}
 }
 @media(min-width:761px) and (max-width:920px) {
- :lang(en) .nav {display:none}
+ :root:not(:lang(ko)) .nav {display:none}
 }
 #exhibit:has(#poster:not([hidden])) .model {height:clamp(220px,56vw,60svh)}
 #model:has(canvas[hidden]) canvas {display:none}
-:lang(en) .shortcuts {gap:10px}
+:root:not(:lang(ko)) .shortcuts {gap:10px}
 @media(max-width:460px) {
- :lang(en) .shortcuts {font-size:12px;gap:6px}
- :lang(en) .shortcuts a+a:before {margin-right:6px}
- :lang(en) .shortcuts a:last-child {text-align:left;max-width:125px;line-height:1.35}
- :lang(en) .btn {font-size:14px;padding-inline:6px}
+ :root:not(:lang(ko)) .shortcuts {font-size:12px;gap:6px}
+ :root:not(:lang(ko)) .shortcuts a+a:before {margin-right:6px}
+ :root:not(:lang(ko)) .shortcuts a:last-child {text-align:left;max-width:125px;line-height:1.35}
+ :root:not(:lang(ko)) .btn {font-size:14px;padding-inline:6px}
 }
 
 #watch {display:flex;align-items:center;gap:11px;position:absolute;z-index:1;left:70.4%;top:83%;transform:translate(-50%,-50%);font-size:16px;font-weight:650;white-space:nowrap;line-height:1.4;letter-spacing:.01em;padding:10px 19px 10px 12px;border:1px solid #eac484a1;border-radius:32px;color:#ffe7b7;background:linear-gradient(140deg,#172633eb,#050e19df);box-shadow:inset 0 0 0 3px #dfb37010,0 6px 22px #0009;backdrop-filter:blur(8px)}
@@ -463,3 +466,20 @@ dialog::backdrop {background:#020810e6;}
  #cinema .film-caption,#cinema.expanded .film-caption {grid-column:1;grid-row:2;font-size:clamp(14px,2vw,17px);line-height:1.35;min-height:2.7em;margin:6px auto 8px}
 }
 .feat a[href="play/#ending"]{display:inline-flex;align-items:center;color:inherit;min-height:40px;font-weight:700;text-underline-offset:4px}
+
+/* 10개 언어 글꼴 */
+:root:lang(ja) {--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; --sans:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif}
+:root:lang(zh) {--serif:"Songti TC","Noto Serif TC","PMingLiU",serif; --sans:"PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:root:is(:lang(tl),:lang(ru),:lang(vi)) {--serif:"Noto Serif",Cambria,"Palatino Linotype","Times New Roman",serif; --sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+:root:not(:lang(ko)) body {font-family:var(--sans,"Noto Sans KR",system-ui,sans-serif)}
+:root:is(:lang(ja),:lang(zh)) body {word-break:normal;word-break:auto-phrase;line-break:strict}
+/* 긴 언어: 아래로 내려오는 글자가 잘리지 않게, 바로 가기 줄이 인트로 단추와 겹치지 않게 */
+:root:not(:lang(ko)) h1 {padding-bottom:.14em;margin-bottom:.1em}
+@media(min-width:761px) and (max-width:940px) {
+ :root:not(:lang(ko)) .shortcuts {flex-wrap:wrap;gap:0 10px;max-width:43vw}
+ :root:not(:lang(ko)) .shortcuts a {min-height:36px}
+}
+@media(min-width:941px) {
+ :root:not(:lang(ko)) .shortcuts {flex-wrap:wrap;gap:0 14px;max-width:min(46vw,640px)}
+ :root:not(:lang(ko)) #watch {top:86%;left:73%}
+}

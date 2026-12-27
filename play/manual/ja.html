@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>金版の年代記 — 使い方</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2117;--sub:#7a6a55;--gold:#a8741a;--line:#e3d6bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all}
+:root:lang(ja) {--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; --sans:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif}
+:root:lang(zh) {--serif:"Songti TC","Noto Serif TC","PMingLiU",serif; --sans:"PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:root:is(:lang(tl),:lang(ru),:lang(vi)) {--serif:"Noto Serif",Cambria,"Palatino Linotype","Times New Roman",serif; --sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+:root:not(:lang(ko)) body {font-family:var(--sans,"Noto Sans KR",system-ui,sans-serif)}
+:root:is(:lang(ja),:lang(zh)) body {word-break:normal;word-break:auto-phrase;line-break:strict}
+.wrap{display:grid;grid-template-columns:230px 1fr;gap:0;max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:20px 14px;border-right:1px solid var(--line);background:#f3ead8}
+nav b{display:block;color:var(--gold);margin-bottom:6px}nav ol{padding-left:1.1em;margin:0}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
+nav .pr{margin-top:14px;width:100%;min-height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+main{padding:20px 28px 60px;min-width:0}
+.cover{text-align:center;padding:40px 10px 30px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.cover img{width:120px;height:120px;border-radius:24px;box-shadow:0 8px 30px #0003}
+.cover h1{font-size:2rem;margin:.4em 0 .1em}.cover p{color:var(--sub);margin:.2em 0}
+.ch{padding-top:8px}.ch h2{display:flex;align-items:center;gap:10px;font-size:1.6rem;margin:28px 0 8px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.ch h2 span{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-size:1.2rem}
+.sec{margin:14px 0 22px}.sec h3{font-size:1.15rem;margin:.4em 0;color:#5a3d14}
+.shot{position:relative;margin:10px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 4px 14px #0001}
+.shot img{display:block;width:100%;height:auto}
+.mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#e8452c;color:#fff;font-weight:800;font-size:16px;line-height:30px;text-align:center;box-shadow:0 0 0 3px #fff,0 3px 8px #0006}
+.steps{list-style:none;padding:0;margin:8px 0}.steps li{display:flex;gap:8px;margin:6px 0}.steps .n{color:#e8452c;font-size:1.25rem;line-height:1.4;flex:0 0 auto}
+.list li{margin:4px 0}
+.note{color:var(--sub);font-size:.9rem;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:14px 16px 40px}.mk{width:24px;height:24px;line-height:24px;font-size:13px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151c;--card:#1b1f2a;--ink:#efe6d2;--sub:#b3a88f;--line:#343a4a}nav{background:#181c26}.sec h3{color:#e9c77d}}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  body{background:#fff;font-size:11.5pt}.wrap{display:block}nav{display:none}main{padding:0}
+  .cover{height:250mm;display:flex;flex-direction:column;justify-content:center;border:0;break-after:page}
+  .cover img{width:150px;height:150px}.cover h1{font-size:28pt}
+  .toc-print{display:block!important;break-after:page}.toc-print ol{font-size:14pt;line-height:2.2}
+  .ch{break-before:page}.ch h2{margin-top:0}.shot,.steps li,.sec h3{break-inside:avoid}.sec h3{break-after:avoid}
+  .shot{box-shadow:none}.mk{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 0 0 2px #fff}
+}
+.toc-print{display:none}
+</style></head><body>
+<div class="wrap">
+<nav><b>目次</b><ol><li><a href="#start">1. はじめに</a></li><li><a href="#title">2. タイトル画面</a></li><li><a href="#adventure">3. 冒険</a></li><li><a href="#word">4. 聖文の遊び</a></li><li><a href="#together">5. みんなで</a></li><li><a href="#collection">6. コレクション</a></li><li><a href="#life">7. わたしの目標と週間レポート</a></li><li><a href="#settings">8. 設定</a></li><li><a href="#teach">9. 先生と保護者の方へ</a></li><li><a href="#faq">10. よくある質問</a></li></ol><button class="pr" type="button" onclick="window.print()" data-testid="manual-print">🖨 PDFで保存 · 印刷</button></nav>
+<main>
+<div class="cover"><img src="../img/icon-512.png" alt=""><h1>金版の年代記 — 使い方</h1><p>モルモン書の九つの時代をめぐる、家族の冒険ゲーム</p><p>バージョン1.2 · 2026年12月</p><p>https://plates.mathmckay.kr</p></div>
+<div class="toc-print"><h2>目次</h2><ol><li>はじめに</li><li>タイトル画面</li><li>冒険</li><li>聖文の遊び</li><li>みんなで</li><li>コレクション</li><li>わたしの目標と週間レポート</li><li>設定</li><li>先生と保護者の方へ</li><li>よくある質問</li></ol></div>
+
+<section class="ch" id="start"><h2><span>1</span>はじめに</h2>
+<div class="sec"><h3>どこで遊べますか</h3>
+<p>plates.mathmckay.kr を開けば、すぐに遊べます。Windows・macOS・Androidのアプリもあります。アプリにはゲームのすべてが入っていて、インターネットがなくても遊べます。</p><p>インストールのときに、「Windows によって PC が保護されました」(Windows)、「開発元を確認できない」(macOS)、「提供元不明のアプリ」(Android)といった表示が出ることがあります。個人が作った無料アプリで、会社の署名がないためです。Windowsでは「詳細情報 → 実行」を選び、macOSではアプリを右クリックして「開く」を選び、Androidではインストールを許可してください。</p>
+
+
+
+</div><div class="sec"><h3>言語を選ぶ</h3>
+
+<figure class="shot"><img src="img/ja/language.webp" alt="" loading="lazy"><b class="mk" style="left:34.82%;top:52.86%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>一覧から自分の言語をタップします。あとから「設定」で変えられます。</li></ol>
+
+</div><div class="sec"><h3>遊ぶ人と難しさ</h3>
+
+<figure class="shot"><img src="img/ja/age.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:48.81%">1</b><b class="mk" style="left:31.04%;top:78.03%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>「子ども」「青少年」「大人」から選びます。「子ども」では文章がやさしくなり、遊びもゆったりして、時間は計りません。</li><li><b class="n">②</b>難しさ(やさしい・ふつう・難しい)を選びます。「ふつう」と「難しい」で取った星は、光が多くたまります。</li></ol>
+
+</div><div class="sec"><h3>家族プロフィール</h3>
+<p>家族で一台の端末を使うときは、一人ずつプロフィールを作ります(最大6人)。進み具合、星、読んだ記録、目標、レポート、セーブ枠は、一人ずつ別々に残ります。</p>
+<figure class="shot"><img src="img/ja/profiles.webp" alt="" loading="lazy"><b class="mk" style="left:21.50%;top:40.75%">1</b><b class="mk" style="left:25.97%;top:33.81%">2</b><b class="mk" style="left:64.25%;top:40.75%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>カードをタップすると、その人に切り替わります。</li><li><b class="n">②</b>✏で名前と顔を変えます。今遊んでいる人でなければ、削除もできます(確認のため、もう一度タップします)。</li><li><b class="n">③</b>「家族を追加」で人を増やします。新しい人は言語の設定だけを引き継ぎ、年齢を選ぶところから始めます。</li></ol>
+
+</div>
+</section>
+<section class="ch" id="title"><h2><span>2</span>タイトル画面</h2>
+<div class="sec"><h3>タイトル画面の見方</h3>
+
+<figure class="shot"><img src="img/ja/title.webp" alt="" loading="lazy"><b class="mk" style="left:36.49%;top:50.82%">1</b><b class="mk" style="left:26.30%;top:93.57%">2</b><b class="mk" style="left:22.48%;top:81.00%">3</b><b class="mk" style="left:31.79%;top:81.00%">4</b><b class="mk" style="left:12.95%;top:4.88%">5</b><b class="mk" style="left:92.56%;top:5.00%">6</b><b class="mk" style="left:86.29%;top:5.00%">7</b></figure>
+<ol class="steps"><li><b class="n">①</b>「冒険を始める」 — 時代を選んでミッションをします(3章)。</li><li><b class="n">②</b>「今日やること」 — 次のミッション、今日の聖句、今日読む章が並びます。タップするとその画面へ移り、終えたものには✓が付きます。</li><li><b class="n">③</b>「聖文」 — 聖文の遊び(4章)。</li><li><b class="n">④</b>「みんなで」 — 何人かで楽しむ遊び(5章)。</li><li><b class="n">⑤</b>今遊んでいる人(家族プロフィール)。タップすると「だれが遊びますか？」が開きます。</li><li><b class="n">⑥</b>設定(8章)。</li><li><b class="n">⑦</b>❓ — 今の画面のヘルプ。どの画面でも使えます。</li></ol>
+
+</div><div class="sec"><h3>光レベル</h3>
+<p>ミッションを終える、星を集める、歴史の場面を見る、聖文を読む、目標を実行する。そのたびに「光」がたまり、レベルが上がります。タイトル画面の光のマークをタップすると、次のレベルとごほうび(人物カードの金の枠、音楽室、特別な聖句、金色のタイトル)が見られます。</p>
+
+
+
+</div><div class="sec"><h3>はじめての人へのガイド</h3>
+<p>はじめて遊ぶときは、タイトル画面で五つの吹き出しが順番に案内します。「スキップ」で閉じられ、設定の「ガイドをもう一度見る」でいつでも見直せます。</p>
+<figure class="shot"><img src="img/ja/tour.webp" alt="" loading="lazy"></figure>
+
+
+</div>
+</section>
+<section class="ch" id="adventure"><h2><span>3</span>冒険</h2>
+<div class="sec"><h3>時代を選ぶ</h3>
+
+<figure class="shot"><img src="img/ja/era.webp" alt="" loading="lazy"><b class="mk" style="left:13.54%;top:122.69%">1</b><b class="mk" style="left:22.28%;top:25.75%">2</b><b class="mk" style="left:15.34%;top:25.75%">3</b><b class="mk" style="left:27.99%;top:25.75%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>地図か一覧で時代をタップします。どの時代もいつでも遊べます。最後のミッション「金版を埋める」は、ほかの八つの時代を終えると開きます。</li><li><b class="n">②</b>読書計画 — 読んだ章に印を付けます(4章)。</li><li><b class="n">③</b>コレクション — 集めたものをまとめて見られます(6章)。</li><li><b class="n">④</b>案内 — 先生と保護者のための、時代ごとに一枚の案内です(9章)。</li></ol>
+
+</div><div class="sec"><h3>人物を選ぶ</h3>
+<p>一緒に冒険する人物を、聖文の人物やゲームの人物から選びます。悪役は選べませんが、心を改めた人物は選べます。レベルは人物ごとに上がります。</p>
+<figure class="shot"><img src="img/ja/hero.webp" alt="" loading="lazy"><b class="mk" style="left:72.18%;top:53.32%">1</b><b class="mk" style="left:18.61%;top:108.94%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>カードをタップすると、短い紹介と聖文の出典が出ます。</li><li><b class="n">②</b>「冒険を始める」で、その時代のミッション一覧へ進みます。</li></ol>
+
+</div><div class="sec"><h3>才能と信仰</h3>
+<p>人物の役割ごとに、才能が一つあります。ミッション中に、画面の上の「✦」ボタンで使います。守護者は次のミスを防ぎ、記録者は間違った答えを消すか次のピースを教え、探検家は探し物を光らせます。癒し手はミスを一つなかったことにし、使者はもとになる聖句やヒントを伝え、指揮官は仲間の助けを呼ぶか時間をゆっくりにします。</p><p>信仰は使っても減らず、育っていくだけです。ミッションを終えたとき、謙遜な選択をしたとき、聖句パズルを完成させたとき、光の場面を見たときに育ちます。34と67を超えると、一つのミッションで才能を二度、三度と使えるようになります。才能を使っても星は減りません。その回のタイムが記録されないだけです。</p>
+
+
+
+</div><div class="sec"><h3>民の心</h3>
+<p>あなたの選択によって、民の心は繁栄・高慢・苦難・謙遜・悔い改めの間を移り変わります。画面の色合いや、聞こえてくる人々の言葉も変わります。繁栄では経験値が10%、悔い改めでは20%多くもらえます。高慢では信仰の伸びが遅くなり、才能を使える回数が一回減ります。苦難ではタイミングを合わせる遊びが少し速くなります。謙遜では信仰が二倍の速さで育ち、才能を使える回数が一回増えます。「子ども」では、難しくなることはありません。</p>
+
+
+
+</div><div class="sec"><h3>ミッション一覧</h3>
+<p>四つとも終えると、五枚目のカード「✨ かくれた物語」が開きます。あまり知られていない聖文の物語と、新しい遊び(神殿づくり、暗くならない夜など)が楽しめます。</p>
+<figure class="shot"><img src="img/ja/adventure.webp" alt="" loading="lazy"><b class="mk" style="left:61.37%;top:145.52%">1</b><b class="mk" style="left:8.48%;top:132.80%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>どの時代にも四つのミッションがあり、順番に進めます。一つ終えると次が開きます。</li><li><b class="n">②</b>星(最高★★★)と⏱の最高記録がカードに残ります。もう一度遊んでも、残るのはいちばんよい記録だけです。</li></ol>
+
+</div><div class="sec"><h3>物語とせりふ</h3>
+
+<figure class="shot"><img src="img/ja/talk.webp" alt="" loading="lazy"><b class="mk" style="left:28.94%;top:79.66%">1</b><b class="mk" style="left:50.00%;top:94.79%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>話している人の名前です。聖文の人物のせりふは、聖文の本文か、「意訳」と記したもので、かっこの中に出典があります。</li><li><b class="n">②</b>▸か画面をタップすると、次のせりふへ進みます。キーボードではスペースキーかEnterキーを押します。</li></ol>
+
+</div><div class="sec"><h3>見て回る</h3>
+
+<figure class="shot"><img src="img/ja/explore.webp" alt="" loading="lazy"><b class="mk" style="left:28.18%;top:50.35%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>光っている所をタップして、物を集めたり人に会ったりします。「難しい」では名札が隠れています。</li></ol>
+
+</div><div class="sec"><h3>十八種類の遊び</h3>
+<p>このうち九つの遊びでは、はじめてのときに短いお手本が出ます。「？」を押せばいつでも見直せて、見ている間は時間が止まります。</p>
+
+
+<ul class="list"><li>船づくり — 部品を順番に組み立てる</li><li>もの探し — 場面の中に隠れた物を見つける</li><li>航海とタイミング — 大波が来たらふたを閉める(スペースキーも使えます)</li><li>かくれる — 見張りが見ていないすきに動く</li><li>聖句パズル — 聖句のピースを順番に並べる</li><li>リアホナ — 指針の示す道を進み、不平ではなく信仰を選ぶ</li><li>神殿づくり — 設計図どおりに、いちばん下の段から積む</li><li>暗くならない夜 — しるしをタップし、雲には触れない</li><li>羊集め — 羊の外側に回り込んで、真ん中へ集める(「子ども」では羊をタップ)</li><li>天幕回し — すべての入り口を神殿に向ける</li><li>手がかりつなぎ — 手がかりと、そこから分かることを結び付ける</li><li>聖句カードで答える — 相手の言葉にぴったり答えるカードを出す</li><li>とりでづくり — その日の働き手を分けて、三つの城壁を同じように高くする</li><li>暗闇の声 — 呼ぶ声のするほうへ進む(イヤホンがあると分かりやすくなります)</li><li>分け合う村 — たくさんある家から、足りない家へ分ける</li><li>記憶の版 — 言葉を覚えて、順番に刻む(アマロンの頼み、自由の旗)</li><li>鉄の棒につかまる — 木に着くまでボタンを押し続ける(一度のタップでつかまる操作にも変えられます)</li><li>クイズと選択 — 出典は、答えが出るときに表示される</li></ul>
+</div><div class="sec"><h3>ミッション完了</h3>
+<p>ミッションを途中でやめても、終えたところまでは残ります。タイトル画面か冒険の画面の「続きから」で、そこから再開できます。ミスの数と時間は引き継がれ、途中だった遊びだけが最初からになります。難しさ・年齢・人物を変えると、ミッションの最初からです。「難しい」では、ミスが三回になるとミッションをやり直します。ミッションによっては、はじめて終えたときに歴史の場面(絵と音楽、字幕の語り)が一度流れます。「コレクション」でもう一度見られます。</p>
+<figure class="shot"><img src="img/ja/result.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:13.50%">1</b><b class="mk" style="left:50.00%;top:56.37%">2</b><b class="mk" style="left:54.15%;top:93.81%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>星：ミスとヒントが少ないほど増えます(「ふつう」と「難しい」では、どちらもなければ★★★)。</li><li><b class="n">②</b>家庭の夕べの物語カード — 話し合いの質問と、今週やってみること。「わたしの目標に入れる」で残しておけます(7章)。</li><li><b class="n">③</b>そのまま次のミッションへ進みます。</li></ol>
+
+</div>
+</section>
+<section class="ch" id="word"><h2><span>4</span>聖文の遊び</h2>
+<div class="sec"><h3>今日の聖句 · 聖文チャレンジ</h3>
+<p>「今日の聖句」は、日付ごとに決まる五つの問題です(同じ日はだれでも同じ問題)。毎日続けると、連続日数が伸びます。</p><p>「聖文チャレンジ」は、十問に続けて答えます。間違えると連続記録が途切れます。問題は全部で92問の中から出ます。</p>
+<figure class="shot"><img src="img/ja/challenge.webp" alt="" loading="lazy"></figure>
+
+
+</div><div class="sec"><h3>聖句を覚える</h3>
+
+<figure class="shot"><img src="img/ja/memorize.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:36.68%">1</b><b class="mk" style="left:35.71%;top:55.23%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>大切な聖句が十二あります。レベル1は数か所、レベル2は半分が空欄になり、レベル3は最初の文字だけが見えます。</li><li><b class="n">②</b>空欄に合う言葉を順番にタップします。三つのレベルを終えると●●●になります。</li></ol>
+
+</div><div class="sec"><h3>聖句の書き写し</h3>
+
+<figure class="shot"><img src="img/ja/copywork.webp" alt="" loading="lazy"><b class="mk" style="left:9.39%;top:30.56%">1</b><b class="mk" style="left:18.66%;top:30.56%">2</b><b class="mk" style="left:54.21%;top:127.59%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>印刷 — 名前と日付の欄が付いた、なぞり書きの用紙です。一覧の「12の聖句をすべて印刷」を押すと、すべての聖句をまとめて印刷できます。</li><li><b class="n">②</b>画面に書く — タブレットの画面を指やペンでなぞり、絵として保存できます。</li><li><b class="n">③</b>書き終えました — その聖句は、「聖句を覚える」のレベル1を飛ばせます。</li></ol>
+
+</div><div class="sec"><h3>書の順番あそび</h3>
+
+<figure class="shot"><img src="img/ja/shelf.webp" alt="" loading="lazy"><b class="mk" style="left:26.56%;top:42.50%">1</b><b class="mk" style="left:27.07%;top:60.38%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>本棚の空いている所です。はじめは3書、次は7書、最後は15書すべてを並べます。</li><li><b class="n">②</b>下から書を選び、合う空きをタップします。3段階目を終えると、バッジ「本棚の名人」がもらえます。</li></ol>
+
+</div><div class="sec"><h3>モルモン書の読書計画</h3>
+
+<figure class="shot"><img src="img/ja/reading.webp" alt="" loading="lazy"><b class="mk" style="left:35.21%;top:42.41%">1</b><b class="mk" style="left:22.54%;top:57.22%">2</b><b class="mk" style="left:84.40%;top:50.72%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>計画：毎日1章か3章、または自分のペースで。読み終わる日も分かります。</li><li><b class="n">②</b>読んだ章をタップすると緑色になります(もう一度タップすると元に戻ります)。続けて読んだ日数も数えます。</li><li><b class="n">③</b>📖 読む — 次の章を教会のウェブサイトで開きます(本文はゲームの中には入っていません)。</li></ol>
+
+</div>
+</section>
+<section class="ch" id="together"><h2><span>5</span>みんなで</h2>
+<div class="sec"><h3>👨‍👩‍👧 家庭の夕べ</h3>
+<p>タイトル画面の「みんなで」から開きます。参加する人数と時代を選ぶと、約20分のプログラムになります。進行役が画面を見せながら「次へ」を押します。どれを飛ばしてもかまいません。終えると、週間レポートに「家庭の夕べ」として残ります(星と進み具合は変わりません)。</p>
+
+<ol class="steps"><li><b class="n">①</b>一緒に読む聖句(2分) — その時代の中心の聖句を大きく表示します。</li><li><b class="n">②</b>この時代のお話を聞く(5分) — 時間になるまで「おやすみ物語」を楽しみ、ここに戻ります。</li><li><b class="n">③</b>みんなで遊ぶ(7分) — 二人なら「ふたりで遊ぶ」、三人以上なら「家族クイズ」。「あそび広場」はいつでも選べます。「家庭の夕べに戻る」を押すと戻ります。</li><li><b class="n">④</b>物語カードで話す(4分) — 質問に順番に答えます。「別の質問」で次の質問が出ます。</li><li><b class="n">⑤</b>今週の目標を決める(2分) — 一つ選んで「わたしの目標」に入れます。</li></ol>
+
+</div><div class="sec"><h3>あそび広場</h3>
+<p>タイトル画面の「みんなで」から開きます。終えたミッションのゲームを、物語なしですぐに遊べます。難しさはその場で選べて、ゲームごとにいちばん少ないミスの数が残ります。星や進み具合は変わらないので、クラスや家庭の夕べで一つのゲームだけ遊びたいときにも便利です。</p>
+
+
+
+</div><div class="sec"><h3>ふたりで遊ぶ</h3>
+<p>一台の端末で、ふたりが勝負したり(聖句、クイズ、波)、力を合わせたりします(聖句、航海、天幕回し、読んで書いて)。力を合わせる遊びに勝ち負けはなく、星をふたりで一緒にもらいます。</p>
+
+
+
+</div><div class="sec"><h3>家族クイズ</h3>
+<p>テレビやプロジェクター、タブレットの一つの画面に問題を大きく映し、2–4チームで競います。出題範囲は、すべての時代か、一つの時代から選びます。</p>
+<figure class="shot"><img src="img/ja/quizshow.webp" alt="" loading="lazy"><b class="mk" style="left:36.86%;top:30.98%">1</b><b class="mk" style="left:50.00%;top:63.25%">2</b><b class="mk" style="left:63.61%;top:86.13%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>チームの得点。</li><li><b class="n">②</b>進行役が「答えを見る」を押すと、答えと出典が出ます。続けて、正解したチームをタップします(いくつでも選べます)。</li><li><b class="n">③</b>次の問題へ進みます。最後に順位が出ます。</li></ol>
+
+</div><div class="sec"><h3>場面づくり</h3>
+
+<figure class="shot"><img src="img/ja/stickers.webp" alt="" loading="lazy"><b class="mk" style="left:63.28%;top:-15.81%">1</b><b class="mk" style="left:7.42%;top:70.97%">2</b><b class="mk" style="left:54.32%;top:89.66%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>背景を選びます。訪れた時代の背景が使えるようになります。</li><li><b class="n">②</b>人物、小物、吹き出し。人物は、ミッションで出会った人たちです。ドラッグして動かし、大きく・小さく・裏返す・消すができます。</li><li><b class="n">③</b>絵を保存 — 画像としてダウンロードします。</li></ol>
+
+</div><div class="sec"><h3>🌙 おやすみ物語</h3>
+<p>時代の物語を、遊びなしで、絵と字幕と音楽でゆっくり楽しめます(声での読み上げは韓国語と英語だけです)。最後まで見た時代には🌙が付きます。</p>
+<figure class="shot"><img src="img/ja/bedtime.webp" alt="" loading="lazy"><b class="mk" style="left:38.43%;top:94.94%">1</b><b class="mk" style="left:46.19%;top:94.94%">2</b><b class="mk" style="left:54.17%;top:94.94%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>⏸ 一時停止 / ▶ 再生</li><li><b class="n">②</b>⏭ 次のせりふへ</li><li><b class="n">③</b>⏲ おやすみタイマー — 10分、20分、30分のうち選んだ時間がたつと、音が少しずつ小さくなって終わります。</li></ol>
+
+</div>
+</section>
+<section class="ch" id="collection"><h2><span>6</span>コレクション</h2>
+<div class="sec"><h3>コレクションの中身</h3>
+<p>集めた記録、人物図鑑、バッジ(18個)、もう一度見られる歴史の場面、物語カード、記録を受け継いだ人々、言葉の辞典があります。</p>
+<figure class="shot"><img src="img/ja/collection.webp" alt="" loading="lazy"><b class="mk" style="left:13.52%;top:32.12%">1</b><b class="mk" style="left:34.14%;top:32.12%">2</b><b class="mk" style="left:44.19%;top:32.12%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>人物図鑑 — カードをタップすると、紹介と登場するミッションが出ます。</li><li><b class="n">②</b>物語カード — 家庭の夕べのカードを見直して、目標に入れられます。</li><li><b class="n">③</b>記録を受け継いだ人々 — 下の説明をご覧ください。</li></ol>
+
+</div><div class="sec"><h3>記録を受け継いだ人々</h3>
+<p>ニーファイからモロナイへ、そして1823年のジョセフ・スミスへと、記録を受け継いだ23人を順番に見られます。出会った人物は顔が表示され、タップすると短い紹介と聖文の出典が出ます。</p>
+<figure class="shot"><img src="img/ja/lineage.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:69.35%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>人物をタップすると、紹介が開きます。</li></ol>
+
+</div>
+</section>
+<section class="ch" id="life"><h2><span>7</span>わたしの目標と週間レポート</h2>
+<div class="sec"><h3>わたしの目標</h3>
+<p>物語カードの「今週やってみること」を、三つまで入れておけます。タイトル画面の「わたしの目標」から開きます。</p>
+<figure class="shot"><img src="img/ja/promises.webp" alt="" loading="lazy"><b class="mk" style="left:70.19%;top:36.31%">1</b><b class="mk" style="left:50.00%;top:51.70%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>やってみたら「✓ 実行しました」をタップし、よければひとこと感想を書いて記録します。目標を一つ実行するごとに光 +5。実行したかどうかは、自分で印を付けます。</li><li><b class="n">②</b>実行した目標は、日付と感想と一緒に残ります。</li></ol>
+
+</div><div class="sec"><h3>保護者向け週間レポート</h3>
+<p>「設定」→「保護者向け週間レポート」。今週(月曜〜日曜)に終えたミッション、かくれた物語、覚えた聖句、読んだ章、今日の聖句の連続日数、目標と実行した目標、これまでの合計を一枚で見られます。記録はこの端末の中だけに残ります。</p>
+<figure class="shot"><img src="img/ja/report.webp" alt="" loading="lazy"><b class="mk" style="left:7.84%;top:30.75%">1</b><b class="mk" style="left:15.69%;top:30.75%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>一週ずつ前に戻って見られます。</li><li><b class="n">②</b>印刷 — レポートだけを印刷します。</li></ol>
+
+</div>
+</section>
+<section class="ch" id="settings"><h2><span>8</span>設定</h2>
+<div class="sec"><h3>設定の画面</h3>
+<p>言語、年齢、難しさ、音、場面の音、動きを減らす、くっきりした色(文字と枠線を濃くします)も、ここで変えられます。</p>
+<figure class="shot"><img src="img/ja/settings.webp" alt="" loading="lazy"><b class="mk" style="left:36.09%;top:52.28%">1</b><b class="mk" style="left:36.09%;top:40.91%">2</b><b class="mk" style="left:63.91%;top:52.28%">3</b><b class="mk" style="left:63.91%;top:58.53%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>文字の大きさ — ふつう・大きい・とても大きい。</li><li><b class="n">②</b>せりふを読み上げる — 声での読み上げは、韓国語と英語で使えます。日本語では、せりふは文字で表示されます。「せりふを自動で進める」をオンにすると、自動で次へ進みます。</li><li><b class="n">③</b>わたしのセーブ枠 — 三つの枠へのセーブとロード、別の端末への引き継ぎコード、最初からのやり直しができます。</li><li><b class="n">④</b>保護者向け週間レポート(7章)。</li></ol>
+
+</div><div class="sec"><h3>言葉の説明</h3>
+<p>物語とクイズに出てくる難しい言葉40語(旗、聖見者、聖約など)には、点線の下線が付いています。タップすると、やさしい意味と、その言葉が出てくる節が見られます。せりふは先に進みません。下線は、一つのミッションの中で最初に出たときだけ付きます。設定の「言葉の説明」でオフにもできます。コレクションの「言葉の辞典」では、すべての言葉をまとめて見られます。意味は、教会の「聖句ガイド」を参考にして、ゲームがつけたやさしい説明です。</p>
+
+
+
+</div><div class="sec"><h3>オフラインで遊ぶ</h3>
+<p>ウェブサイトで遊ぶときは、設定の「オフラインで遊ぶ：すべてダウンロード」を一度押しておくと、絵と音が端末に保存され、インターネットがなくても遊べます。アプリは、はじめからオフラインで遊べます。</p>
+
+
+
+</div><div class="sec"><h3>聖句を2つの言語で · 不自然な訳を知らせる</h3>
+<p>設定の「聖句をいっしょに表示する言語」でもう一つ言語を選ぶと、聖句の暗記と家庭の夕べで、同じ聖句が2つの言語で表示されます。訳が不自然なときは、設定の「不自然な訳を知らせる」で文を選び、直した文を書いてコピーし、送ってください。自動で送られるものはありません。</p>
+
+
+
+</div>
+</section>
+<section class="ch" id="teach"><h2><span>9</span>先生と保護者の方へ</h2>
+<div class="sec"><h3>案内</h3>
+<p>時代選びの画面にある「案内」です。時代ごとに、あらすじ、中心の聖句、ミッションごとの質問、かくれた物語、15分の進め方の例を一枚にまとめました。印刷すると、案内のページだけが出ます。ウェブサイトにもあります。</p>
+<figure class="shot"><img src="img/ja/guide.webp" alt="" loading="lazy"><b class="mk" style="left:20.23%;top:38.94%">1</b><b class="mk" style="left:9.39%;top:30.75%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>時代の番号をタップして切り替えます。</li><li><b class="n">②</b>印刷します。</li></ol>
+
+</div><div class="sec"><h3>15分でできる家庭の夕べ</h3>
+
+
+
+<ul class="list"><li>聖句を読む(3分) — その時代の中心の聖句を、一緒に声に出して読む</li><li>ゲーム(8分) — 一人がミッションをし、ほかの人は応援する</li><li>話し合う(3分) — 結果画面の物語カードの質問を使う</li><li>今週の目標(1分) — 「わたしの目標に入れる」</li></ul>
+</div><div class="sec"><h3>レッスンやセミナリーで</h3>
+
+
+
+<ul class="list"><li>教室のテレビで「家族クイズ」 — 一つの時代を選んで復習</li><li>「聖句の書き写し」の用紙を宿題に — 「12の聖句をすべて印刷」</li><li>「書の順番あそび」で、聖文を探す練習</li><li>「おやすみ物語」をレッスンの導入に</li></ul>
+</div>
+</section>
+<section class="ch" id="faq"><h2><span>10</span>よくある質問</h2>
+<div class="sec"><h3>進み具合が消えてしまいました</h3>
+<p>進み具合は、その端末のブラウザ(またはアプリ)の中だけに保存されます。ブラウザのデータを消すと、なくなることがあります。「わたしのセーブ枠」にセーブするか、引き継ぎコードを作っておくと安心です。家族プロフィールを切り替えた場合は、タイトル画面の名前ボタンで元の人を選んでください。</p>
+
+
+
+</div><div class="sec"><h3>音が出ません</h3>
+<p>設定で「音」がオンになっているか、スマートフォンがマナーモードになっていないかを確かめてください。ブラウザでは、画面を一度タップしてから音が出るようになります。</p>
+
+
+
+</div><div class="sec"><h3>文字が小さい、見えにくい</h3>
+<p>設定の「文字の大きさ」と「くっきりした色」を試してください。下線の付いた言葉は、タップすると意味が見られます。</p>
+
+
+
+</div><div class="sec"><h3>やさしすぎる、難しすぎる</h3>
+<p>設定で難しさを変えてください。「難しい」では、合図の時間が短くなり、選択肢の順番が入れ替わり、ミスが三回になるとやり直しになります。</p>
+
+
+
+</div><div class="sec"><h3>プライバシー</h3>
+<p>広告、分析ツール、ログインはありません。情報を集めたり、外部に送ったりすることもありません。詳しくは plates.mathmckay.kr/privacy.html をご覧ください。お問い合わせ：kimhk35@ajou.ac.kr</p>
+
+
+
+</div>
+</section>
+<p class="note">このゲームは個人の創作であり、末日聖徒イエス・キリスト教会の公式制作物ではありません。聖文の引用は教会の公式の本文に従い、イエス・キリストと父なる神は光だけで表しています。</p>
+</main></div>
+</body></html>

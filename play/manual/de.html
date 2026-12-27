@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Die Chronik der goldenen Platten – Handbuch</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2117;--sub:#7a6a55;--gold:#a8741a;--line:#e3d6bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all}
+:root:lang(ja) {--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; --sans:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif}
+:root:lang(zh) {--serif:"Songti TC","Noto Serif TC","PMingLiU",serif; --sans:"PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:root:is(:lang(tl),:lang(ru),:lang(vi)) {--serif:"Noto Serif",Cambria,"Palatino Linotype","Times New Roman",serif; --sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+:root:not(:lang(ko)) body {font-family:var(--sans,"Noto Sans KR",system-ui,sans-serif)}
+:root:is(:lang(ja),:lang(zh)) body {word-break:normal;word-break:auto-phrase;line-break:strict}
+.wrap{display:grid;grid-template-columns:230px 1fr;gap:0;max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:20px 14px;border-right:1px solid var(--line);background:#f3ead8}
+nav b{display:block;color:var(--gold);margin-bottom:6px}nav ol{padding-left:1.1em;margin:0}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
+nav .pr{margin-top:14px;width:100%;min-height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+main{padding:20px 28px 60px;min-width:0}
+.cover{text-align:center;padding:40px 10px 30px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.cover img{width:120px;height:120px;border-radius:24px;box-shadow:0 8px 30px #0003}
+.cover h1{font-size:2rem;margin:.4em 0 .1em}.cover p{color:var(--sub);margin:.2em 0}
+.ch{padding-top:8px}.ch h2{display:flex;align-items:center;gap:10px;font-size:1.6rem;margin:28px 0 8px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.ch h2 span{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-size:1.2rem}
+.sec{margin:14px 0 22px}.sec h3{font-size:1.15rem;margin:.4em 0;color:#5a3d14}
+.shot{position:relative;margin:10px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 4px 14px #0001}
+.shot img{display:block;width:100%;height:auto}
+.mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#e8452c;color:#fff;font-weight:800;font-size:16px;line-height:30px;text-align:center;box-shadow:0 0 0 3px #fff,0 3px 8px #0006}
+.steps{list-style:none;padding:0;margin:8px 0}.steps li{display:flex;gap:8px;margin:6px 0}.steps .n{color:#e8452c;font-size:1.25rem;line-height:1.4;flex:0 0 auto}
+.list li{margin:4px 0}
+.note{color:var(--sub);font-size:.9rem;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:14px 16px 40px}.mk{width:24px;height:24px;line-height:24px;font-size:13px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151c;--card:#1b1f2a;--ink:#efe6d2;--sub:#b3a88f;--line:#343a4a}nav{background:#181c26}.sec h3{color:#e9c77d}}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  body{background:#fff;font-size:11.5pt}.wrap{display:block}nav{display:none}main{padding:0}
+  .cover{height:250mm;display:flex;flex-direction:column;justify-content:center;border:0;break-after:page}
+  .cover img{width:150px;height:150px}.cover h1{font-size:28pt}
+  .toc-print{display:block!important;break-after:page}.toc-print ol{font-size:14pt;line-height:2.2}
+  .ch{break-before:page}.ch h2{margin-top:0}.shot,.steps li,.sec h3{break-inside:avoid}.sec h3{break-after:avoid}
+  .shot{box-shadow:none}.mk{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 0 0 2px #fff}
+}
+.toc-print{display:none}
+</style></head><body>
+<div class="wrap">
+<nav><b>Inhalt</b><ol><li><a href="#start">1. Erste Schritte</a></li><li><a href="#title">2. Der Startbildschirm</a></li><li><a href="#adventure">3. Das Abenteuer</a></li><li><a href="#word">4. Spiele zu den Schriften</a></li><li><a href="#together">5. Gemeinsam</a></li><li><a href="#collection">6. Die Sammlung</a></li><li><a href="#life">7. Meine Vorsätze und der Wochenbericht</a></li><li><a href="#settings">8. Einstellungen</a></li><li><a href="#teach">9. Für Lehrer und Eltern</a></li><li><a href="#faq">10. Fragen und Antworten</a></li></ol><button class="pr" type="button" onclick="window.print()" data-testid="manual-print">🖨 Als PDF speichern · Drucken</button></nav>
+<main>
+<div class="cover"><img src="../img/icon-512.png" alt=""><h1>Die Chronik der goldenen Platten – Handbuch</h1><p>Ein Abenteuer für die ganze Familie durch neun Epochen des Buches Mormon</p><p>Version 1.2 · Dezember 2026</p><p>https://plates.mathmckay.kr</p></div>
+<div class="toc-print"><h2>Inhalt</h2><ol><li>Erste Schritte</li><li>Der Startbildschirm</li><li>Das Abenteuer</li><li>Spiele zu den Schriften</li><li>Gemeinsam</li><li>Die Sammlung</li><li>Meine Vorsätze und der Wochenbericht</li><li>Einstellungen</li><li>Für Lehrer und Eltern</li><li>Fragen und Antworten</li></ol></div>
+
+<section class="ch" id="start"><h2><span>1</span>Erste Schritte</h2>
+<div class="sec"><h3>Wo du spielen kannst</h3>
+<p>Spiel sofort auf plates.mathmckay.kr oder installiere die App für Windows, macOS oder Android. Die Apps enthalten das ganze Spiel und laufen ohne Internet.</p><p>Beim Installieren kann ein Hinweis erscheinen: „Der Computer wurde durch Windows geschützt“, „nicht verifizierter Entwickler“ (macOS) oder „unbekannte Quellen“ (Android). Das liegt daran, dass dies eine kostenlose, privat entwickelte App ohne Firmensignatur ist. Wähle unter Windows „Weitere Informationen → Trotzdem ausführen“, klick unter macOS mit der rechten Maustaste auf die App und wähle „Öffnen“, und erlaube unter Android die Installation.</p>
+
+
+
+</div><div class="sec"><h3>Sprache wählen</h3>
+
+<figure class="shot"><img src="img/de/language.webp" alt="" loading="lazy"></figure>
+<ol class="steps"><li><b class="n">①</b>Tippe auf deine Sprache. Du kannst sie später in den Einstellungen ändern.</li></ol>
+
+</div><div class="sec"><h3>Wer spielt und wie schwer es ist</h3>
+
+<figure class="shot"><img src="img/de/age.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:49.23%">1</b><b class="mk" style="left:31.04%;top:79.01%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Wähle Kind, Jugendliche oder Erwachsene. Für Kinder sind die Texte einfacher und die Spiele leichter, und es läuft keine Zeit mit.</li><li><b class="n">②</b>Wähle eine Schwierigkeit (Leicht, Normal, Schwer). Sterne auf Normal und Schwer bringen zusätzliches Licht.</li></ol>
+
+</div><div class="sec"><h3>Familienprofile</h3>
+<p>Wenn ihr euch in der Familie ein Gerät teilt, legt für jede Person ein Profil an (bis zu 6). Fortschritt, Sterne, gelesene Kapitel, Vorsätze, Bericht und Speicherplätze hat dann jede Person für sich.</p>
+<figure class="shot"><img src="img/de/profiles.webp" alt="" loading="lazy"><b class="mk" style="left:21.50%;top:43.00%">1</b><b class="mk" style="left:25.97%;top:36.25%">2</b><b class="mk" style="left:64.25%;top:43.00%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tippe auf eine Karte, um zu dieser Person zu wechseln.</li><li><b class="n">②</b>Mit ✏ änderst du Name und Gesicht. Wer gerade nicht spielt, kann auch gelöscht werden (zum Bestätigen zweimal tippen).</li><li><b class="n">③</b>Mit „Person hinzufügen“ kommen weitere Familienmitglieder dazu. Eine neue Person übernimmt die Sprache und wählt zuerst ihr Alter.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="title"><h2><span>2</span>Der Startbildschirm</h2>
+<div class="sec"><h3>Startbildschirm</h3>
+
+<figure class="shot"><img src="img/de/title.webp" alt="" loading="lazy"><b class="mk" style="left:36.49%;top:53.55%">1</b><b class="mk" style="left:26.30%;top:96.30%">2</b><b class="mk" style="left:20.72%;top:83.73%">3</b><b class="mk" style="left:31.63%;top:83.73%">4</b><b class="mk" style="left:13.31%;top:4.88%">5</b><b class="mk" style="left:90.15%;top:5.00%">6</b><b class="mk" style="left:81.64%;top:5.00%">7</b></figure>
+<ol class="steps"><li><b class="n">①</b>„Abenteuer starten“ – wähle eine Epoche und spiel Missionen (Kapitel 3).</li><li><b class="n">②</b>„Heute“ – deine nächste Mission, die Schriftstelle des Tages und das Kapitel für heute. Tippe darauf, um direkt dorthin zu gelangen. Erledigtes bekommt ein ✓.</li><li><b class="n">③</b>„Schriften“ – Spiele zu den heiligen Schriften (Kapitel 4).</li><li><b class="n">④</b>„Gemeinsam“ – Spiele für mehrere (Kapitel 5).</li><li><b class="n">⑤</b>Wer gerade spielt (Familienprofil). Tippe darauf, um „Wer spielt?“ zu öffnen.</li><li><b class="n">⑥</b>Einstellungen (Kapitel 8).</li><li><b class="n">⑦</b>❓ – Hilfe zum aktuellen Bildschirm. Probier es überall aus.</li></ol>
+
+</div><div class="sec"><h3>Lichtstufe</h3>
+<p>Wenn du Missionen abschließt, Sterne sammelst, Geschichtsszenen ansiehst, in den Schriften liest und Vorsätze umsetzt, sammelst du „Licht“ und steigst eine Stufe höher. Tippe auf dem Startbildschirm auf das Lichtabzeichen, um die nächste Stufe und die Belohnungen zu sehen (Goldrahmen für Personenkarten, Musikzimmer, besondere Verse, goldener Titel).</p>
+
+
+
+</div><div class="sec"><h3>Einführung für Neue</h3>
+<p>Wer neu ist, bekommt auf dem Startbildschirm fünf Sprechblasen zu sehen. Mit „Überspringen“ schließt du sie, und mit „Einführung noch einmal zeigen“ in den Einstellungen siehst du sie wieder.</p>
+<figure class="shot"><img src="img/de/tour.webp" alt="" loading="lazy"></figure>
+
+
+</div>
+</section>
+<section class="ch" id="adventure"><h2><span>3</span>Das Abenteuer</h2>
+<div class="sec"><h3>Eine Epoche wählen</h3>
+
+<figure class="shot"><img src="img/de/era.webp" alt="" loading="lazy"><b class="mk" style="left:13.54%;top:127.34%">1</b><b class="mk" style="left:30.59%;top:28.38%">2</b><b class="mk" style="left:23.23%;top:28.38%">3</b><b class="mk" style="left:37.66%;top:28.38%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tippe auf der Karte oder in der Liste auf eine Epoche. Du kannst jede Epoche jederzeit spielen. Nur die letzte Mission, „Die goldenen Platten vergraben“, öffnet sich erst nach den anderen acht Epochen.</li><li><b class="n">②</b>Leseplan – hake die Kapitel ab, die du gelesen hast (Kapitel 4).</li><li><b class="n">③</b>Sammlung – alles, was du gesammelt hast (Kapitel 6).</li><li><b class="n">④</b>Leitfaden – zu jeder Epoche eine Seite für Lehrer und Eltern (Kapitel 9).</li></ol>
+
+</div><div class="sec"><h3>Eine Person wählen</h3>
+<p>Wähle, mit wem du das Abenteuer erlebst: mit einer Person aus den heiligen Schriften oder einer Figur aus dem Spiel. Bösewichte stehen nicht zur Wahl, Menschen, die umgekehrt sind, dagegen schon. Jede Person steigt für sich Stufe um Stufe auf.</p>
+<figure class="shot"><img src="img/de/hero.webp" alt="" loading="lazy"><b class="mk" style="left:72.18%;top:54.38%">1</b><b class="mk" style="left:18.61%;top:108.94%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tippe auf eine Karte, dann siehst du eine kurze Beschreibung und die Schriftstelle dazu.</li><li><b class="n">②</b>Mit „Abenteuer starten“ kommst du zu den Missionen dieser Epoche.</li></ol>
+
+</div><div class="sec"><h3>Talente und Glaube</h3>
+<p>Zu jeder Rolle gehört ein Talent. Du setzt es während einer Mission mit dem Knopf „✦“ oben ein. Beschützer fangen deinen nächsten Fehler ab, Schreiber entfernen eine falsche Antwort oder zeigen das nächste Teil, Entdecker lassen aufleuchten, was du suchst, Heiler machen einen Fehler ungeschehen, Gesandte nennen dir die Schriftstelle oder geben einen Hinweis, und Anführer holen einen Gefährten dazu oder verlangsamen die Zeit.</p><p>Glaube wird nie verbraucht, er wächst nur: wenn du Missionen abschließt, demütige Entscheidungen triffst, Verspuzzles löst und Szenen des Lichts siehst. Über 34 und über 67 kannst du dein Talent zwei- oder dreimal pro Mission einsetzen. Deine Sterne werden dadurch nicht weniger; es wird nur keine Bestzeit gespeichert.</p>
+
+
+
+</div><div class="sec"><h3>Das Herz des Volkes</h3>
+<p>Deine Entscheidungen führen das Volk durch Wohlstand, Stolz, Not, Demut und Umkehr. Dabei verändern sich die Farben und das, was die Menschen um dich herum sagen. Wohlstand bringt 10 % und Umkehr 20 % mehr XP. Bei Stolz wächst der Glaube langsamer, und du kannst dein Talent einmal weniger einsetzen. In der Not laufen Spiele, bei denen es auf den richtigen Moment ankommt, etwas schneller. Bei Demut wächst der Glaube doppelt so schnell, und du kannst dein Talent einmal mehr einsetzen. Für Kinder wird es nie schwerer.</p>
+
+
+
+</div><div class="sec"><h3>Missionsliste</h3>
+<p>Hast du alle vier geschafft, öffnet sich eine fünfte Karte: „✨ Verborgene Geschichte“, mit einer weniger bekannten Geschichte aus den Schriften und neuen Spielen (Tempel bauen, Nacht ohne Finsternis und andere).</p>
+<figure class="shot"><img src="img/de/adventure.webp" alt="" loading="lazy"><b class="mk" style="left:61.37%;top:152.03%">1</b><b class="mk" style="left:8.41%;top:134.83%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Jede Epoche hat vier Missionen, die du der Reihe nach spielst. Ist eine geschafft, öffnet sich die nächste.</li><li><b class="n">②</b>Sterne (bis zu ★★★) und ⏱ Bestzeiten bleiben auf der Karte. Wenn du noch einmal spielst, zählt nur dein bestes Ergebnis.</li></ol>
+
+</div><div class="sec"><h3>Geschichte und Gespräche</h3>
+
+<figure class="shot"><img src="img/de/talk.webp" alt="" loading="lazy"><b class="mk" style="left:30.03%;top:75.78%">1</b><b class="mk" style="left:50.00%;top:94.81%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Wer gerade spricht. Personen aus den Schriften sagen den Schrifttext selbst oder Sätze, die mit „sinngemäß nach“ gekennzeichnet sind. Die Quelle steht in Klammern.</li><li><b class="n">②</b>Tippe auf ▸ oder auf den Bildschirm, dann kommt die nächste Zeile. Auf der Tastatur: Leertaste oder Eingabetaste.</li></ol>
+
+</div><div class="sec"><h3>Umsehen</h3>
+
+<figure class="shot"><img src="img/de/explore.webp" alt="" loading="lazy"><b class="mk" style="left:28.18%;top:46.47%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tippe auf die leuchtenden Stellen, um Dinge zu sammeln oder Menschen zu treffen. Auf Schwer sind die Namensschilder ausgeblendet.</li></ol>
+
+</div><div class="sec"><h3>Achtzehn Arten von Spielen</h3>
+<p>Neun der Spiele zeigen beim ersten Mal ein kurzes Beispiel. Mit „?“ kannst du es jederzeit wieder ansehen. Solange du zusiehst, bleibt die Uhr stehen.</p>
+
+
+<ul class="list"><li>Wasserfahrzeug bauen – die Teile in der richtigen Reihenfolge</li><li>Suchbild – finde, was in der Szene versteckt ist</li><li>Seereise und Timing – schließ die Luke, wenn eine große Welle kommt (die Leertaste geht auch)</li><li>Verstecken – geh weiter, wenn die Wache nicht hinsieht</li><li>Verspuzzle – bring die Versteile in die richtige Reihenfolge</li><li>Liahona – folge dem Zeiger und wähle Glauben statt Murren</li><li>Tempel bauen – nach dem Bauplan, von der untersten Reihe an</li><li>Nacht ohne Finsternis – tippe auf die Zeichen und lass die Wolken in Ruhe</li><li>Herden sammeln – geh außen um die Schafe herum und treib sie zur Mitte (Kinder tippen auf die Schafe)</li><li>Zelte drehen – alle Eingänge sollen zum Tempel zeigen</li><li>Hinweise verbinden – ordne jedem Hinweis zu, was er zeigt</li><li>Debatte mit Schriftstellen – spiel die Karte aus, die genau darauf antwortet</li><li>Festung bauen – teile die Helfer des Tages ein und zieh drei Mauern gleichmäßig hoch</li><li>Stimmen im Dunkeln – geh dorthin, woher die Stimme kommt (mit Kopfhörern geht es leichter)</li><li>Dorf des Teilens – bring etwas aus einem Haus, das reichlich hat, zu einem, dem es fehlt</li><li>Platte der Erinnerung – merk dir die Worte und schreib sie der Reihe nach auf (Ammarons Auftrag, das Banner der Freiheit)</li><li>An der eisernen Stange – halte den Knopf gedrückt, bis du beim Baum bist (oder tippe einmal zum Festhalten)</li><li>Quizfragen und Entscheidungen – die Quelle erscheint zusammen mit der Antwort</li></ul>
+</div><div class="sec"><h3>Mission erfüllt</h3>
+<p>Wenn du eine Mission abbrichst, bleiben die geschafften Teile erhalten. Mit „Fortsetzen“ auf dem Startbildschirm oder im Abenteuer machst du dort weiter. Fehler und Zeit laufen mit, nur das angefangene Spiel beginnt neu. Änderst du Schwierigkeit, Alter oder Person, geht es von vorn los. Auf Schwer beginnt die Mission nach drei Fehlern neu. Wenn du bestimmte Missionen zum ersten Mal abschließt, läuft einmal eine Geschichtsszene (Bilder mit Musik und Untertiteln). In der Sammlung kannst du sie wieder ansehen.</p>
+<figure class="shot"><img src="img/de/result.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:13.50%">1</b><b class="mk" style="left:50.00%;top:62.47%">2</b><b class="mk" style="left:54.47%;top:94.00%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Sterne: Je weniger Fehler und Hinweise, desto mehr Sterne (auf Normal und Schwer gibt es ★★★ nur ganz ohne).</li><li><b class="n">②</b>Geschichtenkarte für den Familienabend – eine Frage zum Gespräch und etwas, was ihr diese Woche ausprobieren könnt. Mit „Als Vorsatz merken“ behältst du es (Kapitel 7).</li><li><b class="n">③</b>Direkt weiter zur nächsten Mission.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="word"><h2><span>4</span>Spiele zu den Schriften</h2>
+<div class="sec"><h3>Schriftstelle des Tages · Schriften-Quiz</h3>
+<p>Die Schriftstelle des Tages besteht aus fünf Fragen, die vom Datum abhängen (am selben Tag bekommen alle dieselben). Spiel jeden Tag, dann wächst deine Serie.</p><p>Das Schriften-Quiz stellt dir zehn Aufgaben hintereinander. Bei einer falschen Antwort endet deine Serie. Die Fragen stammen aus einem Vorrat von 92.</p>
+<figure class="shot"><img src="img/de/challenge.webp" alt="" loading="lazy"></figure>
+
+
+</div><div class="sec"><h3>Verse auswendig lernen</h3>
+
+<figure class="shot"><img src="img/de/memorize.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:39.08%">1</b><b class="mk" style="left:31.16%;top:60.03%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Zwölf wichtige Verse. In Stufe 1 fehlen ein paar Wörter, in Stufe 2 die Hälfte, und in Stufe 3 siehst du nur noch die Anfangsbuchstaben.</li><li><b class="n">②</b>Tippe die Wörter für die Lücken der Reihe nach an. Nach allen drei Stufen bekommst du ●●●.</li></ol>
+
+</div><div class="sec"><h3>Vers abschreiben</h3>
+
+<figure class="shot"><img src="img/de/copywork.webp" alt="" loading="lazy"><b class="mk" style="left:9.60%;top:30.56%">1</b><b class="mk" style="left:22.77%;top:30.56%">2</b><b class="mk" style="left:56.56%;top:135.20%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Drucken – ein Blatt zum Nachschreiben mit Feldern für Name und Datum. „Alle 12 Verse drucken“ in der Liste druckt zwölf Blätter.</li><li><b class="n">②</b>Am Bildschirm schreiben – schreib auf dem Tablet mit Finger oder Stift nach und speichere das Ergebnis als Bild.</li><li><b class="n">③</b>Fertig geschrieben – damit überspringst du bei diesem Vers Stufe 1 beim Auswendiglernen.</li></ol>
+
+</div><div class="sec"><h3>Bücher ordnen</h3>
+
+<figure class="shot"><img src="img/de/shelf.webp" alt="" loading="lazy"><b class="mk" style="left:22.66%;top:42.50%">1</b><b class="mk" style="left:32.19%;top:60.38%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Die Lücken im Regal: erst 3 Bücher, dann 7, dann alle 15.</li><li><b class="n">②</b>Wähle unten ein Buch und tippe dann auf die passende Lücke. Für Stufe 3 bekommst du das Abzeichen „Ordnung im Bücherregal“.</li></ol>
+
+</div><div class="sec"><h3>Leseplan für das Buch Mormon</h3>
+
+<figure class="shot"><img src="img/de/reading.webp" alt="" loading="lazy"><b class="mk" style="left:35.21%;top:44.78%">1</b><b class="mk" style="left:22.54%;top:59.53%">2</b><b class="mk" style="left:83.92%;top:53.03%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Plan: 1 oder 3 Kapitel am Tag oder in deinem Tempo. Du siehst, wann du voraussichtlich fertig bist.</li><li><b class="n">②</b>Tippe auf ein gelesenes Kapitel, dann wird es grün (noch einmal tippen macht es rückgängig). Auch deine Lesetage in Folge werden gezählt.</li><li><b class="n">③</b>📖 Lesen – öffnet das nächste Kapitel auf der Website der Kirche (der Text ist nicht im Spiel enthalten).</li></ol>
+
+</div>
+</section>
+<section class="ch" id="together"><h2><span>5</span>Gemeinsam</h2>
+<div class="sec"><h3>👨‍👩‍👧 Familienabend</h3>
+<p>Du öffnest ihn auf dem Startbildschirm unter „Gemeinsam“. Wählt aus, wie viele ihr seid, und dazu eine Epoche, dann stellt das Spiel ein gemeinsames Programm von etwa 20 Minuten zusammen. Wer den Abend leitet, zeigt den Bildschirm und tippt auf „Weiter“. Ihr könnt jeden Schritt überspringen. Am Ende steht der „Familienabend“ im Wochenbericht (Sterne und Fortschritt ändern sich nicht).</p>
+
+<ol class="steps"><li><b class="n">①</b>Schriftstelle lesen (2 Min.) – die wichtige Schriftstelle der Epoche, groß angezeigt.</li><li><b class="n">②</b>Geschichte erleben (5 Min.) – fünf Minuten der Gutenachtgeschichte, dann geht es zurück.</li><li><b class="n">③</b>Gemeinsam spielen (7 Min.) – „Zu zweit spielen“ für zwei, „Familienquiz“ ab drei Personen und immer auch der „Spielplatz“. Mit „Zurück zum Familienabend“ kommt ihr wieder hierher.</li><li><b class="n">④</b>Gespräch (4 Min.) – antwortet reihum. „Andere Frage“ zeigt die nächste.</li><li><b class="n">⑤</b>Vorsatz für diese Woche (2 Min.) – sucht euch einen für „Meine Vorsätze“ aus.</li></ol>
+
+</div><div class="sec"><h3>Spielplatz</h3>
+<p>Du öffnest ihn auf dem Startbildschirm unter „Gemeinsam“. Hier spielst du jedes Spiel, dessen Mission du schon abgeschlossen hast, ganz ohne die Geschichte. Die Schwierigkeit wählst du direkt dort, und zu jedem Spiel wird die niedrigste Fehlerzahl gespeichert. Sterne und Fortschritt ändern sich nicht. Deshalb eignet sich der Spielplatz gut für den Unterricht oder den Familienabend.</p>
+
+
+
+</div><div class="sec"><h3>Zu zweit spielen</h3>
+<p>Zwei Personen spielen an einem Gerät gegeneinander (Verspuzzle, Quiz, Wellen) oder miteinander (Verspuzzle, Segeln, Zelte drehen, Vorlesen und schreiben). Beim gemeinsamen Spielen gewinnt niemand allein: Ihr verdient die Sterne zusammen.</p>
+
+
+
+</div><div class="sec"><h3>Familienquiz</h3>
+<p>Zeigt die Fragen groß auf einem Fernseher, Beamer oder Tablet, für 2–4 Teams. Wählt alle Epochen oder nur eine.</p>
+<figure class="shot"><img src="img/de/quizshow.webp" alt="" loading="lazy"><b class="mk" style="left:39.26%;top:30.98%">1</b><b class="mk" style="left:50.00%;top:69.97%">2</b><b class="mk" style="left:60.70%;top:92.66%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Punkte der Teams.</li><li><b class="n">②</b>Wer das Quiz leitet, tippt auf „Antwort zeigen“. Dann erscheint die Antwort mit ihrer Quelle. Danach auf die Teams tippen, die richtig lagen (auch mehrere).</li><li><b class="n">③</b>Nächste Frage. Am Ende erscheint die Rangliste.</li></ol>
+
+</div><div class="sec"><h3>Szenen gestalten</h3>
+
+<figure class="shot"><img src="img/de/stickers.webp" alt="" loading="lazy"><b class="mk" style="left:63.28%;top:-17.87%">1</b><b class="mk" style="left:8.64%;top:68.91%">2</b><b class="mk" style="left:56.24%;top:87.59%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Hintergrund wählen – jede Epoche, die du besucht hast, schaltet ihren Hintergrund frei.</li><li><b class="n">②</b>Personen, Gegenstände und Sprechblasen. Zur Auswahl stehen die Personen, die du in Missionen getroffen hast. Verschiebe alles durch Ziehen, mach es größer oder kleiner, spiegle oder entferne es.</li><li><b class="n">③</b>Als Bild speichern – lädt deine Szene als Bilddatei herunter.</li></ol>
+
+</div><div class="sec"><h3>🌙 Gutenachtgeschichten</h3>
+<p>Erlebe die Geschichte einer Epoche mit Bildern, Text und Musik, ganz ohne Spiele. Vorgelesen wird auf Koreanisch und Englisch. Epochen, die du bis zum Ende verfolgt hast, bekommen ein 🌙.</p>
+<figure class="shot"><img src="img/de/bedtime.webp" alt="" loading="lazy"><b class="mk" style="left:36.38%;top:94.94%">1</b><b class="mk" style="left:44.47%;top:94.94%">2</b><b class="mk" style="left:53.47%;top:94.94%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>⏸ Pause / ▶ Weiter</li><li><b class="n">②</b>⏭ Nächste Zeile</li><li><b class="n">③</b>⏲ Schlaf-Timer – nach 10, 20 oder 30 Minuten wird der Ton langsam leiser und geht aus.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="collection"><h2><span>6</span>Die Sammlung</h2>
+<div class="sec"><h3>Bereiche der Sammlung</h3>
+<p>Hier findest du deine gesammelten Aufzeichnungen, das Personenbuch, die Abzeichen (18 Stück), die Geschichtsszenen zum Wiederansehen, die Geschichtenkarten, die Hüter der Aufzeichnungen und das Wörterbuch.</p>
+<figure class="shot"><img src="img/de/collection.webp" alt="" loading="lazy"><b class="mk" style="left:20.61%;top:32.12%">1</b><b class="mk" style="left:51.33%;top:32.12%">2</b><b class="mk" style="left:65.21%;top:32.12%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Personenbuch – tippe auf eine Karte, um mehr über die Person und ihre Missionen zu erfahren.</li><li><b class="n">②</b>Geschichtenkarten – sieh dir die Karten für den Familienabend noch einmal an und merk sie dir als Vorsatz.</li><li><b class="n">③</b>Hüter der Aufzeichnungen – siehe unten.</li></ol>
+
+</div><div class="sec"><h3>Die Hüter der Aufzeichnungen</h3>
+<p>Hier siehst du die 23 Menschen, über die die Aufzeichnungen weitergegeben wurden: von Nephi bis Moroni und 1823 zu Joseph Smith. Wen du schon getroffen hast, siehst du mit Gesicht. Tippe auf eine Person, um eine kurze Beschreibung und die Schriftstelle zu sehen.</p>
+<figure class="shot"><img src="img/de/lineage.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:72.35%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tippe auf eine Person, um die Beschreibung aufzuklappen.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="life"><h2><span>7</span>Meine Vorsätze und der Wochenbericht</h2>
+<div class="sec"><h3>Meine Vorsätze</h3>
+<p>Merk dir bis zu drei Vorsätze für diese Woche aus den Geschichtenkarten. Du öffnest sie auf dem Startbildschirm mit „Meine Vorsätze“.</p>
+<figure class="shot"><img src="img/de/promises.webp" alt="" loading="lazy"><b class="mk" style="left:70.43%;top:38.75%">1</b><b class="mk" style="left:50.00%;top:55.63%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Hast du einen umgesetzt, tippe auf „✓ Geschafft“, schreib einen Satz dazu, wenn du magst, und trag ihn ein. Jeder umgesetzte Vorsatz bringt Licht +5. Du hakst ihn selbst ab.</li><li><b class="n">②</b>Umgesetzte Vorsätze bleiben mit Datum und deinem Satz erhalten.</li></ol>
+
+</div><div class="sec"><h3>Wochenbericht für Eltern</h3>
+<p>Einstellungen → „Wochenbericht für Eltern“. Eine Seite zeigt für diese Woche (Mo–So) Missionen, verborgene Geschichten, gelernte Verse, gelesene Kapitel, Tage in Folge, Vorsätze und umgesetzte Vorsätze, dazu alles, was insgesamt zusammengekommen ist. Die Daten bleiben auf diesem Gerät.</p>
+<figure class="shot"><img src="img/de/report.webp" alt="" loading="lazy"><b class="mk" style="left:10.10%;top:30.75%">1</b><b class="mk" style="left:20.42%;top:30.75%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Blättere Woche für Woche zurück.</li><li><b class="n">②</b>Drucken – gedruckt wird nur der Bericht.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="settings"><h2><span>8</span>Einstellungen</h2>
+<div class="sec"><h3>Das Einstellungsfenster</h3>
+<p>Hier änderst du auch Sprache, Alter, Schwierigkeit, Ton, Bühnenklänge, „Bewegung reduzieren“ und „Hoher Kontrast“ (kräftigere Schrift und Rahmen).</p>
+<figure class="shot"><img src="img/de/settings.webp" alt="" loading="lazy"><b class="mk" style="left:36.09%;top:52.28%">1</b><b class="mk" style="left:36.09%;top:40.91%">2</b><b class="mk" style="left:63.91%;top:52.28%">3</b><b class="mk" style="left:63.91%;top:58.53%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Schriftgröße – Normal, Groß, Sehr groß.</li><li><b class="n">②</b>Texte vorlesen – diesen Knopf gibt es nur auf Koreanisch und Englisch, denn nur dafür gibt es Stimmen. Auf Deutsch liest du die Texte selbst. Mit „Automatisch weiter“ geht es von allein zur nächsten Zeile.</li><li><b class="n">③</b>Meine Speicherplätze – speichern und laden in drei Speicherplätzen, ein Code zum Übertragen auf ein anderes Gerät und der Neustart.</li><li><b class="n">④</b>Wochenbericht für Eltern (Kapitel 7).</li></ol>
+
+</div><div class="sec"><h3>Worterklärungen</h3>
+<p>In Geschichten und Quizfragen sind 40 schwierige Wörter (Banner, Seher, Bündnis …) gepunktet unterstrichen. Tippe auf eines, dann siehst du eine einfache Erklärung und einen Vers, in dem es vorkommt. Die Geschichte läuft dabei nicht weiter. In jeder Mission wird ein Wort nur beim ersten Mal unterstrichen, und mit „Worterklärungen“ in den Einstellungen kannst du das ausschalten. Im „Wörterbuch“ der Sammlung findest du alle Wörter. Die einfachen Erklärungen hat das Spiel hinzugefügt, angelehnt an den Schriftenführer der Kirche.</p>
+
+
+
+</div><div class="sec"><h3>Ohne Internet spielen</h3>
+<p>Wenn du auf der Website spielst, tippe in den Einstellungen einmal auf „Ohne Internet spielen: alles herunterladen“. Dann werden Bilder und Klänge gespeichert, und du kannst ohne Internet spielen. Die Apps laufen von Anfang an ohne Internet.</p>
+
+
+
+</div><div class="sec"><h3>Schriftstellen in zwei Sprachen · Übersetzung melden</h3>
+<p>Wähle in den Einstellungen eine „Zweite Sprache für Schriftstellen“. Dann steht dieselbe Schriftstelle beim Auswendiglernen und beim Familienabend in beiden Sprachen da. Klingt eine Übersetzung holprig, öffne in den Einstellungen „Holprige Übersetzung melden“, wähle den Text, schreib deinen Vorschlag und kopiere die Notiz, um sie uns zu schicken. Automatisch wird nichts gesendet.</p>
+
+
+
+</div>
+</section>
+<section class="ch" id="teach"><h2><span>9</span>Für Lehrer und Eltern</h2>
+<div class="sec"><h3>Der Leitfaden</h3>
+<p>Den „Leitfaden“ findest du bei den Epochen: zu jeder Epoche eine Seite mit der Geschichte, der wichtigen Schriftstelle, Fragen zu jeder Mission, der verborgenen Geschichte und einem Ablauf für 15 Minuten. Gedruckt wird nur der Leitfaden. Du findest ihn auch auf der Website.</p>
+<figure class="shot"><img src="img/de/guide.webp" alt="" loading="lazy"><b class="mk" style="left:20.39%;top:41.38%">1</b><b class="mk" style="left:9.60%;top:33.19%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Tippe auf die Nummer einer Epoche, um zu wechseln.</li><li><b class="n">②</b>Drucken.</li></ol>
+
+</div><div class="sec"><h3>Ein Familienabend in 15 Minuten</h3>
+
+
+
+<ul class="list"><li>Lesen (3 Min.) – lest gemeinsam die wichtige Schriftstelle der Epoche laut vor</li><li>Spielen (8 Min.) – eine Person spielt eine Mission, die anderen feuern sie an</li><li>Austauschen (3 Min.) – sprecht über die Frage auf der Geschichtenkarte, die ihr nach der Mission seht</li><li>Diese Woche (1 Min.) – „Als Vorsatz merken“</li></ul>
+</div><div class="sec"><h3>Im Unterricht oder Seminar</h3>
+
+
+
+<ul class="list"><li>Familienquiz auf dem Fernseher im Klassenzimmer – eine Epoche wiederholen</li><li>Blätter zum Abschreiben als Hausaufgabe – „Alle 12 Verse drucken“</li><li>„Bücher ordnen“, um das Finden von Schriftstellen zu üben</li><li>Eine Gutenachtgeschichte als Einstieg in den Unterricht</li></ul>
+</div>
+</section>
+<section class="ch" id="faq"><h2><span>10</span>Fragen und Antworten</h2>
+<div class="sec"><h3>Mein Fortschritt ist weg</h3>
+<p>Der Fortschritt wird nur im Browser (oder in der App) des jeweiligen Geräts gespeichert. Wenn du die Browserdaten löschst, kann er verloren gehen. Sichere ihn in „Meine Speicherplätze“ oder erstelle einen Übertragungscode. Wurde das Familienprofil gewechselt, wähle auf dem Startbildschirm über den Knopf mit dem Namen wieder die ursprüngliche Person.</p>
+
+
+
+</div><div class="sec"><h3>Ich höre nichts</h3>
+<p>Prüfe, ob in den Einstellungen der Ton an ist und dein Handy nicht stummgeschaltet ist. Browser können erst Ton abspielen, nachdem du einmal auf den Bildschirm getippt hast. Gesprochene Stimmen gibt es nur auf Koreanisch und Englisch.</p>
+
+
+
+</div><div class="sec"><h3>Die Schrift ist klein oder schlecht zu lesen</h3>
+<p>Probier in den Einstellungen „Schriftgröße“ und „Hoher Kontrast“ aus. Tippe auf ein unterstrichenes Wort, um zu sehen, was es bedeutet.</p>
+
+
+
+</div><div class="sec"><h3>Zu leicht oder zu schwer</h3>
+<p>Ändere die Schwierigkeit in den Einstellungen. Auf Schwer sind die Warnungen kürzer, die Antworten gemischt, und nach drei Fehlern geht es von vorn los.</p>
+
+
+
+</div><div class="sec"><h3>Datenschutz</h3>
+<p>Keine Werbung, keine Analysedienste, keine Anmeldung. Es werden keinerlei Daten gesammelt oder irgendwohin gesendet. Mehr dazu: plates.mathmckay.kr/privacy.html · Kontakt: kimhk35@ajou.ac.kr</p>
+
+
+
+</div>
+</section>
+<p class="note">Dieses Spiel ist ein privates Projekt und keine offizielle Veröffentlichung der Kirche Jesu Christi der Heiligen der Letzten Tage. Zitate aus den heiligen Schriften folgen den offiziellen Texten der Kirche, und Jesus Christus und Gott der Vater werden nur als Licht dargestellt.</p>
+</main></div>
+</body></html>

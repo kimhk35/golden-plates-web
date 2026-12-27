@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="tl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mga Kronika ng Laminang Ginto — Gabay sa Paglalaro</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2117;--sub:#7a6a55;--gold:#a8741a;--line:#e3d6bf}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 "Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all}
+:root:lang(ja) {--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif; --sans:"Hiragino Sans","Yu Gothic UI","Meiryo","Noto Sans JP",system-ui,sans-serif}
+:root:lang(zh) {--serif:"Songti TC","Noto Serif TC","PMingLiU",serif; --sans:"PingFang TC","Microsoft JhengHei UI","Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif}
+:root:is(:lang(tl),:lang(ru),:lang(vi)) {--serif:"Noto Serif",Cambria,"Palatino Linotype","Times New Roman",serif; --sans:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
+:root:not(:lang(ko)) body {font-family:var(--sans,"Noto Sans KR",system-ui,sans-serif)}
+:root:is(:lang(ja),:lang(zh)) body {word-break:normal;word-break:auto-phrase;line-break:strict}
+.wrap{display:grid;grid-template-columns:230px 1fr;gap:0;max-width:1180px;margin:0 auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:20px 14px;border-right:1px solid var(--line);background:#f3ead8}
+nav b{display:block;color:var(--gold);margin-bottom:6px}nav ol{padding-left:1.1em;margin:0}nav a{color:var(--ink);text-decoration:none}nav a:hover{color:var(--gold)}
+nav .pr{margin-top:14px;width:100%;min-height:44px;border-radius:999px;border:1px solid var(--gold);background:var(--gold);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+main{padding:20px 28px 60px;min-width:0}
+.cover{text-align:center;padding:40px 10px 30px;border-bottom:1px solid var(--line);margin-bottom:10px}
+.cover img{width:120px;height:120px;border-radius:24px;box-shadow:0 8px 30px #0003}
+.cover h1{font-size:2rem;margin:.4em 0 .1em}.cover p{color:var(--sub);margin:.2em 0}
+.ch{padding-top:8px}.ch h2{display:flex;align-items:center;gap:10px;font-size:1.6rem;margin:28px 0 8px;border-bottom:3px solid var(--gold);padding-bottom:6px}
+.ch h2 span{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--gold);color:#fff;font-size:1.2rem}
+.sec{margin:14px 0 22px}.sec h3{font-size:1.15rem;margin:.4em 0;color:#5a3d14}
+.shot{position:relative;margin:10px 0;border-radius:12px;overflow:hidden;border:1px solid var(--line);box-shadow:0 4px 14px #0001}
+.shot img{display:block;width:100%;height:auto}
+.mk{position:absolute;transform:translate(-50%,-50%);width:30px;height:30px;border-radius:50%;background:#e8452c;color:#fff;font-weight:800;font-size:16px;line-height:30px;text-align:center;box-shadow:0 0 0 3px #fff,0 3px 8px #0006}
+.steps{list-style:none;padding:0;margin:8px 0}.steps li{display:flex;gap:8px;margin:6px 0}.steps .n{color:#e8452c;font-size:1.25rem;line-height:1.4;flex:0 0 auto}
+.list li{margin:4px 0}
+.note{color:var(--sub);font-size:.9rem;border-top:1px solid var(--line);margin-top:40px;padding-top:12px}
+@media (max-width:820px){.wrap{grid-template-columns:1fr}nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}main{padding:14px 16px 40px}.mk{width:24px;height:24px;line-height:24px;font-size:13px}}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#12151c;--card:#1b1f2a;--ink:#efe6d2;--sub:#b3a88f;--line:#343a4a}nav{background:#181c26}.sec h3{color:#e9c77d}}
+@page{size:A4;margin:14mm 14mm 16mm}
+@media print{
+  body{background:#fff;font-size:11.5pt}.wrap{display:block}nav{display:none}main{padding:0}
+  .cover{height:250mm;display:flex;flex-direction:column;justify-content:center;border:0;break-after:page}
+  .cover img{width:150px;height:150px}.cover h1{font-size:28pt}
+  .toc-print{display:block!important;break-after:page}.toc-print ol{font-size:14pt;line-height:2.2}
+  .ch{break-before:page}.ch h2{margin-top:0}.shot,.steps li,.sec h3{break-inside:avoid}.sec h3{break-after:avoid}
+  .shot{box-shadow:none}.mk{-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 0 0 2px #fff}
+}
+.toc-print{display:none}
+</style></head><body>
+<div class="wrap">
+<nav><b>Mga Nilalaman</b><ol><li><a href="#start">1. Pagsisimula</a></li><li><a href="#title">2. Ang unang screen</a></li><li><a href="#adventure">3. Ang paglalakbay</a></li><li><a href="#word">4. Mga laro sa kasulatan</a></li><li><a href="#together">5. Sama-sama</a></li><li><a href="#collection">6. Ang Koleksiyon</a></li><li><a href="#life">7. Mga Mithiin Ko at ang Lingguhang Ulat</a></li><li><a href="#settings">8. Settings</a></li><li><a href="#teach">9. Para sa mga guro at magulang</a></li><li><a href="#faq">10. Mga tanong at sagot</a></li></ol><button class="pr" type="button" onclick="window.print()" data-testid="manual-print">🖨 I-save bilang PDF · I-print</button></nav>
+<main>
+<div class="cover"><img src="../img/icon-512.png" alt=""><h1>Mga Kronika ng Laminang Ginto — Gabay sa Paglalaro</h1><p>Pakikipagsapalaran ng pamilya sa siyam na panahon ng Aklat ni Mormon</p><p>Bersyon 1.2 · Disyembre 2026</p><p>https://plates.mathmckay.kr</p></div>
+<div class="toc-print"><h2>Mga Nilalaman</h2><ol><li>Pagsisimula</li><li>Ang unang screen</li><li>Ang paglalakbay</li><li>Mga laro sa kasulatan</li><li>Sama-sama</li><li>Ang Koleksiyon</li><li>Mga Mithiin Ko at ang Lingguhang Ulat</li><li>Settings</li><li>Para sa mga guro at magulang</li><li>Mga tanong at sagot</li></ol></div>
+
+<section class="ch" id="start"><h2><span>1</span>Pagsisimula</h2>
+<div class="sec"><h3>Saan maglalaro</h3>
+<p>Maglaro agad sa plates.mathmckay.kr, o i-install ang app para sa Windows, macOS, o Android. Nasa app na ang buong laro at gumagana ito kahit walang internet.</p><p>Sa pag-install, maaaring lumabas ang “Windows protected your PC”, “unidentified developer” (macOS), o “unknown sources” (Android). Libreng app ito na gawa ng isang tao at walang pirma ng kompanya. Sa Windows, piliin ang “More info → Run anyway”; sa macOS, i-right-click ang app at piliin ang “Open”; sa Android, payagan ang pag-install.</p>
+
+
+
+</div><div class="sec"><h3>Pumili ng wika</h3>
+
+<figure class="shot"><img src="img/tl/language.webp" alt="" loading="lazy"><b class="mk" style="left:22.73%;top:63.11%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pindutin ang wika mo. Puwede mo itong palitan sa Settings kahit kailan.</li></ol>
+
+</div><div class="sec"><h3>Sino ang maglalaro at antas ng hirap</h3>
+
+<figure class="shot"><img src="img/tl/age.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:49.67%">1</b><b class="mk" style="left:31.04%;top:80.01%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pumili kung Bata, Kabataan, o Matanda. Para sa mga bata, mas simple ang teksto, mas madali ang mga laro, at walang orasan.</li><li><b class="n">②</b>Pumili ng antas ng hirap (Madali, Katamtaman, Mahirap). May dagdag na liwanag ang mga bituing nakuha sa Katamtaman at Mahirap.</li></ol>
+
+</div><div class="sec"><h3>Mga Profile ng Pamilya</h3>
+<p>Kung iisang device ang gamit ng pamilya, gumawa ng profile para sa bawat isa (hanggang 6). May sariling progreso, bituin, tala ng pagbabasa, mithiin, ulat, at mga puwesto ng save ang bawat tao.</p>
+<figure class="shot"><img src="img/tl/profiles.webp" alt="" loading="lazy"><b class="mk" style="left:21.50%;top:43.25%">1</b><b class="mk" style="left:25.97%;top:36.25%">2</b><b class="mk" style="left:64.25%;top:43.25%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pindutin ang card para lumipat sa taong iyon.</li><li><b class="n">②</b>Gamitin ang ✏ para palitan ang pangalan at mukha. Puwedeng alisin ang taong hindi naglalaro ngayon (pindutin nang dalawang beses para kumpirmahin).</li><li><b class="n">③</b>Gamitin ang “Magdagdag ng tao” para sa iba pang kapamilya. Ang wika lang ang mamamana ng bagong tao, at magsisimula siya sa pagpili ng edad.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="title"><h2><span>2</span>Ang unang screen</h2>
+<div class="sec"><h3>Unang screen</h3>
+
+<figure class="shot"><img src="img/tl/title.webp" alt="" loading="lazy"><b class="mk" style="left:36.49%;top:53.55%">1</b><b class="mk" style="left:26.30%;top:96.94%">2</b><b class="mk" style="left:23.14%;top:84.38%">3</b><b class="mk" style="left:32.94%;top:84.38%">4</b><b class="mk" style="left:15.62%;top:4.88%">5</b><b class="mk" style="left:91.55%;top:5.00%">6</b><b class="mk" style="left:83.84%;top:5.00%">7</b></figure>
+<ol class="steps"><li><b class="n">①</b>“Simulan” — pumili ng panahon at gawin ang mga misyon (kabanata 3).</li><li><b class="n">②</b>“Gawin ngayon” — ang susunod mong misyon, ang Talata sa Araw na Ito, at ang kabanatang babasahin ngayon. Pindutin para pumunta roon; magkakaroon ng ✓ ang mga tapos na.</li><li><b class="n">③</b>“Kasulatan” — mga laro sa banal na kasulatan (kabanata 4).</li><li><b class="n">④</b>“Sama-sama” — mga larong pangmaramihan (kabanata 5).</li><li><b class="n">⑤</b>Kung sino ang naglalaro ngayon (profile ng pamilya). Pindutin para buksan ang “Sino ang maglalaro?”</li><li><b class="n">⑥</b>Settings (kabanata 8).</li><li><b class="n">⑦</b>❓ — tulong para sa kasalukuyang screen. Subukan ito sa alinmang screen.</li></ol>
+
+</div><div class="sec"><h3>Antas ng Liwanag</h3>
+<p>Naiipon ang “liwanag” at tumataas ang antas mo kapag tumatapos ka ng mga misyon, nag-iipon ng mga bituin, nanonood ng mga eksena sa kasaysayan, nagbabasa ng banal na kasulatan, at tumutupad ng mga mithiin. Pindutin ang badge ng liwanag sa unang screen para makita ang susunod na antas at mga gantimpala (gintong gilid sa mga card ng tauhan, Silid ng Musika, mga espesyal na talata, gintong pamagat).</p>
+
+
+
+</div><div class="sec"><h3>Gabay para sa bagong manlalaro</h3>
+<p>Limang speech bubble sa unang screen ang gagabay sa mga bagong manlalaro. Pindutin ang “Laktawan” para isara ito, o balikan ito gamit ang “Ipakita ulit ang gabay” sa Settings.</p>
+<figure class="shot"><img src="img/tl/tour.webp" alt="" loading="lazy"></figure>
+
+
+</div>
+</section>
+<section class="ch" id="adventure"><h2><span>3</span>Ang paglalakbay</h2>
+<div class="sec"><h3>Pumili ng panahon</h3>
+
+<figure class="shot"><img src="img/tl/era.webp" alt="" loading="lazy"><b class="mk" style="left:13.54%;top:129.36%">1</b><b class="mk" style="left:31.57%;top:28.38%">2</b><b class="mk" style="left:21.50%;top:28.38%">3</b><b class="mk" style="left:41.28%;top:28.38%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pindutin ang isang panahon sa mapa o sa listahan. Malalaro ang alinmang panahon kahit kailan; ang huling misyong “Pagbabaon ng mga Lamina” ay mabubuksan kapag natapos ang walong iba pang panahon.</li><li><b class="n">②</b>Plano sa pagbabasa — markahan ang mga kabanatang nabasa mo (kabanata 4).</li><li><b class="n">③</b>Koleksiyon — lahat ng naipon mo (kabanata 6).</li><li><b class="n">④</b>Patnubay — isang pahinang plano sa bawat panahon para sa mga guro at magulang (kabanata 9).</li></ol>
+
+</div><div class="sec"><h3>Pumili ng tauhan</h3>
+<p>Pumili ng makakasama sa paglalakbay, mula sa banal na kasulatan o nilikha para sa laro. Hindi mapipili ang mga kontrabida, pero puwede ang mga nagbagong-puso. Hiwa-hiwalay ang pagtaas ng level ng bawat tauhan.</p>
+<figure class="shot"><img src="img/tl/hero.webp" alt="" loading="lazy"><b class="mk" style="left:72.18%;top:54.63%">1</b><b class="mk" style="left:18.61%;top:111.56%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pindutin ang card para makita ang maikling paglalarawan at ang pinagkunan sa kasulatan.</li><li><b class="n">②</b>Dadalhin ka ng “Simulan” sa mga misyon ng panahong iyon.</li></ol>
+
+</div><div class="sec"><h3>Mga talento at pananampalataya</h3>
+<p>May isang talento ang bawat uri ng tauhan. Gamitin ito habang nasa misyon sa pamamagitan ng button na “✦” sa itaas. Sinasalag ng Tagapagtanggol ang susunod mong pagkakamali, nag-aalis ng maling sagot o nagpapakita ng susunod na piraso ang Tagasulat, pinagliliwanag ng Manggagalugad ang mga hinahanap, binubura ng Manggagamot ang isang pagkakamali, ibinibigay ng Sugo ang batayang talata o isang pahiwatig, at nagdadala ng kasama o nagpapabagal ng oras ang Pinuno.</p><p>Hindi nauubos ang pananampalataya; lumalago lang ito — kapag tumatapos ka ng misyon, gumagawa ng mapagpakumbabang pasiya, bumubuo ng talata, at nakakakita ng mga eksena ng liwanag. Kapag lumampas sa 34 at 67, magagamit mo ang talento nang dalawa o tatlong beses sa bawat misyon. Hindi nababawasan ang mga bituin sa paggamit ng talento; hindi lang itatala ang oras ng larong iyon.</p>
+
+
+
+</div><div class="sec"><h3>Ang Puso ng mga Tao</h3>
+<p>Dahil sa mga pasiya mo, dumaraan ang mga tao sa kasaganaan, kapalaluan, paghihirap, pagpapakumbaba, at pagsisisi. Nagbabago ang mga kulay at ang mga sinasabi ng mga tao sa paligid mo. May dagdag na 10% experience sa kasaganaan at 20% sa pagsisisi; pinababagal ng kapalaluan ang paglago ng pananampalataya at binabawasan nang isa ang pagkakataong gamitin ang talento; bahagyang pinabibilis ng paghihirap ang mga larong kailangan ng tamang tiyempo; at dinodoble ng pagpapakumbaba ang pananampalataya at nagbibigay ng isa pang pagkakataon. Hindi ito kailanman humihirap para sa mga bata.</p>
+
+
+
+</div><div class="sec"><h3>Listahan ng misyon</h3>
+<p>Tapusin ang apat at mabubuksan ang ikalimang card, ang “✨ Nakatagong Kuwento”, na may di-gaanong kilalang kuwento sa banal na kasulatan at mga bagong laro (Itayo ang templo, Gabing Walang Dilim, at iba pa).</p>
+<figure class="shot"><img src="img/tl/adventure.webp" alt="" loading="lazy"><b class="mk" style="left:61.37%;top:156.42%">1</b><b class="mk" style="left:8.48%;top:137.67%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>May apat na sunod-sunod na misyon ang bawat panahon. Kapag natapos ang isa, magbubukas ang susunod.</li><li><b class="n">②</b>Nananatili sa card ang mga bituin (hanggang ★★★) at ang pinakamabilis na oras ⏱. Kapag naglaro ulit, ang pinakamahusay mo lang ang itatabi.</li></ol>
+
+</div><div class="sec"><h3>Kuwento at usapan</h3>
+
+<figure class="shot"><img src="img/tl/talk.webp" alt="" loading="lazy"><b class="mk" style="left:30.68%;top:75.78%">1</b><b class="mk" style="left:50.00%;top:94.81%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Ang pangalan ng nagsasalita. Mismong teksto ng banal na kasulatan ang sinasabi ng mga tao sa kasulatan, o mga linyang may markang “hango sa”, at nasa panaklong ang pinagkunan.</li><li><b class="n">②</b>Pindutin ang ▸ o ang screen para sa susunod na linya. Sa keyboard, pindutin ang Space o Enter.</li></ol>
+
+</div><div class="sec"><h3>Paggalugad</h3>
+
+<figure class="shot"><img src="img/tl/explore.webp" alt="" loading="lazy"><b class="mk" style="left:28.18%;top:46.47%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pindutin ang mga kumikinang na lugar para mag-ipon ng mga bagay o makilala ang mga tao. Sa Mahirap, nakatago ang mga pangalan ng mga ito.</li></ol>
+
+</div><div class="sec"><h3>Labingwalong uri ng laro</h3>
+<p>Siyam sa mga laro ang may maikling halimbawa sa unang beses na makita mo ang mga ito. Pindutin ang “?” para mapanood ulit kahit kailan; tumitigil ang oras habang nanonood ka.</p>
+
+
+<ul class="list"><li>Gawin ang gabara — ilagay nang sunod-sunod ang mga bahagi</li><li>Hanapin ang nakatago — tuklasin ang mga nakatago sa eksena</li><li>Paglalayag at tiyempo — isara ang takip kapag may malaking alon (puwede rin ang Space)</li><li>Pagtatago — kumilos kapag hindi nakatingin ang bantay</li><li>Buuin ang Talata — pagsunod-sunurin ang mga piraso ng talata</li><li>Liahona — sundan ang panuro, at piliin ang pananampalataya sa halip na magreklamo</li><li>Itayo ang templo — mula sa pinakailalim na hanay, ayon sa plano</li><li>Gabing walang dilim — pindutin ang mga palatandaan, huwag ang mga ulap</li><li>Tipunin ang mga tupa — umikot sa labas ng kawan at itaboy sila papunta sa gitna (para sa mga bata, pindutin ang tupa)</li><li>Iharap ang mga tolda — nakaharap sa templo ang bawat pinto</li><li>Pagdugtungin ang mga palatandaan — itugma ang bawat palatandaan sa ipinapakita nito</li><li>Debate gamit ang kasulatan — ilabas ang card na talagang sumasagot</li><li>Itayo ang muog — hatiin ang mga manggagawa sa araw na iyon at itaas nang pantay ang tatlong pader</li><li>Mga tinig sa dilim — pumunta sa pinanggagalingan ng tinig (mas mainam kung may earphones)</li><li>Nayong nagbabahaginan — ibahagi ang sobra ng isang bahay sa bahay na kulang</li><li>Lamina ng alaala — tandaan ang mga salita at isulat nang sunod-sunod (ang bilin ni Amaron, ang bandila ng kalayaan)</li><li>Kumapit sa gabay na bakal — pindutin nang matagal hanggang makarating sa puno (o isang pindot para humawak)</li><li>Mga quiz at pagpili — lalabas ang pinagkunan kapag ipinakita na ang sagot</li></ul>
+</div><div class="sec"><h3>Tapos na ang misyon</h3>
+<p>Kung umalis ka sa gitna ng misyon, mananatili ang mga bahaging natapos mo. Pindutin ang “Magpatuloy” sa unang screen o sa screen ng paglalakbay para ituloy mula roon; tuloy ang bilang ng mga mali at ng oras, at ang larong naiwan mo lang ang uulitin. Magsisimula sa umpisa kapag pinalitan ang antas ng hirap, edad, o tauhan. Sa Mahirap, uulitin ang misyon kapag umabot sa tatlo ang mali. Sa unang beses na matapos mo ang ilang misyon, isang beses na ipapakita ang isang eksena sa kasaysayan (mga larawang may musika at mga caption; may boses sa Korean at Ingles); mapapanood mo ito ulit sa Koleksiyon.</p>
+<figure class="shot"><img src="img/tl/result.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:13.50%">1</b><b class="mk" style="left:50.00%;top:64.02%">2</b><b class="mk" style="left:56.04%;top:93.87%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Mga bituin: mas kaunting mali at pahiwatig, mas maraming bituin (sa Katamtaman at Mahirap, dapat walang mali at walang pahiwatig para sa ★★★).</li><li><b class="n">②</b>Story card para sa home evening — isang tanong na mapag-uusapan at isang bagay na susubukan ngayong linggo. Itinatabi ito ng “Idagdag sa mga mithiin ko” (kabanata 7).</li><li><b class="n">③</b>Dumiretso sa susunod na misyon.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="word"><h2><span>4</span>Mga laro sa kasulatan</h2>
+<div class="sec"><h3>Talata sa Araw na Ito · Hamon sa Kasulatan</h3>
+<p>Limang tanong na nakabatay sa petsa ang Talata sa Araw na Ito (pare-pareho ang tanong ng lahat sa araw na iyon). Maglaro araw-araw para humaba ang sunod-sunod mong araw.</p><p>Sampung sunod-sunod na tanong ang Hamon sa Kasulatan; mapuputol ang sunod-sunod na tama kapag nagkamali ka. Pinipili ang mga ito mula sa 92 tanong.</p>
+<figure class="shot"><img src="img/tl/challenge.webp" alt="" loading="lazy"></figure>
+
+
+</div><div class="sec"><h3>Isaulo ang Talata</h3>
+
+<figure class="shot"><img src="img/tl/memorize.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:41.48%">1</b><b class="mk" style="left:22.21%;top:64.83%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Labindalawang pangunahing talata. Sa antas 1, ilang salita ang nakatago; sa antas 2, kalahati; sa antas 3, mga unang letra lang ang makikita.</li><li><b class="n">②</b>Pindutin nang sunod-sunod ang mga salita para sa mga patlang. Tapusin ang lahat ng tatlong antas para sa ●●●.</li></ol>
+
+</div><div class="sec"><h3>Kopyahin ang Talata</h3>
+
+<figure class="shot"><img src="img/tl/copywork.webp" alt="" loading="lazy"><b class="mk" style="left:9.11%;top:30.56%">1</b><b class="mk" style="left:20.28%;top:30.56%">2</b><b class="mk" style="left:56.73%;top:143.19%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>I-print — papel na babakatin, may linya para sa pangalan at petsa. Labindalawang pahina ang mapi-print ng “I-print ang 12 talata” sa listahan.</li><li><b class="n">②</b>Sumulat sa screen — bakatin gamit ang daliri o pen sa tablet at i-save bilang larawan.</li><li><b class="n">③</b>Tapos ko na — lalaktawan ang antas 1 ng pagsasaulo sa talatang iyon.</li></ol>
+
+</div><div class="sec"><h3>Ayusin ang mga Aklat</h3>
+
+<figure class="shot"><img src="img/tl/shelf.webp" alt="" loading="lazy"><b class="mk" style="left:34.38%;top:42.50%">1</b><b class="mk" style="left:28.12%;top:60.38%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Ang mga puwang sa estante: 3 aklat muna, saka 7, saka lahat ng 15.</li><li><b class="n">②</b>Pumili ng aklat sa ibaba, saka pindutin ang puwang nito. Tapusin ang yugto 3 para sa badge na “Kampeon ng Estante”.</li></ol>
+
+</div><div class="sec"><h3>Plano sa Pagbabasa ng Aklat ni Mormon</h3>
+
+<figure class="shot"><img src="img/tl/reading.webp" alt="" loading="lazy"><b class="mk" style="left:35.21%;top:44.91%">1</b><b class="mk" style="left:22.54%;top:59.78%">2</b><b class="mk" style="left:83.43%;top:53.28%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Plano: 1 o 3 kabanata sa isang araw, o sa sarili mong bilis. Ipinapakita nito kung kailan ka matatapos.</li><li><b class="n">②</b>Pindutin ang kabanatang nabasa mo para maging berde ito (pindutin ulit para bawiin). Binibilang din nito ang sunod-sunod na araw ng pagbabasa mo.</li><li><b class="n">③</b>📖 Basahin — binubuksan ang susunod na kabanata sa website ng Simbahan (wala sa laro ang buong teksto).</li></ol>
+
+</div>
+</section>
+<section class="ch" id="together"><h2><span>5</span>Sama-sama</h2>
+<div class="sec"><h3>👨‍👩‍👧 Oras ng Pamilya</h3>
+<p>Buksan ito sa “Sama-sama” sa unang screen. Piliin kung ilan kayo at kung aling panahon, at ihahanda nito ang mga gagawin ninyo nang mga 20 minuto. Ang namumuno ang magpapakita ng screen at pipindot ng “Susunod”. Puwedeng laktawan ang alinmang bahagi; kapag natapos, lalabas ito bilang “Oras ng Pamilya” sa lingguhang ulat (hindi magbabago ang mga bituin at progreso).</p>
+
+<ol class="steps"><li><b class="n">①</b>Magbasa ng talata (2 min) — ipinapakita nang malaki ang pangunahing talata ng panahon.</li><li><b class="n">②</b>Pakinggan ang kuwento (5 min) — limang minuto ng Kuwento Bago Matulog, saka babalik.</li><li><b class="n">③</b>Maglaro nang magkakasama (7 min) — “Maglaro nang Dalawa” kung dalawa kayo, “Pampamilyang Quiz” kung tatlo o higit pa, at laging bukas ang “Palaruan”. Pindutin ang “Bumalik sa Oras ng Pamilya” para makabalik.</li><li><b class="n">④</b>Mag-usap (4 min) — maghalinhinan sa pagsagot. Ipinapakita ng “Ibang tanong” ang susunod.</li><li><b class="n">⑤</b>Mithiin ngayong linggo (2 min) — pumili ng isa para sa “Mga Mithiin Ko”.</li></ol>
+
+</div><div class="sec"><h3>Palaruan</h3>
+<p>Buksan ito sa “Sama-sama” sa unang screen. Laruin ang alinmang laro ng misyong natapos mo na, nang walang kuwento. Doon na rin pipiliin ang antas ng hirap; itinatabi ang pinakakaunting mali sa bawat laro. Hindi magbabago ang mga bituin at progreso, kaya bagay ito sa klase o sa gabi ng pamilya.</p>
+
+
+
+</div><div class="sec"><h3>Maglaro nang Dalawa</h3>
+<p>Dalawang tao sa iisang device ang nagpapaligsahan (talata, quiz, alon) o nagtutulungan (talata, paglalayag, pagharap ng mga tolda, pagbasa at pagsulat). Walang nananalo o natatalo sa pagtutulungan; magkasama ninyong makukuha ang mga bituin.</p>
+
+
+
+</div><div class="sec"><h3>Pampamilyang Quiz</h3>
+<p>Ipakita nang malaki ang mga tanong sa isang TV, projector, o tablet para sa 2–4 na team. Piliin ang lahat ng panahon o isa lang.</p>
+<figure class="shot"><img src="img/tl/quizshow.webp" alt="" loading="lazy"><b class="mk" style="left:34.40%;top:30.98%">1</b><b class="mk" style="left:50.00%;top:69.97%">2</b><b class="mk" style="left:65.45%;top:92.79%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Puntos ng mga team.</li><li><b class="n">②</b>Pipindutin ng host ang “Ipakita ang sagot” para lumabas ang sagot at ang pinagkunan nito, saka ang mga team na tumama (puwedeng higit sa isa).</li><li><b class="n">③</b>Susunod na tanong. Lalabas ang ranggo sa dulo.</li></ol>
+
+</div><div class="sec"><h3>Bumuo ng Eksena</h3>
+
+<figure class="shot"><img src="img/tl/stickers.webp" alt="" loading="lazy"><b class="mk" style="left:63.28%;top:-17.87%">1</b><b class="mk" style="left:9.34%;top:68.91%">2</b><b class="mk" style="left:55.32%;top:87.59%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pumili ng background — nabubuksan ang background ng mga panahong napuntahan mo na.</li><li><b class="n">②</b>Mga tauhan, gamit, at speech bubble. Ang mga tauhan ay ang mga nakilala mo sa mga misyon. I-drag para ilipat; puwedeng palakihin, paliitin, baligtarin, o alisin.</li><li><b class="n">③</b>I-save ang larawan — ida-download ito bilang image file.</li></ol>
+
+</div><div class="sec"><h3>🌙 Kuwento Bago Matulog</h3>
+<p>Sundan ang kuwento ng isang panahon sa mga larawan, teksto, at musika, nang walang laro. Sa Korean at Ingles may boses na nagbabasa. Magkakaroon ng 🌙 ang mga panahong natapos mo.</p>
+<figure class="shot"><img src="img/tl/bedtime.webp" alt="" loading="lazy"><b class="mk" style="left:36.44%;top:94.94%">1</b><b class="mk" style="left:45.07%;top:94.94%">2</b><b class="mk" style="left:55.20%;top:94.94%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>⏸ I-pause / ▶ Ituloy</li><li><b class="n">②</b>⏭ Susunod na linya</li><li><b class="n">③</b>⏲ Sleep timer — pagkaraan ng 10, 20, o 30 minuto, dahan-dahang hihina at titigil ang tunog.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="collection"><h2><span>6</span>Ang Koleksiyon</h2>
+<div class="sec"><h3>Mga tab ng Koleksiyon</h3>
+<p>Mga Tala na naipon mo, Mga Tauhan, Mga Badge (18 lahat), Mga Eksena sa Kasaysayan na puwedeng panoorin ulit, Mga Story Card, Mga Tagapag-ingat ng Talaan, at Talasalitaan.</p>
+<figure class="shot"><img src="img/tl/collection.webp" alt="" loading="lazy"><b class="mk" style="left:16.68%;top:32.12%">1</b><b class="mk" style="left:51.20%;top:32.12%">2</b><b class="mk" style="left:65.34%;top:32.12%">3</b></figure>
+<ol class="steps"><li><b class="n">①</b>Mga Tauhan — pindutin ang card para sa maikling paglalarawan at sa mga misyong kinaroroonan nila.</li><li><b class="n">②</b>Mga Story Card — balikan ang mga card para sa home evening at idagdag ang mga ito sa mga mithiin mo.</li><li><b class="n">③</b>Mga Tagapag-ingat ng Talaan — tingnan sa ibaba.</li></ol>
+
+</div><div class="sec"><h3>Mga Tagapag-ingat ng Talaan</h3>
+<p>Kilalanin ang 23 taong nagpasa ng talaan, mula kay Nephi hanggang kay Moroni at kay Joseph Smith noong 1823. Makikita ang mukha ng mga nakilala mo na; pindutin para sa maikling paglalarawan at sa pinagkunan sa kasulatan.</p>
+<figure class="shot"><img src="img/tl/lineage.webp" alt="" loading="lazy"><b class="mk" style="left:50.00%;top:72.35%">1</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pindutin ang isang tao para mabasa ang tungkol sa kanya.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="life"><h2><span>7</span>Mga Mithiin Ko at ang Lingguhang Ulat</h2>
+<div class="sec"><h3>Mga Mithiin Ko</h3>
+<p>Magtabi ng hanggang tatlong mithiing susubukan ngayong linggo mula sa mga story card. Buksan ito sa “Mga Mithiin Ko” sa unang screen.</p>
+<figure class="shot"><img src="img/tl/promises.webp" alt="" loading="lazy"><b class="mk" style="left:70.09%;top:40.25%">1</b><b class="mk" style="left:50.00%;top:58.63%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Kapag nagawa mo na, pindutin ang “✓ Nagawa ko”, magdagdag ng isang linya kung gusto mo, at itala ito. Bawat mithiing nagawa ay may +5 liwanag. Ikaw mismo ang magmamarka.</li><li><b class="n">②</b>Nananatili rito ang mga mithiing nagawa mo, kasama ang petsa at ang isinulat mo.</li></ol>
+
+</div><div class="sec"><h3>Lingguhang ulat para sa magulang</h3>
+<p>Settings → “Lingguhang ulat para sa magulang”. Nasa isang pahina ang mga misyon ngayong linggo (Lunes–Linggo), nakatagong kuwento, talata, nabasang kabanata, sunod-sunod na araw, mga mithiin at mga nagawa, pati ang kabuuan mula sa simula. Nasa device lang na ito ang talaan.</p>
+<figure class="shot"><img src="img/tl/report.webp" alt="" loading="lazy"><b class="mk" style="left:11.19%;top:30.75%">1</b><b class="mk" style="left:22.12%;top:30.75%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Bumalik nang isang linggo sa bawat pindot.</li><li><b class="n">②</b>I-print — ang ulat lang ang mapi-print.</li></ol>
+
+</div>
+</section>
+<section class="ch" id="settings"><h2><span>8</span>Settings</h2>
+<div class="sec"><h3>Ang window ng Settings</h3>
+<p>Narito rin ang wika, edad, hirap, tunog, tunog ng eksena, bawasan ang galaw, at malinaw na kulay (mas makapal na letra at mga gilid).</p>
+<figure class="shot"><img src="img/tl/settings.webp" alt="" loading="lazy"><b class="mk" style="left:36.09%;top:52.28%">1</b><b class="mk" style="left:36.09%;top:40.91%">2</b><b class="mk" style="left:63.91%;top:52.28%">3</b><b class="mk" style="left:63.91%;top:58.53%">4</b></figure>
+<ol class="steps"><li><b class="n">①</b>Laki ng letra — Karaniwan, Malaki, Napakalaki.</li><li><b class="n">②</b>Basahin nang malakas — may boses para sa mga linya at quiz sa Korean at Ingles; sa Tagalog, teksto at musika ang kasama ng laro. Kapag bukas ang “Awtomatikong sumulong”, kusang lilipat sa susunod na linya.</li><li><b class="n">③</b>Mga Puwesto ng Save — mag-save o mag-load sa tatlong puwesto, gumawa ng code para lumipat sa ibang device, at magsimula ulit.</li><li><b class="n">④</b>Lingguhang ulat para sa magulang (kabanata 7).</li></ol>
+
+</div><div class="sec"><h3>Paliwanag ng salita</h3>
+<p>Sa mga kuwento at quiz, may tuldok-tuldok na salungguhit ang 40 mahihirap na salita (bandila ng kalayaan, tagakita, tipan…). Pindutin ang isa para makita ang simpleng kahulugan at ang talatang kinaroroonan nito; hindi lilipat ang kuwento. Sa unang paglabas lang sa isang misyon may salungguhit ang bawat salita, at puwede itong patayin sa “Paliwanag ng salita” sa Settings. Nasa “Talasalitaan” ng Koleksiyon ang lahat ng ito. Simpleng paliwanag na idinagdag ng laro ang mga kahulugan, na sumangguni sa Gabay sa mga Banal na Kasulatan ng Simbahan.</p>
+
+
+
+</div><div class="sec"><h3>Paglalaro nang offline</h3>
+<p>Sa website, pindutin nang isang beses ang “Maglaro nang offline: i-download lahat” sa Settings para maitabi ang mga larawan at tunog at makapaglaro ka kahit walang internet. Gumagana na agad offline ang mga app.</p>
+
+
+
+</div><div class="sec"><h3>Banal na kasulatan sa dalawang wika · pag-uulat ng salin</h3>
+<p>Pumili ng “Ikalawang wika para sa banal na kasulatan” sa Settings at lalabas ang parehong talata sa dalawang wika kapag nagsasaulo at sa oras ng pamilya. Kung alangan ang salin, buksan ang “Iulat ang alangang salin” sa Settings, piliin ang teksto, isulat ang mas magandang salin, at kopyahin ang tala para ipadala sa amin. Walang awtomatikong ipinapadala.</p>
+
+
+
+</div>
+</section>
+<section class="ch" id="teach"><h2><span>9</span>Para sa mga guro at magulang</h2>
+<div class="sec"><h3>Ang Patnubay</h3>
+<p>Ang “Patnubay” sa screen ng mga panahon — isang pahina sa bawat panahon na may kuwento, pangunahing talata, mga tanong sa bawat misyon, nakatagong kuwento, at planong pang-15 minuto. Kapag nag-print, ang patnubay lang ang lalabas. Nasa website din ito.</p>
+<figure class="shot"><img src="img/tl/guide.webp" alt="" loading="lazy"><b class="mk" style="left:20.29%;top:41.38%">1</b><b class="mk" style="left:9.11%;top:33.19%">2</b></figure>
+<ol class="steps"><li><b class="n">①</b>Pindutin ang bilang ng panahon para lumipat.</li><li><b class="n">②</b>I-print.</li></ol>
+
+</div><div class="sec"><h3>Isang 15-minutong home evening</h3>
+
+
+
+<ul class="list"><li>Magbasa (3 min) — sabay-sabay na basahin nang malakas ang pangunahing talata ng panahon</li><li>Maglaro (8 min) — isa ang maglalaro ng misyon habang nagpapalakas ng loob ang iba</li><li>Mag-usap (3 min) — gamitin ang tanong sa story card sa screen ng resulta</li><li>Ngayong linggo (1 min) — “Idagdag sa mga mithiin ko”</li></ul>
+</div><div class="sec"><h3>Sa klase o seminary</h3>
+
+
+
+<ul class="list"><li>Pampamilyang Quiz sa TV ng silid-aralan — balik-aralan ang isang panahon</li><li>Mga pahina ng Kopyahin ang Talata bilang takdang-aralin — “I-print ang 12 talata”</li><li>Ang larong Ayusin ang mga Aklat para masanay sa paghahanap sa banal na kasulatan</li><li>Isang Kuwento Bago Matulog bilang pambungad sa aralin</li></ul>
+</div>
+</section>
+<section class="ch" id="faq"><h2><span>10</span>Mga tanong at sagot</h2>
+<div class="sec"><h3>Nawala ang progreso ko</h3>
+<p>Sa browser (o app) lang ng device na iyon naka-save ang progreso. Maaari itong mawala kapag binura ang data ng browser. Para ligtas, mag-save sa “Mga Puwesto ng Save” o gumawa ng transfer code. Kung nagpalit ka ng profile ng pamilya, piliin ang dating tao gamit ang button ng pangalan sa unang screen.</p>
+
+
+
+</div><div class="sec"><h3>Walang tunog</h3>
+<p>Tingnan kung bukas ang “Tunog” sa Settings at kung hindi naka-silent ang telepono mo. Makapagpapatugtog lang ang browser matapos mong pindutin nang isang beses ang screen.</p>
+
+
+
+</div><div class="sec"><h3>Maliit o mahirap basahin ang teksto</h3>
+<p>Subukan ang “Laki ng letra” at “Malinaw na kulay” sa Settings. Pindutin ang salitang may salungguhit para makita ang kahulugan nito.</p>
+
+
+
+</div><div class="sec"><h3>Masyadong madali o mahirap</h3>
+<p>Palitan ang hirap sa Settings. Sa Mahirap, mas maikli ang mga babala, pinaghahalo ang mga pagpipilian, at uulit ang misyon pagkatapos ng tatlong mali.</p>
+
+
+
+</div><div class="sec"><h3>Privacy</h3>
+<p>Walang ads, analytics, o sign-in, at walang impormasyong kinokolekta o ipinapadala kahit saan. Mga detalye: plates.mathmckay.kr/privacy.html · Makipag-ugnayan: kimhk35@ajou.ac.kr</p>
+
+
+
+</div>
+</section>
+<p class="note">Ang larong ito ay personal na likha at hindi opisyal na produkto ng Ang Simbahan ni Jesucristo ng mga Banal sa mga Huling Araw. Ang mga sipi ng banal na kasulatan ay ayon sa mga opisyal na teksto ng Simbahan, at liwanag lamang ang pagpapakita kay Jesucristo at sa Diyos Ama.</p>
+</main></div>
+</body></html>
