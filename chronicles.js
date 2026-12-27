@@ -267,6 +267,7 @@ window.addEventListener('resize',track);
 document.addEventListener('languagechange',update);
 update();
 function zoom(on){
+  cancelSwipe();
   frame.classList.toggle('zoom',on);
   $('zoom').setAttribute('aria-pressed',String(on));
   if(on) {
@@ -317,29 +318,51 @@ art.addEventListener('keydown',e=>{
     e.preventDefault(); select(index+(e.key==='ArrowRight'?1:-1));
   }
 });
+const picture=$('painting');
 let swipe, suppressClick=false;
-frame.addEventListener('pointerdown',e=>{
-  suppressClick=false;
-  swipe=e.isPrimary ? [e.clientX,e.clientY,frame.scrollLeft,frame.scrollTop] : null;
-});
-frame.addEventListener('pointercancel',()=>{swipe=null});
-frame.addEventListener('pointermove',e=>{
-  if(!swipe||e.pointerType!=='mouse'||!frame.classList.contains('zoom')) return;
-  const dx=e.clientX-swipe[0],dy=e.clientY-swipe[1];
-  if(Math.hypot(dx,dy)>5){
-    suppressClick=true;
-    frame.scrollTo(swipe[2]-dx,swipe[3]-dy);
-  }
-});
-window.addEventListener('pointerup',e=>{
-  if(!swipe) return;
-  const dx=e.clientX-swipe[0],dy=e.clientY-swipe[1];
-  if(!frame.classList.contains('zoom')&&Math.abs(dx)>Math.max(36,1.5*Math.abs(dy))){
-    suppressClick=true;select(index+(dx<0?1:-1));
-  }
+function cancelSwipe(){
+  if(!swipe)return;
+  const {id}=swipe;
   swipe=null;
+  suppressClick=true;
+  frame.classList.remove('dragging');
+  if(picture.hasPointerCapture(id))picture.releasePointerCapture(id);
+}
+picture.addEventListener('pointerdown',e=>{
+  if(e.button!==0)return;
+  if(!e.isPrimary){cancelSwipe();return}
+  if(swipe)return;
+  suppressClick=false;
+  swipe={id:e.pointerId,x:e.clientX,y:e.clientY,left:frame.scrollLeft,top:frame.scrollTop};
+  picture.setPointerCapture(e.pointerId);
 });
-art.addEventListener('close',()=>{delete $('strip').dataset.era;swipe=null});
+picture.addEventListener('pointermove',e=>{
+  if(e.pointerId!==swipe?.id)return;
+  if(!(e.buttons&1)){cancelSwipe();return}
+  const dx=e.clientX-swipe.x,dy=e.clientY-swipe.y;
+  if(!suppressClick&&Math.hypot(dx,dy)<(e.pointerType==='touch'?11:5))return;
+  suppressClick=true;
+  // Zoomed touch gestures use native scrolling and pinch zoom.
+  if(e.pointerType!=='touch'){
+    frame.classList.add('dragging');
+    if(frame.classList.contains('zoom'))frame.scrollTo(swipe.left-dx,swipe.top-dy);
+  }
+});
+picture.addEventListener('pointerup',e=>{
+  if(e.pointerId!==swipe?.id)return;
+  const dx=e.clientX-swipe.x,dy=e.clientY-swipe.y;
+  const tap=!suppressClick&&Math.hypot(dx,dy)<(e.pointerType==='touch'?11:5);
+  cancelSwipe();
+  suppressClick=!tap;
+  if(!frame.classList.contains('zoom')&&Math.abs(dx)>Math.max(36,1.5*Math.abs(dy))){
+    select(index+(dx<0?1:-1));
+  }
+});
+for(const event of ['pointercancel','lostpointercapture'])picture.addEventListener(event,e=>{
+  if(e.pointerId===swipe?.id)cancelSwipe();
+});
+window.addEventListener('blur',cancelSwipe);
+art.addEventListener('close',()=>{delete $('strip').dataset.era;cancelSwipe()});
 const cinema=$('cinema'), film=$('film');
 const viewer=cinema.querySelector('.viewer'), caption=$('filmCaption');
 const cc=$('filmCC'), expand=$('filmExpand');

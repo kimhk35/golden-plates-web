@@ -54,7 +54,10 @@ body[data-screen=quest]{
   border-radius:50%;font-size:.9em;border:1px solid #edc17e88;color:#ffe1a4;background:#0f2131}
 .quest-area .story-extra .dlg-option:is(:hover,:focus-visible){background:#ffe1a4;color:#151e27}
 .quest-area .story-cap button:focus-visible{outline:3px solid #95ecf3;outline-offset:2px}
-.quest-area .story-cap:has(.dlg-option){cursor:default}
+.quest-area.story-on :is(.story,.story-cap):has(.dlg-option){cursor:default}
+.quest-area.gp-live.story-on .story-actors{cursor:pointer;pointer-events:auto;touch-action:none}
+.quest-area.gp-live.story-on .story:has(.dlg-option) .story-actors{cursor:grab}
+.gp-orbiting .quest-area.gp-live.story-on .story .story-actors{cursor:grabbing}
 .quest-area.story-on:not(.gp-live) .story-cap{padding:10px 14px 14px;max-height:95%;overflow:auto}
 @media(min-width:701px){
  .quest-area.story-on.gp-live .story-heading,.quest-area.story-on.gp-live .story-text{
@@ -65,7 +68,6 @@ body[data-screen=quest]{
  .quest-area.gp-live.story-on .story{display:contents}
  .quest-area.gp-live.story-on .story-shade{pointer-events:none}
  .quest-area.gp-live.story-on .story-cap{position:relative;translate:0;left:0;bottom:auto;transform:none;width:100%;margin-top:10px;z-index:18}
- .quest-area.gp-live.story-on .story-actors{cursor:pointer;pointer-events:auto;touch-action:none}
  .quest-area.gp-live.story-on .stage.gp-3d{height:clamp(320px,55svh,690px)!important}
 }
 @media(max-width:700px){
@@ -79,7 +81,7 @@ body[data-screen=quest]{
  .quest-area.story-on.gp-live .story-cap{padding:10px 14px 14px;width:auto;position:relative;inset:auto;margin-top:10px;z-index:18}
  .quest-area.story-on.gp-live .stage.gp-3d{height:clamp(225px,min(116vw,100svh - 314px),508px)!important;min-height:0}
  .quest-area.story-on.gp-live .story{display:contents}
- .quest-area.story-on.gp-live .story-actors{pointer-events:auto;z-index:7}
+ .quest-area.story-on.gp-live .story-actors{z-index:7}
  .quest-area.story-on.gp-live .story-shade{pointer-events:none}
  [data-screen=quest]:has(.story-on) .footer{padding-bottom:20px}
 }

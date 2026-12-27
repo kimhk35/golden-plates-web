@@ -263,9 +263,10 @@ dialog::backdrop {background:#020810e6;}
 #period {margin-bottom:4px;letter-spacing:.03em;font-size:14px}
 #art {background:#09131e}
 .frame {overflow:auto;height:clamp(200px,calc(94dvh - 230px),750px);touch-action:pan-y pinch-zoom;background:#040b14;border-radius:10px}
-.frame img {display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.frame img {display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in;user-select:none;-webkit-user-drag:none}
 .frame.zoom {touch-action:auto}
-.frame.zoom img {width:max(140%,1150px);height:auto;cursor:zoom-out}
+.frame.zoom img {width:max(140%,1150px);height:auto;cursor:grab}
+.frame.dragging img {cursor:grabbing}
 .art-controls {margin:16px 0 10px;gap:clamp(10px,2.5vw,36px)}
 #strip button {display:block;border-radius:7px;overflow:hidden;border:2px solid transparent;width:clamp(46px,15vw,98px);height:clamp(44px,10vw,60px);opacity:.6}
 #strip img {width:100%;height:100%;display:block;object-fit:cover}

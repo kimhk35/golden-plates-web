@@ -771,6 +771,7 @@ body[data-screen="title"] .footer { padding: 14px clamp(16px, 4vw, 46px) 22px; }
 .sb-hero { height: calc(45% * var(--s)); transform: translate(-50%, -100%) scaleX(var(--f)); filter: drop-shadow(0 6px 6px #0006); }
 .sb-prop { font-size: calc(11cqh * var(--s)); line-height: 1; transform: translate(-50%, -50%) scaleX(var(--f)); }
 .sb-bubble { font-size: calc(4.5cqh * var(--s)); font-weight: 700; background: #fffdf6; color: #2b2117; border: 2px solid #3a2a14; border-radius: 999px; padding: .4em .8em; white-space: nowrap; transform: translate(-50%, -50%); }
+.sb-stage.sb-dragging, .sb-stage.sb-dragging .sb-item { cursor: grabbing; }
 .sb-item.on { outline: 3px dashed #f2d58a; outline-offset: 2px; }
 .sb-tools { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin: 8px 0; }
 .sb-tray { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; max-width: 980px; margin: 8px auto; }

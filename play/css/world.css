@@ -6,7 +6,7 @@
 .gp-host[data-tint=night]{background:radial-gradient(ellipse at 51% 42%,#314969,#101d35 61%,#050d1e)}
 .gp-host[data-tint=amber]{background:radial-gradient(ellipse at 50% 40%,#a16545,#503b36 47%,#131c29 94%)}
 .gp-host[data-tint=ocean]{background:linear-gradient(#06172c,#395673 35%,#ecbb70 48%,#1f5461 55%,#081627)}
-.gp-host:active{cursor:grabbing}
+.gp-orbiting{cursor:grabbing}
 .gp-host:focus-visible{outline:3px solid #ffc659;outline-offset:-4px}
 .gp-host>.gp-model{position:absolute;inset:0;display:block;width:100%;height:100%;pointer-events:none}
 .gp-face{display:block;width:40px;height:40px;flex:none;border-radius:50%;box-shadow:0 0 0 1px #efc577aa}
@@ -95,7 +95,7 @@
 .gp-live .stage-wrap{overflow:hidden}
 .gp-live .stage.gp-3d{width:100%!important;min-height:min(360px,57svh)}
 .gp-live:not(.gp-sail) :is(.stage,.story){touch-action:none;cursor:grab}
-.gp-live:not(.gp-sail) :is(.stage,.story):active{cursor:grabbing}
+.gp-orbiting .gp-live:not(.gp-sail) :is(.stage,.story),.gp-orbiting .gp-bench{cursor:grabbing}
 .gp-live .stage :is(.stage-bg,.stage-amb,.player){visibility:hidden}
 .gp-live .story-cap{cursor:pointer;touch-action:manipulation}
 .gp-live .story-shade{background:linear-gradient(0deg,#030c19fa 0,#030c19a8 20%,transparent 53%)}
