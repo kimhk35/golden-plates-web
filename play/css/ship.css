@@ -1,0 +1,93 @@
+/* Voyage log */
+body[data-screen=ship]{overflow:hidden;overscroll-behavior:none}
+body[data-screen=ship] :is(.masthead,.top-glow,.footer){display:none}
+#screen-ship{
+ --g:clamp(12px,2.2vw,34px);--top:max(var(--g),env(safe-area-inset-top));--bottom:max(12px,env(safe-area-inset-bottom));
+ --navy:#061e2b;--trim:#f6dea369;--sand:#ffe6ac;
+ position:fixed;inset:0;isolation:isolate;overflow:hidden;z-index:14;margin:0;padding:0;max-width:none;
+ background:linear-gradient(#97aeba,#f2d298 49%,#38868c 50%,#072937);color:#fff9e9;line-height:1.4;
+ font-size:16px;touch-action:none;user-select:none
+}
+#screen-ship:after{
+ content:'';position:absolute;inset:0;pointer-events:none;z-index:-1;
+ background:linear-gradient(180deg,#081a2b63,transparent 22%,transparent 67%,#0117238f 100%),radial-gradient(ellipse at top left,#01172763,transparent 40%)
+}
+.wake-stage{position:absolute;inset:0;cursor:grab;z-index:-2;display:grid;place-items:center;outline:none;touch-action:none}
+.wake-stage.held{cursor:grabbing}
+.wake-stage canvas{width:100%;height:100%;display:block}
+.wake-stage img{width:min(92%,82vh);max-height:55%;object-fit:contain;pointer-events:none}
+.wake-notice,.wake-loading,.wake-hint{position:absolute;left:50%;transform:translateX(-50%);padding:8px 15px;border-radius:20px;background:#041f2ade;text-align:center;pointer-events:none}
+.wake-loading{top:47%}
+.wake-notice{top:17%;font-size:14px;pointer-events:auto;width:max-content;max-width:94%}
+.wake-hint{bottom:calc(var(--bottom) + 153px);font-size:13px;text-wrap:balance;width:max-content;max-width:86%;background:#052536ad;letter-spacing:.02em}
+.wake-top,.wake-tools,.wake-stops,.wake-caption{display:flex;align-items:center}
+.wake-top{position:absolute;top:var(--top);left:var(--g);right:var(--g);gap:15px;pointer-events:none}
+.wake-top button{pointer-events:auto}
+#screen-ship button{
+ min-width:45px;min-height:45px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-size:15px;font-weight:700;line-height:1.25;
+ border:1px solid var(--trim);background:#052131d9;color:var(--sand);border-radius:50px;
+ box-shadow:0 3px 14px #081c2c26;touch-action:manipulation
+}
+#screen-ship button:is(:focus-visible,:hover),#screen-ship a:focus-visible{background:#12394c;outline:2px solid #ffefc4;outline-offset:2px}
+#screen-ship button[data-testid=ship-map]{margin-left:auto;padding:0 17px}
+#screen-ship button[data-testid=ship-retry]{margin-left:12px;padding:0 12px}
+.wake-name{text-shadow:0 2px 10px #0c1c2c,0 1px 2px #182530ab}
+.wake-name span{font-size:12px;letter-spacing:.24em;color:#ffe6a3;font-weight:800}
+#screen-ship .wake-name h1{font-family:'Noto Serif KR',Georgia,serif;letter-spacing:-.04em;font-size:clamp(23px,2.3vw,38px);font-weight:760;margin:1px 0 0;line-height:1.2;outline:none;color:#fff6de}
+.wake-tools{position:absolute;top:45%;right:var(--g);transform:translateY(-50%);flex-direction:column;gap:8px}
+.wake-tools svg{height:21px;width:21px}
+.wake-log{position:absolute;left:50%;bottom:calc(var(--bottom) + 25px);transform:translateX(-50%);width:min(750px,94vw);
+ background:linear-gradient(115deg,#0a2734f2,#081d2ced);border:1px solid var(--trim);border-radius:19px;box-shadow:0 5px 22px #00182040;padding:8px;backdrop-filter:blur(12px)}
+.wake-stops{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#screen-ship .wake-stops button{border-radius:12px;background:#ffffff08;color:#f7eddc;border-color:#efca831a;padding:5px 8px;box-shadow:none}
+#screen-ship .wake-stops [aria-pressed=true]{color:#312412;background:linear-gradient(120deg,#fff0c1,#edbd69);border-color:#fff1b0}
+.wake-stops small{color:#ffdc89;letter-spacing:.07em;font:650 13px Georgia,serif}
+.wake-stops [aria-pressed=true] small{color:#8c5716}
+.wake-caption{padding:12px 7px 6px;gap:16px;justify-content:center;text-align:center;font-size:15px;min-height:48px}
+.wake-caption p{margin:0;text-wrap:balance}
+.wake-caption a{white-space:nowrap;color:#fbd58c;text-underline-offset:4px;font-size:14px}
+.wake-note{position:absolute;left:50%;bottom:var(--bottom);transform:translateX(-50%);font-size:12px;text-align:center;color:#f5f0de;text-shadow:0 2px 5px #001215;white-space:nowrap}
+.foyer-cinema .wake-launch .foyer-icon{fill:none}
+@media(max-width:720px){
+ .wake-caption{flex-direction:column;gap:4px;padding:9px 4px 2px;font-size:14px;min-height:72px}
+ .wake-caption a{font-size:13px}
+ .wake-stops{gap:3px}
+ #screen-ship .wake-stops button{font-size:13px;flex-direction:column;gap:2px;padding-inline:2px;white-space:nowrap}
+ .wake-stops small{font-size:11px}
+ .wake-hint{font-size:12px;bottom:calc(var(--bottom) + 173px)}
+ .wake-tools{right:9px;top:calc(var(--top) + 63px);transform:none;flex-direction:row;gap:6px}
+ #screen-ship .wake-tools button{min-height:41px;min-width:41px}
+ .wake-top{gap:10px}
+ .wake-name span{font-size:11px}
+ #screen-ship button[data-testid=ship-map]{font-size:13px;padding:0 12px}
+ .wake-log{padding:6px}
+ .wake-notice{top:calc(var(--top) + 110px)}
+}
+@media(max-height:540px){
+ .wake-top{top:8px;left:12px;right:12px;gap:8px}
+ .wake-tools{right:10px;top:59px;transform:none;gap:4px;flex-direction:column}
+ #screen-ship .wake-tools button,#screen-ship button{min-height:38px;min-width:38px}
+ .wake-log{padding:4px;bottom:6px;max-width:min(690px,92vw)}
+ .wake-caption{font-size:12px;flex-direction:row;min-height:23px;padding:4px;gap:10px}
+ .wake-caption a{font-size:12px}
+ .wake-note,.wake-name span,.wake-hint{display:none}
+ #screen-ship .wake-stops button{font-size:13px;min-height:34px;flex-direction:row;gap:6px}
+ #screen-ship .wake-name h1{font-size:22px}
+ .wake-notice{top:48px;font-size:12px}
+}
+@media(max-width:430px){
+ .foyer .foyer-cinema{right:10px;gap:5px}
+ .foyer .foyer-cinema button{font-size:12px;padding-inline:9px;gap:4px}
+}
+@media(max-width:360px){
+ .foyer .foyer-cinema button{font-size:11px;padding-inline:7px}
+ .foyer .foyer-cinema button .foyer-icon{width:14px}
+}
+
+@media(max-width:360px){#screen-ship .wake-stops button{font-size:12px}.wake-top{gap:6px}#screen-ship [data-testid=ship-map]{font-size:12px;padding-inline:9px}}
+@media(max-width:360px) and (max-height:540px){#screen-ship .wake-stops small{display:none}}
+@media(min-width:701px) and (max-width:1010px){
+ body[data-screen=title] .title-stage.foyer{padding-top:clamp(145px,calc(50svh - 235px),315px)}
+ body[data-screen=title]:has(.tiny-status.failed) .title-stage.foyer{padding-top:clamp(180px,calc(50svh - 235px),315px)}
+ .foyer .foyer-cinema button{min-height:41px;font-size:13px;padding-inline:12px}
+}

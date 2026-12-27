@@ -39,7 +39,7 @@
    <a class="btn" id="worldLaunch" href="play/#world"><svg aria-hidden="true"><use href="#compass"/></svg><span data-t="world">월드 탐험</span></a>
    <button type="button" class="btn ghost" id="inspect" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#cube"/></svg><span data-t="inspect">금판 3D 보기</span></button>
   </div>
-  <nav class="shortcuts"><a href="#download" data-t="get">앱 받기</a><a id="manual" href="manual/ko.html" data-t="h.manual">사용설명서</a><a href="#guide" data-t="h.guide">선생님과 부모님 안내서</a></nav>
+  <nav class="shortcuts"><a href="play/#ship" id="shipLaunch" data-t="ship">니파이의 배 3D</a><a href="#download" data-t="get">앱 받기</a><a id="manual" href="manual/ko.html" data-t="h.manual">사용설명서</a><a href="#guide" data-t="h.guide">선생님과 부모님 안내서</a></nav>
  </div>
  <button type="button" id="watch" aria-haspopup="dialog" aria-controls="cinema">
   <svg aria-hidden="true" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14"/><path d="M13 10v12l10-6z" fill="currentColor" stroke="none"/></svg>
@@ -187,7 +187,7 @@
 <script>
 // 첫 화면 영어판: 브라우저 언어가 한국어가 아니면 영어, 단추로 바꾸면 기억한다(이 기기에만)
 const EN = {
-  world: 'World map', worldKind: 'Open world RPG', worldTitle: 'A walk through nine eras',
+  ship: 'Nephi’s ship in 3D', world: 'World map', worldKind: 'Open world RPG', worldTitle: 'A walk through nine eras',
   worldIntro: 'Help villagers along the way and find the shards of light hidden on all fourteen trails.',
   worldStart: 'Start exploring',
   lampKind: 'Original fiction', lampTitle: 'The Ninth Lamp', lampStart: 'Start the story',
@@ -229,6 +229,7 @@ function setLang(l) {
   document.documentElement.lang = l;
   document.getElementById('manual').href = l === 'en' ? 'manual/en.html' : 'manual/ko.html';
   for (const id of ['worldLaunch','worldBanner']) document.getElementById(id).href = l === 'en' ? 'play/#world-en' : 'play/#world';
+  document.getElementById('shipLaunch').href = l === 'en' ? 'play/#ship-en' : 'play/#ship';
   document.getElementById('lampLaunch').href = l === 'en' ? 'play/#lantern-en' : 'play/#lantern';
   document.dispatchEvent(new Event('languagechange'));
   document.title = l === 'en' ? EN.title : '금판의 연대기';
