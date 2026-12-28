@@ -448,10 +448,15 @@ function openFilm(lang) {
   // Some browsers require a second tap for links opened from another app.
   film.play().catch(()=>{ if(cinema.open&&activeTrack===track)film.focus({preventScroll:true}); });
 }
-$('watch').onclick=()=>openFilm(lang());
+// On a slow connection the film can open before the visitor's language has loaded.
+// Links that name a language keep it.
+let filmFollows=false;
+$('watch').onclick=()=>{filmFollows=true;openFilm(lang())};
+document.addEventListener('languagechange',()=>{if(filmFollows&&cinema.open)openFilm(lang())});
 cinema.addEventListener('close',()=>{
   // A queued close event can arrive after the next language link has already opened.
   if(cinema.open)return;
+  filmFollows=false;
   clearCaption();
   leaveFilmScreen();
   film.pause();
@@ -682,7 +687,7 @@ rail.addEventListener('keydown',e=>{
 const entry=location.hash.match(/^#era-([1-9])$/);
 function filmEntry(){
   const route=location.hash.match(/^#intro(?:-(ko|en|es|fr|de|ja|zh-Hant|tl|ru|vi))?$/);
-  if(route)openFilm(route[1]||lang());
+  if(route){filmFollows=!route[1];openFilm(route[1]||lang())}
   else if(cinema.open)cinema.close();
 }
 filmEntry();
