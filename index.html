@@ -11,8 +11,8 @@
 <link rel="icon" href="img/icon-192.png">
 <meta name="theme-color" content="#07101b">
 <link rel="preload" href="img/hero.webp" as="image" fetchpriority="high">
-<link rel="stylesheet" href="chronicles.css">
-<script src="chronicles.js" type="module"></script>
+<link rel="stylesheet" href="chronicles.css?v=portals1">
+<script src="chronicles.js?v=portals1" type="module"></script>
 </head>
 <body>
 <svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -47,37 +47,46 @@
  </button>
 </header>
 <main>
- <section class="world-shelf wrap" aria-labelledby="worldTitle">
-  <a class="world-callout" id="worldBanner" href="play/#map">
-   <img src="play/img/world-map.webp" alt="" width="2000" height="1280" loading="lazy" decoding="async">
-   <div class="world-heading">
-    <span class="world-kind"><svg aria-hidden="true"><use href="#compass"/></svg><span data-t="worldKind">자유 탐험 RPG</span></span>
-    <h2 id="worldTitle" data-t="worldTitle">아홉 시대를 걷는 길</h2>
-    <p data-t="worldIntro">마을마다 주민의 부탁을 들어주고 열네 갈래 길에 숨은 빛 조각을 찾아보세요.</p>
-    <span class="world-cta"><span data-t="worldStart">3D 전체 지도 열기</span><svg aria-hidden="true"><use href="#left"/></svg></span>
-   </div>
-  </a>
- </section>
- <section class="lamp-shelf wrap" aria-labelledby="lampTitle">
-  <a class="lamp-callout" id="lampLaunch" href="play/#lantern">
-   <img src="play/img/lamp-room.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
-   <div class="lamp-heading">
-    <span data-t="lampKind">창작 외전</span>
-    <h2 id="lampTitle" data-t="lampTitle">아홉 번째 등불</h2>
-   </div>
-   <div class="lamp-totals">
-    <span data-t="lampStories">이야기 <b>9</b>편</span>
-    <span data-t="lampClues">단서 <b>27</b>개</span>
-    <span data-t="lampEndings">결말 <b>36</b>가지</span>
-   </div>
-   <span class="lamp-cta"><span data-t="lampStart">외전 시작</span><svg aria-hidden="true"><use href="#left"/></svg></span>
-  </a>
- </section>
+ <div class="portals wrap" id="explore">
+  <section class="world-shelf" aria-labelledby="worldTitle">
+   <a class="portal world-callout" id="worldBanner" href="play/#map">
+    <span class="portal-scene" aria-hidden="true">
+     <img src="play/img/world-map.webp" alt="" width="2000" height="1280" loading="lazy" decoding="async">
+     <canvas></canvas>
+    </span>
+    <span class="portal-kind world-kind"><svg aria-hidden="true"><use href="#compass"/></svg><span data-t="worldKind">자유 탐험 RPG</span></span>
+    <div class="world-heading">
+     <h2 id="worldTitle" data-t="worldTitle">아홉 시대를 걷는 길</h2>
+     <p data-t="worldIntro">마을마다 주민의 부탁을 들어주고 열네 갈래 길에 숨은 빛 조각을 찾아보세요.</p>
+    </div>
+    <span class="portal-cta world-cta"><span data-t="worldStart">3D 전체 지도 열기</span><svg aria-hidden="true"><use href="#left"/></svg></span>
+   </a>
+  </section>
+  <section class="lamp-shelf" aria-labelledby="lampTitle">
+   <a class="portal lamp-callout" id="lampLaunch" href="play/#lantern">
+    <span class="portal-scene" aria-hidden="true">
+     <img src="play/img/lamp-room.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+     <canvas></canvas>
+    </span>
+    <span class="portal-kind lamp-kind"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 5-4 5-4 9a4 4 0 0 0 8 0c0-3-2-6-4-9Zm-7 13h14l-4 5H9ZM7 22h10"/></svg><span data-t="lampKind">창작 외전</span></span>
+    <div class="lamp-heading">
+     <h2 id="lampTitle" data-t="lampTitle">아홉 번째 등불</h2>
+     <div class="lamp-totals">
+      <span data-t="lampStories">이야기 <b>9</b>편</span>
+      <span data-t="lampClues">단서 <b>27</b>개</span>
+      <span data-t="lampEndings">결말 <b>36</b>가지</span>
+     </div>
+    </div>
+    <span class="portal-cta lamp-cta"><span data-t="lampStart">외전 시작</span><svg aria-hidden="true"><use href="#left"/></svg></span>
+   </a>
+  </section>
+ </div>
  <section class="gallery wrap" id="gallery" aria-labelledby="gallery-title">
   <div class="gallery-heading">
    <h2 id="gallery-title" data-t="galTitle">그림으로 만나는 아홉 시대</h2>
    <span class="count" id="position"></span>
    <div class="rule"></div>
+   <button type="button" id="showGallery" aria-haspopup="dialog" aria-controls="art"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8Z" fill="currentColor"/></svg><span>27장 이어보기</span></button>
    <button class="round" id="back"><svg><use href="#left"/></svg></button>
    <button class="round next" id="forward"><svg><use href="#left"/></svg></button>
   </div>
@@ -173,6 +182,10 @@
  <div class="viewer">
   <div class="viewer-head">
    <div><div id="period"></div><h2 id="artTitle" aria-live="polite"></h2></div>
+   <button type="button" id="toggleGallery" class="round" aria-pressed="false" aria-label="자동 재생">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8Z" fill="currentColor"/></svg>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path stroke-width="4" d="M8 5v14M16 5v14"/></svg>
+   </button>
    <button id="zoom" class="round"><svg><use href="#open"/></svg></button>
    <button class="round close" autofocus><svg><use href="#close"/></svg></button>
   </div>
@@ -183,6 +196,7 @@
    <button class="round next" id="next"><svg><use href="#left"/></svg></button>
   </div>
   <div id="pageIndex"></div>
+  <div class="slide-time" aria-hidden="true"><i></i></div>
  </div>
 </dialog>
 <script>
