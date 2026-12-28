@@ -125,3 +125,38 @@ body[data-screen=quest]{
 @media(prefers-reduced-motion:reduce){.quest-area .story-painting{transition:none}}
 [data-calm] .quest-area .story-painting{transition:none}
 [data-contrast] .quest-area.in-chapter .story-cap,[data-contrast] .qb-memory{background:#06101c;border:2px solid white}
+
+/* The scene and its reference stay together through the conversation. */
+.quest-area .story-cap[data-exchange] .encounter-context{
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;
+  width:min(100%,760px);margin:0 auto 10px;padding:0 0 8px;gap:3px 12px;
+  border-bottom:1px solid #ffdf952b;font-size:13px;line-height:1.45;color:#b9ded8
+}
+.encounter-context span:last-child{color:#c5d4e3;font-variant-numeric:tabular-nums}
+.quest-area .story-cap[data-exchange] .story-heading{align-items:center}
+.quest-area .story-cap[data-exchange] .story-name:has(img){display:flex;align-items:center;gap:10px}
+.quest-area .story-cap[data-exchange] .story-name:has(img):before{display:none}
+.encounter-face{flex:none;width:42px;height:42px;border:1px solid #ffda8b;
+  border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #b8883936}
+.gp-live .encounter-face{display:none}
+.quest-area .story-cap[data-exchange] .story-badge{font-size:12px;color:#c5d4e3}
+.quest-area .story-cap[data-exchange] .dlg-option{line-height:1.45;text-align:left;min-height:48px}
+.quest-area .story-cap[data-exchange] .dlg-option[data-topic=leave]{background:#132335;color:#cfdee9;border:1px solid #91afc066}
+.quest-area .story-cap[data-exchange] .dlg-option:is(:hover,:focus-visible){background:#274c56;color:#fff4ca}
+.qb-memory>.qb-dialogue{border-top:1px solid #8adcc546;margin:0 0 7px;padding:13px 0 0;line-height:1.65}
+.qb-dialogue>small{display:block;padding:0 12px 8px}
+.qb-answer{margin:0 10px 9px;background:#203c4c;border-radius:8px}
+.qb-answer summary{padding:10px;line-height:1.45;color:#ffdea2}
+.qb-answer[open]{background:#1a3443}
+.qb-answer[open] summary{color:#c7eee1}
+.qb-answer[open] p{padding-bottom:12px}
+@media(max-width:700px){
+  .quest-area.in-chapter:not(.gp-live):has([data-passage]) :is(.stage-wrap,.story-painting){height:clamp(146px,min(64vw,33svh,100svh - 550px),340px)}
+  .quest-area .story-cap[data-exchange] .encounter-context{font-size:12px}
+  .quest-area.story-on.gp-live:has([data-passage]) .stage.gp-3d{height:clamp(214px,min(108vw,100svh - 390px),455px)!important}
+}
+/* On short laptop screens the painting gives way so the button stays in view. */
+@media(min-width:701px){
+  .quest-area.in-chapter:not(.gp-live):has([data-passage]) :is(.stage-wrap,.story-painting){height:clamp(150px,min(49vw,55svh,100svh - 425px),610px)}
+  .quest-area.gp-live.story-on:has([data-passage]) .stage.gp-3d{height:clamp(214px,min(55svh,100svh - 385px),690px)!important;min-height:0}
+}
