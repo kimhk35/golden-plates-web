@@ -596,3 +596,97 @@ dialog::backdrop {background:#020810e6;}
  #art .slide-time{display:none}
  .era-zoom{opacity:.87}
 }
+
+/* The adventure journal shares the painted entrances' animation clock. */
+#journalLink{color:#ffe1a0}
+#journalLink svg{height:1.16em;margin-right:5px}
+.journal{padding-bottom:clamp(32px,3.5vw,60px);scroll-margin-top:20px}
+.journal-head{display:flex;align-items:center;gap:14px;margin:0 0 19px}
+.journal-head h2{display:flex;align-items:center;gap:.42em;color:#fff0ce;font-size:clamp(22px,2vw,32px);letter-spacing:-.045em}
+.journal-head h2 svg{width:1.08em;height:1.08em;color:#efcc83;stroke-width:1.25}
+#journalStatus{font-weight:500;color:#abbcc9;font-size:14px;line-height:1.3}
+#journalMotion{border-color:#b8925466;color:#fada9c}
+#journalMotion[hidden],#journalMotion[data-paused=true] .hold-ill,#journalMotion[data-paused=false] .play-ill{display:none}
+#journalMotion svg{fill:currentColor;stroke:none;width:18px;height:18px;transform:none}
+.journey-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,1.65vw,28px)}
+.journey{--ink:#93f6da;--base:#0b2328;--mist:#18877635;--pad:clamp(16px,1.55vw,27px);position:relative;isolation:isolate;display:flex;flex-direction:column;overflow:hidden;border-radius:17px;text-decoration:none;background:linear-gradient(155deg,var(--base) 50%,#07111e);border:1px solid #679c9777;box-shadow:0 4px 0 var(--base),0 11px 19px #01070b44;transition:transform .32s,border-color .32s,box-shadow .32s}
+#tideLaunch{--ink:#a0daff;--base:#0e2238;--mist:#378dd332;border-color:#6290b780}
+#lettersLaunch{--ink:#ffcc8e;--base:#291c20;--mist:#e8772930;border-color:#c78b5173}
+.journey-art{position:relative;aspect-ratio:2;overflow:hidden;display:block;background-color:var(--base)}
+.journey-art canvas{width:100%;height:100%;display:block;object-fit:cover;transition:transform .85s cubic-bezier(.25,.65,.3,1)}
+.journey-art:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,var(--base),transparent 31%),radial-gradient(ellipse at 50% 38%,transparent 51%,#0002)}
+.journey-copy{padding:1px var(--pad) 0;margin-top:-.52em;position:relative;flex:1 1 auto}
+.journey h3{color:#fff2d4;font:700 clamp(22px,1.84vw,30px)/1.32 var(--serif);letter-spacing:-.04em;margin:0;text-wrap:balance}
+.journey p{color:#d4e1e6;line-height:1.57;font-size:clamp(14px,1.03vw,16px);margin:8px 0 16px;text-wrap:pretty;white-space:pre-wrap}
+.journey-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 var(--pad) 19px;font-size:14px;color:var(--ink);font-weight:650}
+.journey-track{flex:1;max-width:58%;min-width:0}
+.journey-units{font-variant-numeric:tabular-nums;white-space:pre-wrap;line-height:1.35}
+.journey-marks{display:flex;gap:4px;margin:6px 0 3px}
+.journey-marks i{flex:1;background:#adc6ce33;border-radius:4px;height:4px}
+.journey-marks .lit{background:var(--ink);box-shadow:0 0 9px var(--mist)}
+.journey-go{display:flex;align-items:center;gap:9px;max-width:49%;line-height:1.3;text-align:right}
+.journey-go svg{border-radius:50%;background:var(--mist);width:36px;height:36px;transform:rotate(180deg);padding:8px;box-shadow:inset 0 0 0 1px #ffffff30;transition:background .24s,color .24s}
+.journal-still #motes i{animation-play-state:paused}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ html:not(.journal-still) .journey:hover{transform:translateY(-4px)}
+ html:not(.journal-still) .journey:hover canvas{transform:scale(1.055)}
+}
+.journey:is(:hover,:focus-visible)[id]{border-color:var(--ink);box-shadow:0 3px 0 var(--mist),0 7px 30px var(--mist)}
+.journey:is(:hover,:focus-visible) .journey-go svg{background:var(--ink);color:#061523}
+@media(max-width:1040px){
+ .journal-head{gap:10px}
+ .journey-foot{gap:9px;font-size:13px}
+ .journey-go{gap:6px}
+ .journey-go svg{width:32px;height:32px}
+ .journey-marks{gap:2px}
+}
+@media(max-width:840px){
+ .journey-list{grid-template-columns:1fr}
+ .journey{display:grid;grid-template-columns:41% 1fr;grid-template-rows:auto auto}
+ .journey-art{grid-row:1/3;aspect-ratio:auto;min-height:144px}
+ .journey-art canvas{position:absolute;object-fit:cover}
+ .journey-art:after{background:linear-gradient(270deg,var(--base),transparent 22%)}
+ .journey-copy{margin:0;padding-top:16px}
+ .journey p{margin:5px 0 10px}
+ .journey-foot{padding-bottom:15px}
+ .journal-head .rule{margin:0}
+}
+@media(max-width:540px){
+ .journey{display:flex}
+ .journey-art{aspect-ratio:2.08;min-height:auto}
+ .journey-art:after{background:linear-gradient(0deg,var(--base),transparent 24%)}
+ .journey-copy{padding-top:0;margin-top:-.42em}
+ .journal-head{gap:8px;margin-bottom:14px}
+ #journalStatus{font-size:12px;max-width:33%;text-align:right}
+ .journal-head h2{font-size:clamp(20px,5.3vw,26px)}
+ .journey-track{max-width:55%}
+ .journal-head h2 svg{display:none}
+}
+@media(max-width:355px){.journal-head .rule{min-width:0}.journal-head h2{font-size:18px}#journalStatus{font-size:11px}}
+@media(prefers-reduced-motion:reduce){.journey,.journey-go svg,.journey-art canvas{transition:none}}
+.shortcuts #journalQuick{color:#ffe2a1;font-weight:700}
+@media(min-width:921px){.shortcuts #journalQuick,.shortcuts #journalQuick+a:before{display:none}}
+@media(min-width:761px) and (max-width:920px){:lang(ko) .shortcuts #journalQuick,:lang(ko) .shortcuts #journalQuick+a:before{display:none}}
+@media(max-width:920px){
+ .shortcuts{flex-wrap:wrap}
+ .shortcuts a+a:before{display:none}
+ .shortcuts a{padding-inline:4px}
+}
+@media(min-width:921px) and (max-width:1280px){
+ :root:not(:lang(ko)) .nav{gap:14px;font-size:14px;line-height:1.35}
+ :root:not(:lang(ko)) .topline{gap:18px}
+}
+/* 방문자 수와 다운로드 수(tally.js) */
+.tally {position:absolute;top:calc(100% - 8px);right:var(--space);border-collapse:collapse;border-radius:8px;background:#020b18a8;box-shadow:0 0 0 1px #ffdf973f;color:#ffeecf;font-size:13px;line-height:1.3;white-space:nowrap}
+.tally th,.tally td {padding:3px 12px;text-align:right;font-weight:500}
+.tally tr:first-child>* {padding-top:7px;font-size:11px;letter-spacing:.08em;color:#d9c9a3}
+.tally tr:last-child>* {padding-bottom:8px}
+.tally th[scope=row] {text-align:left;padding-right:4px}
+.tally svg {width:15px;height:15px;color:#ffe0a0;vertical-align:-2px;margin-right:6px}
+.tally b {color:#ffe0a0;font-size:15px;font-variant-numeric:tabular-nums}
+.tally i {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.tally .done b {animation:tally-glow .9s ease-out}
+@keyframes tally-glow {30% {color:#fff;text-shadow:0 0 14px #ffc545}}
+@media(max-width:760px) {.tally {top:calc(100% - 4px);font-size:12px} .tally th,.tally td {padding:2px 9px} .tally b {font-size:13px}}
+@media(prefers-reduced-motion:reduce) {.tally .done b {animation:none}}
+@media(max-height:510px) and (orientation:landscape) {.tally {top:calc(100% - 13px)}}

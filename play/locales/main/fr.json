@@ -1,0 +1,552 @@
+{
+ "labels": [
+  "Choix du récit",
+  "Mon chemin",
+  "Époque suivante",
+  "Précédemment",
+  "Éclairage des Écritures",
+  "Relire",
+  "La suite du récit",
+  "Ouvrir les annales"
+ ],
+ "e0q0": [
+  "La porte fermée",
+  "Tu traces une barque dans le sable. Une vague passe par-dessus le bord.",
+  "Même sous les flots aucune goutte ne doit entrer. Que vas-tu vérifier ?",
+  "Examiner les planches",
+  "Mesurer la porte",
+  "Tu tiens deux planches jointes face au soleil. Un fil de lumière passe entre elles.",
+  "Ta corde révèle que le cadre est plus large d’un doigt en bas.",
+  "La poix bouche la fente où passait la lumière. Les vagues frappent la coque mais tout reste sec.",
+  "Tu tailles la porte selon les repères de ta corde. L’eau s’arrête au seuil.",
+  "Tu fermes la porte. Tu ne vois même plus ta main devant toi.",
+  "Et si l’air venait à manquer ? Le frère de Jared a fait des ouvertures en haut et en bas qu’on pouvait boucher si l’eau entrait."
+ ],
+ "e0q1": [
+  "Place à la lumière",
+  "Les pierres du mont Shélem sont si limpides que la couleur du rocher se voit à travers elles.",
+  "Comment être sûr que chacune des huit barques aura ses pierres ?",
+  "Plier le tissu en huit",
+  "Marquer deux places par barque",
+  "Tu déplies le tissu. Les plis ressemblent à huit barques amarrées côte à côte.",
+  "Tu dessines les barques au sol et creuses du doigt un petit trou à chaque bout.",
+  "Deux lueurs brillent dans chaque pli. Même replié le tissu rayonne de l’intérieur.",
+  "Tu poses une pierre à chaque bout des dessins. Huit barques de lumière apparaissent à tes pieds.",
+  "Tu entres et fermes bien la porte. Cette fois tu vois même un sourire à l’autre bout.",
+  "À l’instant où un doigt a touché une pierre le frère de Jared est tombé de stupeur. Il avait vu le doigt du Seigneur."
+ ],
+ "e0q2": [
+  "Le chant englouti",
+  "Un cantique remplit la barque. Une vague immense passe au-dessus de vos têtes et engloutit le chant.",
+  "Tous doivent fermer la trappe avant que l’eau entre. Quel signal donneras-tu ?",
+  "Frapper du pied",
+  "Agiter la main devant la lumière",
+  "Deux coups. Tu sens la réponse sous tes pieds. Toutes les mains se posent sur la trappe.",
+  "Une grande ombre de main traverse la paroi. Tout au fond une autre main se lève.",
+  "Les appels à choisir un roi te rappellent ces deux coups. Tout le monde connaissait ce rythme.",
+  "De plus en plus de voix réclament un roi. Les mains qui attendaient ton signal se lèvent une à une.",
+  "Les années passent. Les descendants de ceux qui chantaient ensemble se disputent le trône.",
+  "Les pierres brillaient même au fond des eaux. Les chants du jour résonnaient encore la nuit."
+ ],
+ "e0q3": [
+  "Écho dans la grotte",
+  "Quand la lampe de la patrouille balaie l’entrée des lettres gravées brillent entre les rochers.",
+  "La première plaque risque de cogner la roche. Comment la sortir ?",
+  "Glisser ton habit dessous",
+  "Attendre une rafale",
+  "Des cailloux tombent sans bruit dans les plis de ton habit. La lampe passe au-dessus de toi.",
+  "Le vent siffle à l’entrée. Il couvre le bruit du métal qui racle la pierre.",
+  "Tu déballes et empiles trois plaques. La première raconte la traversée d’un peuple arrivé sain et sauf.",
+  "Le vent tombe. Seul résonne encore le bruit d’Éther gravant la dernière lettre.",
+  "Bien plus tard un autre peuple trouvera ces annales. Son voyage commence au loin à Jérusalem.",
+  "Le récit d’Éther a survécu à la grotte. Il a laissé ses annales là où le peuple de Limhi les trouverait un jour."
+ ],
+ "e1q0": [
+  "Hors des remparts",
+  "D’abord un refus. Puis la perte de leur or et de leur argent. Néphi entre à nouveau dans la ville.",
+  "Ses frères attendent dehors. Comment retrouver ton chemin de nuit ?",
+  "Compter les angles du mur",
+  "Écouter la grande porte",
+  "Tu replies un doigt à chaque tournant. Quand ton poing se ferme tu vois le toit du trésor.",
+  "La porte grince au vent. Tu l’entends encore après deux tournants dans la ruelle.",
+  "Tu te souviens de tes doigts qui se dépliaient un à un au retour. Les frères attendaient au dernier tournant.",
+  "Au passage de la porte grinçante un pas de plus s’est joint aux autres. Zoram vous a suivis jusqu’au camp.",
+  "Dans le désert Léhi suit les noms sur les plaques d’airain jusqu’à Joseph qui fut vendu en Égypte.",
+  "Sous la tente Sariah pleurait ses fils qu’elle croyait perdus. Léhi restait près d’elle pour la consoler."
+ ],
+ "e1q1": [
+  "À nouveau la porte",
+  "La dernière fois tu portais les plaques d’airain en sortant. Aujourd’hui toute une famille doit quitter sa maison.",
+  "Chez Ismaël les mains cessent de faire les bagages. Que vas-tu raconter ?",
+  "Dessiner le camp",
+  "Raconter ton départ",
+  "Tu dessines une place pour une tente de plus. Quelqu’un ajoute un petit feu juste à côté.",
+  "Tu racontes combien de fois tu as regardé la porte derrière toi. Ceux qui hésitaient au seuil viennent s’asseoir.",
+  "Ceux qui ont défendu Néphi s’assoient en cercle. Ton petit feu trouverait sa place au milieu.",
+  "Ceux qui se retournaient pour voir la porte se retournent à présent pour guetter les frères en retard.",
+  "Néphi pardonne à ses frères. Les deux familles arrivent enfin à la tente de Léhi.",
+  "Les frères étaient encore en colère après la chute des liens. Une fille d’Ismaël a supplié avec sa mère et un de ses frères."
+ ],
+ "e1q2": [
+  "Les bols vides",
+  "Le soir tombe mais personne ne sort les bols. Les deux morceaux d’un arc reposent sur le sable.",
+  "Il faut un arc et une flèche avant la nuit. Que choisiras-tu en premier ?",
+  "Chercher une branche souple",
+  "Choisir une tige droite",
+  "La branche se redresse et frappe ta paume. Elle tiendra sous la tension de la corde.",
+  "Tu fais rouler des tiges sur une pierre plate. Une seule roule droit sans osciller.",
+  "Au retour tu défais la corde. La branche se redresse et la viande s’empile à côté.",
+  "De la terre de la montagne colle à ta flèche. Enfin on entend les bols s’entrechoquer sous les tentes.",
+  "Le sentier est le même mais les mots sur la boule ont changé. Regarde où aller aujourd’hui.",
+  "La boule d’airain trouvée à l’entrée de la tente avait deux aiguilles. L’une indiquait le chemin dans le désert."
+ ],
+ "e1q3": [
+  "Entre montagne et mer",
+  "Huit ans de marche dans le désert. Au pays d’Abondance les traces de pas s’arrêtent devant les vagues.",
+  "Néphi cherche du minerai en montagne. Que prépareras-tu sur le rivage ?",
+  "Chercher un passage en mer",
+  "Tracer un chemin pour le bois",
+  "Les vagues se retirent et révèlent des rochers cachés. Une bande de sable passe entre eux.",
+  "Tu écartes les pierres et alignes de petits rondins. Les lourdes poutres roulent dessus.",
+  "Les mains qui ont poussé le navire au pays d’Abondance touchent un sable nouveau. Le sol ne bouge plus.",
+  "Sur la rive les mains qui passaient les poutres prennent maintenant des sacs de semences.",
+  "Néphi porte encore les marques des cordes aux poignets. Il sème les graines apportées sur cette terre.",
+  "Quand ses frères ont lié Néphi le compas s’est arrêté. Au quatrième jour de dérive en arrière la tempête a redoublé."
+ ],
+ "e2q0": [
+  "Le premier seuil",
+  "Tu as quitté les frères qui marchaient avec toi depuis des années. Le vent passe entre les bagages au nouveau camp.",
+  "Avant la nuit il faut ouvrir le premier chemin du village. Que reliera-t-il ?",
+  "Le champ et la maison",
+  "L’atelier et la colline",
+  "Tu portes un sac de graines et poses des pierres plates là où tes pieds s’enfoncent.",
+  "Tu dégages la largeur d’une charrette dans les broussailles. On pourra hisser les longues poutres.",
+  "Sur ces pierres tu portais un sac de graines. Il faut à présent deux personnes pour porter une charge de grain.",
+  "Les roues ont creusé de profonds sillons sur le chemin des poutres. Au bout se dresse le temple.",
+  "Jacob est le jeune frère de Néphi. Ici il reçoit la charge d’instruire le peuple.",
+  "En partant Néphi avait pris les plaques d’airain et le compas qui les avait guidés dans le désert."
+ ],
+ "e2q1": [
+  "Quand les voix se taisent",
+  "À chaque pause de Shérem des têtes hochent en signe d’accord. Jacob n’a pas encore dit un mot.",
+  "Comment aller au-delà des beaux discours ?",
+  "Noter ce que dit Shérem",
+  "Lire les prophètes",
+  "Tu enlèves les belles tournures. Une seule idée reste. Le Christ ne viendra pas.",
+  "Tu rapproches des écrits de plusieurs époques. De qui parlent tous ces prophètes ?",
+  "Tu notes le dernier témoignage de Shérem à côté de ses premiers mots. Le même homme a dit tout le contraire.",
+  "On se rassemble autour des Écritures que tu as ouvertes. La ligne est finie mais personne ne part.",
+  "Des années plus tard Jacob devenu vieux appelle son fils Énos et lui remet les plaques.",
+  "Après la mort de Shérem le peuple a repris l’étude des Écritures. La paix est revenue entre ceux qui se disputaient."
+ ],
+ "e2q2": [
+  "La chasse oubliée",
+  "Ici le chasseur a cessé de suivre les traces. Les feuilles les recouvrent au soleil couchant.",
+  "La nuit trouve Énos à genoux. Comment suivras-tu sa longue prière ?",
+  "Repenser aux mots de son père",
+  "Compter ceux pour qui il prie",
+  "Son père parlait de la joie des saints. Quelle est cette joie que désire tant Énos ?",
+  "Au début il n’y a qu’Énos. Au-delà des bois vivent son peuple et les frères qui lui ont tourné le dos.",
+  "Énos souhaite maintenant que même les enfants de ses ennemis connaissent la joie dont parlait son père.",
+  "Au bout du compte sa prière inclut même les enfants des Lamanites qui ne sont pas encore nés.",
+  "Énos supplie le Seigneur de protéger les annales de son peuple pour qu’ils puissent les lire un jour.",
+  "Même si son peuple disparaissait Énos espérait que ses annales survivraient et parviendraient aux Lamanites."
+ ],
+ "e2q3": [
+  "Au-delà de la voix du roi",
+  "Les tentes s’étendent loin du temple. Tu vois le haut de la tour mais tu n’entends pas la voix du roi.",
+  "On va écrire ses paroles. Comment les porter à la dernière tente ?",
+  "Ouvrir une allée",
+  "Trouver des lecteurs",
+  "Tu soulèves les cordes des tentes. Quelqu’un peut maintenant courir de la tour jusqu’ici.",
+  "Des lecteurs se placent devant les tentes. Une main se lève même devant la plus éloignée.",
+  "Les paroles du roi suivent ton allée. Même à la dernière tente on entend parler de servir son prochain.",
+  "Le roi s’est tu mais les voix des lecteurs continuent de porter le message à leurs familles.",
+  "Bientôt un groupe quitte Zarahemla pour chercher un peuple parti depuis longtemps sans donner de nouvelles.",
+  "Même du haut de la tour le roi ne pouvait atteindre le dernier rang. Il a donc fait écrire et distribuer ses paroles."
+ ],
+ "e3q0": [
+  "Signes indéchiffrables",
+  "L’expédition qui cherche Zarahemla découvre des ruines désertes.",
+  "Ton pied heurte du métal au pied d’un mur écroulé. Où chercher d’abord ?",
+  "Soulever l’épée rouillée",
+  "Dégager la terre près du mur",
+  "La poignée s’est décomposée. Un bord droit en or brille sous la lame.",
+  "Ton doigt accroche un sillon. Sous la terre tu retrouves la même lettre entre d’autres pierres.",
+  "L’épée s’effrite dans ta main mais les moindres traits gravés sur les plaques sont intacts.",
+  "Tu alignes les plaques. Le signe aperçu entre les pierres revient sur plusieurs lignes.",
+  "Pourquoi le peuple de Limhi avait-il besoin de secours ? Revenons au règne de son père Noé.",
+  "L’expédition a aussi ramené des cuirasses de cuivre intactes. Les épées avaient même perdu leur poignée."
+ ],
+ "e3q1": [
+  "Une seule voix",
+  "Les prêtres posent question sur question. C’est maintenant à eux de répondre à Abinadi.",
+  "Le roi se lève. Vers qui te tournes-tu ?",
+  "Écouter Abinadi",
+  "Observer les prêtres",
+  "Abinadi reprend les commandements un à un. Le tumulte du palais s’apaise.",
+  "Les autres observent le roi. Un jeune prêtre ne quitte pas le prophète des yeux.",
+  "Tu retrouves les mots entendus au palais dans les lignes qu’Alma a écrites en secret.",
+  "Alma était le jeune prêtre qui avait osé parler seul devant le roi. Caché il continue de témoigner.",
+  "Un sentier s’enfonce dans la forêt. Les gens viennent écouter Alma à l’abri des regards du roi.",
+  "Les serviteurs du roi ont poursuivi Alma pour avoir demandé la grâce d’Abinadi. Alma a écrit en cachette plusieurs jours."
+ ],
+ "e3q2": [
+  "Fardeaux au bord de l’eau",
+  "Le sentier se divise. Derrière toi quelqu’un pose un lourd ballot pour reprendre son souffle.",
+  "Tu entends l’eau au loin. Comment y arriver ensemble ?",
+  "Partager le fardeau",
+  "Chercher un chemin plus doux",
+  "Tu partages le ballot en deux. On entend maintenant deux pas au même rythme.",
+  "Un sentier en pente douce contourne la côte raide. Même les enfants peuvent le suivre.",
+  "Deux petits ballots reposent au bord de l’eau. La promesse dont parlait Alma est aussi nette que les marques sur tes mains.",
+  "Tu te retournes. Même la dernière famille a rejoint l’eau par le passage que tu as trouvé.",
+  "L’armée du roi approche. Les familles rassemblent leurs affaires au bord de l’eau et fuient dans le désert.",
+  "La promesse continuait à la maison. Ceux qui avaient beaucoup donnaient beaucoup et ceux qui n’avaient rien recevaient de l’aide."
+ ],
+ "e3q3": [
+  "L’aube derrière le mur",
+  "Le peuple de Limhi se rassemble à la porte de derrière. Les ombres s’allongent à chaque passage d’une torche.",
+  "Comment garder la longue file unie dans la nuit ?",
+  "Ouvrir la marche",
+  "Compter les familles à la fin",
+  "Au tournant tu aperçois un sentier étroit à l’ombre du mur. Tu fais un signe discret.",
+  "Il manque une famille. Deux personnes apparaissent enfin portant ensemble un sac de grain.",
+  "Enfin tu aperçois Zarahemla. Des cris de joie montent même du dernier rang.",
+  "À l’arrivée tu comptes encore par habitude. Les deux porteurs du dernier sac sont bien là.",
+  "Le roi Mosiah accueille les deux groupes. Ses fils partiront un jour annoncer l’Évangile aux Lamanites.",
+  "Ailleurs le peuple captif d’Alma n’avait même pas le droit de prier à haute voix. Chacun priait dans son cœur."
+ ],
+ "e4q0": [
+  "Un agneau près de l’eau",
+  "Les moutons se dispersent sur la pente. Un serviteur s’effondre en pensant à la peine qui l’attend s’il les perd.",
+  "Où vas-tu courir en premier ?",
+  "Relever le serviteur",
+  "Grimper sur la colline",
+  "Le serviteur montre l’eau du doigt. Un agneau bêle dans les roseaux.",
+  "Du haut de la colline tu vois une brebis tourner en rond en regardant vers l’eau.",
+  "L’agneau rejoint sa mère. Le serviteur que tu as relevé raconte au roi ce qu’Ammon a fait.",
+  "La brebis ressort des roseaux avec son petit. Tout le troupeau est de retour.",
+  "Où est Ammon que le roi recherche ? Il nourrit les chevaux que le roi lui a confiés.",
+  "Quand les bêtes ont recommencé à se disperser Ammon a fait entourer le troupeau par les serviteurs et a affronté ceux qui le chassaient."
+ ],
+ "e4q1": [
+  "La nouvelle au palais",
+  "Le roi voulait parler des eaux de Sébus. Voilà qu’ils parlent des origines du monde.",
+  "Comment raconter l’entretien du roi et d’Ammon aux gens à la porte ?",
+  "Redire la première question",
+  "Montrer le ciel",
+  "Tu revois la curiosité du roi quand il demandait qui avait protégé le troupeau.",
+  "Le ciel bleu paraît par la porte. Les gens lèvent la tête quand tu racontes la Création comme Ammon.",
+  "Ceux à qui tu as transmis la question du roi s’avancent pour interroger Ammon eux-mêmes.",
+  "Ceux qui levaient les yeux entendent la prière de la reine. C’est pour eux qu’elle implore la miséricorde.",
+  "Allons maintenant à Ammonihah. Là aussi quelqu’un va poser une question difficile.",
+  "Abish a pleuré en voyant se disputer ceux qu’elle avait réunis. Elle a pris la main de la reine qui s’est levée."
+ ],
+ "e4q2": [
+  "Six ontis d’argent",
+  "Zeezrom offre de l’argent à Amulek pour nier Dieu. Tous les regards suivent l’argent.",
+  "Tout le monde le verrait accepter. Quel détail de l’offre examineras-tu ?",
+  "Calculer la valeur",
+  "Revoir les conditions",
+  "Un juge met quarante-deux jours à gagner cette somme. La main d’Amulek ne bouge pas.",
+  "Si Amulek nie Dieu une seule fois la foule entière pourra en témoigner.",
+  "Sur son lit de malade celui qui proposait quarante-deux jours de salaire attend avec espoir Alma et Amulek.",
+  "Celui qui voulait piéger Amulek avec un mot enseigne ensuite le Christ en public.",
+  "Le jour de choisir approche aussi pour le peuple de Lamoni dont le cœur a changé.",
+  "À Sidom Alma a prié et Zeezrom a bondi de son lit pour marcher. Il a demandé le baptême à Alma."
+ ],
+ "e4q3": [
+  "Les mains vides",
+  "Le ciel se reflète sur une lame tout juste polie. On annonce l’approche d’une armée.",
+  "Comment aider ceux qui déposent leurs épées ?",
+  "Creuser le sol dur",
+  "Prendre le paquet d’épées",
+  "Tes paumes brûlent. À chaque pelletée le bruit des pas au-dessus de toi faiblit.",
+  "Même à deux mains tu chancelles. Celui qui te les confie contemple longtemps ses paumes vides.",
+  "Tu recouvres la fosse profonde. Même à l’arrivée de l’armée personne ne la rouvre.",
+  "Ceux qui ont donné leurs épées s’agenouillent les mains vides. Certains ennemis déposent aussi leurs armes.",
+  "Leurs fils connaîtront aussi la guerre. Avant cela une grande querelle éclate entre les Néphites.",
+  "Certains qui avaient accouru en armes ont baissé leur épée. Ils se sont prosternés aux côtés de leurs frères."
+ ],
+ "e5q0": [
+  "Des mots dans le vent",
+  "Le manteau déchiré du capitaine Moroni flotte au vent. Du bas de la colline on distingue mal la dernière ligne.",
+  "Comment porter les mots de l’étendard au pied de la colline ?",
+  "Lire chaque ligne à voix haute",
+  "Trouver un meilleur point de vue",
+  "Le vent tombe. Le dernier rang reprend en criant les mots lus au premier.",
+  "Quelques pas sur la pente et le tissu se déploie. On lit même la dernière ligne.",
+  "Du bas monte un appel à se souvenir de nos familles. Il résonne bien plus fort que ta première lecture.",
+  "À la dernière ligne sur le souvenir de nos enfants quelqu’un serre fort la main d’un petit.",
+  "Au pied de la colline les gens prennent pelles et troncs pour défendre les villes de leurs familles.",
+  "À la vue de l’étendard ils ont accouru en armure. Eux aussi ont déchiré leurs vêtements en signe de fidélité à Dieu."
+ ],
+ "e5q1": [
+  "Un talus trop bas",
+  "Tu portes de la terre au pied du mur. D’ici le talus paraît haut. Et de l’extérieur ?",
+  "Comment choisir lequel des trois endroits renforcer en premier ?",
+  "Comparer du dehors",
+  "Marcher sur le talus",
+  "Tu recules. À un endroit les toits se voient très bien par-dessus le talus.",
+  "Le sol s’affaisse sous tes pieds. Le talus d’apparence solide cache un creux.",
+  "Tu ressors. Un talus solide cache désormais les maisons que tu voyais tout à l’heure.",
+  "Une tour de guet s’élève sur la terre que tu as tassée. Le sol reste ferme sous les pas du garde.",
+  "Dans une autre ville de jeunes gens se rangent pour aider leurs parents à tenir leur promesse de laisser leurs épées en terre.",
+  "L’armée ennemie s’est arrêtée. Les talus hauts comme des collines rendaient pierres et flèches inutiles."
+ ],
+ "e5q2": [
+  "Au bout du rang",
+  "Les jeunes guerriers se rappellent les paroles de leurs mères. Le bouclier voisin du tien tremble.",
+  "Il reste un instant avant la première flèche. Que feras-tu ?",
+  "Joindre les boucliers",
+  "S’appeler par son nom",
+  "Les bords se chevauchent. À travers la poignée tu sens trembler ton voisin.",
+  "Les noms courent le long du rang. Une voix ferme répond tout au bout.",
+  "Après le combat tu soulèves les boucliers joints. Ton voisin est blessé mais il respire.",
+  "Tu refais l’appel. Une voix manque. Tu cours vers le blessé à terre et tu sens son pouls.",
+  "D’autres familles attendent des nouvelles. Le récit revient aux captifs de la ville de Gid.",
+  "Avec les soixante renforts les 2 060 ont tous été blessés. Deux cents sont tombés après avoir perdu du sang. Aucun n’est mort."
+ ],
+ "e5q3": [
+  "Une nuit sans pas",
+  "Les gardes de Gid dorment. Derrière le mur les familles captives se serrent les unes contre les autres.",
+  "Quel signal donner avant le retour de la torche ?",
+  "Montrer l’ombre",
+  "Tapoter l’épaule devant toi",
+  "La personne la plus proche acquiesce et se baisse pour laisser voir l’enfant derrière elle.",
+  "Une petite tape passe d’une épaule à l’autre. Le dernier groupe se lève en silence.",
+  "Même le plus petit sort de l’ombre en courant vers sa famille. Tous les gardes voient le jour se lever.",
+  "Dehors quelqu’un te tapote l’épaule. C’est la famille qui a reçu le signal tout au bout.",
+  "Bien plus tard un événement au siège du jugement de Zarahemla bouleverse tout le peuple.",
+  "Moroni aurait pu frapper les gardes endormis. Il les a épargnés et a posté son armée autour de la ville."
+ ],
+ "e6q0": [
+  "Le siège du jugement",
+  "Une rumeur accuse les cinq hommes étendus près du siège du jugement d’avoir tué le grand juge.",
+  "La foule encercle les cinq hommes. Comment chercher la vérité ?",
+  "Refaire leur trajet",
+  "Écouter les cinq hommes",
+  "Tu te places là où Néphi a crié. D’ici on ne voit même pas le siège du jugement.",
+  "Les cinq avouent qu’au début eux non plus ne croyaient pas Néphi.",
+  "Avant même leur course Néphi savait déjà ce qui était arrivé au grand juge.",
+  "Les cinq hommes qui doutaient témoignent maintenant en faveur de Néphi.",
+  "Un indice fait taire la rumeur. C’est du sang sur le bord du vêtement de Séantum.",
+  "Les cinq prisonniers étaient justement ceux qu’on avait envoyés vérifier la mort du grand juge. Il faut les écouter."
+ ],
+ "e6q1": [
+  "Au-dessus du rempart",
+  "Tu suis des yeux la main tendue de Samuel jusqu’au ciel bleu au-dessus du rempart.",
+  "Quelle image t’aidera à garder cette prophétie en mémoire dans cinq ans ?",
+  "Observer le soleil couchant",
+  "Chercher la place de l’étoile",
+  "L’ombre du mur atteint tes pieds. Tu imagines une nuit claire comme le jour.",
+  "On ne voit pas encore d’étoiles. Tu imagines un espace entre celles que tu connais.",
+  "Les pierres cessent de voler et la foule se disperse. Tu sauras où regarder à chaque coucher du soleil.",
+  "Les étoiles paraissent là où passaient les flèches. Dès ce soir tu guetteras les espaces entre elles.",
+  "Cinq ans passent. La vie de ceux qui ont cru Samuel dépend maintenant d’une seule nuit.",
+  "Quand la foule a voulu le saisir Samuel a sauté du rempart. De retour chez lui il a continué de prophétiser à son peuple."
+ ],
+ "e6q2": [
+  "La lampe éteinte",
+  "Les portes se ferment une à une. Ceux qui attendent le signe regardent disparaître les derniers rayons.",
+  "Le soleil est couché mais même le sable brille. Comment le montrer à ceux qui ont peur ?",
+  "Ouvrir grand la porte",
+  "Desserrer une main qui tremble",
+  "La lumière franchit le seuil et s’étire jusqu’au fond de la pièce sombre.",
+  "Quatre marques d’ongles se dessinent sur la paume serrée. La lampe est toujours éteinte.",
+  "La porte reste ouverte jusqu’au lever du soleil. Ceux qui se cachaient sortent dans la rue.",
+  "La main que tu as tenue toute la nuit se détend. Elle montre une nouvelle étoile dans le ciel.",
+  "Plus tard le peuple recommence à compter les années à partir du jour même où le signe est apparu.",
+  "Ceux qui avaient fixé un jour pour tuer les croyants ont vu la nuit lumineuse. Leur projet a échoué."
+ ],
+ "e6q3": [
+  "De quoi rentrer",
+  "C’est le départ. Les moutons remplissent l’enclos et les sacs de grain s’entassent dans la cour.",
+  "Tout le monde va se réunir en un seul lieu. Comment préparer le retour ?",
+  "Repérer les marques des moutons",
+  "Raccommoder les sacs",
+  "Dans la laine blanche tu vois un agneau avec une seule oreille noire. Sa mère a la même.",
+  "Du grain coule par le fond d’un sac. Tu couds une pièce de tissu sur le trou.",
+  "Sur la route du retour tu reconnais deux oreilles noires côte à côte. L’agneau a grandi.",
+  "Au retour le sac pèse encore lourd. Il reste de quoi semer à nouveau.",
+  "Le peuple rentre et rebâtit les villes en ruine. Des années plus tard la terre tremble violemment.",
+  "Les brigands espéraient les affamer. Les provisions réunies par tous dans la ville ont déjoué ce plan."
+ ],
+ "e7q0": [
+  "Une main dans le noir",
+  "Tu ne vois même pas ta main devant toi. Tout près quelqu’un reprend son souffle.",
+  "Comment rester ensemble jusqu’au prochain bruit ?",
+  "Tendre ta manche",
+  "Taper dans les mains en rythme",
+  "Tu sens un poids au poignet. Quand la manche se tendra tu ralentiras.",
+  "Tu frappes deux fois dans tes mains. Après un instant deux coups te répondent au même rythme.",
+  "La lumière révèle un bout de manche froissé. Quelqu’un l’a tenu pendant trois jours.",
+  "Au matin quelqu’un frappe deux fois dans ses mains. Vos regards se croisent enfin.",
+  "Plus tard le peuple se réunit près du temple d’Abondance et parle de la voix entendue dans le noir.",
+  "Après les paroles venues du ciel même ceux qui pleuraient leur famille se sont tus. Le silence a duré des heures."
+ ],
+ "e7q1": [
+  "Le troisième appel",
+  "La foule se rassemble devant le temple d’Abondance. Au fond on se hisse sur la pointe des pieds.",
+  "Comment aider ceux qui sont loin à participer ?",
+  "Ouvrir un chemin",
+  "Faire passer un signe au fond",
+  "Chacun fait un pas de côté. Un passage étroit s’ouvre jusqu’au centre de la cour.",
+  "Tu lèves la main. Une vague de mains se lève et le dernier rang se met en marche.",
+  "Tu te rappelles le chemin parcouru un à un. Même la dernière personne a pu se tenir devant lui.",
+  "Les mains qui relayaient ton signe ont maintenant touché les blessures du Seigneur.",
+  "Comme il s’apprête à partir les gens dans la cour le regardent les yeux pleins de larmes.",
+  "Deux fois ils ont entendu la voix sans la comprendre. La troisième fois ils ont tendu l’oreille vers le ciel d’où elle venait."
+ ],
+ "e7q2": [
+  "Le chemin du retour",
+  "Le court trajet jusqu’à la cour du temple semble bien long aujourd’hui. Le groupe s’arrête à chaque instant.",
+  "L’écart se creuse entre le premier et le dernier. Comment avancer ensemble ?",
+  "Offrir ton bras à un vieil homme",
+  "Te baisser près d’un enfant",
+  "Deux mains se posent sur ton coude. Tu attends à ses côtés qu’il puisse faire un pas.",
+  "À hauteur d’enfant tu ne vois que des dos. Vous cherchez main dans la main un endroit dégagé.",
+  "Au retour ton bras est léger. Le vieil homme gravit la colline en premier et se retourne vers toi.",
+  "Tu te baisses de nouveau. L’enfant ouvre grand les bras pour montrer comment le Seigneur l’a serré contre lui.",
+  "Ceux qui sont rentrés du temple se rendent désormais visite chaque jour.",
+  "Les personnes guéries ont pleuré aux pieds du Seigneur. Puis il a demandé qu’on lui amène les petits enfants."
+ ],
+ "e7q3": [
+  "La mesure usée",
+  "C’est le jour du partage. Chaque foyer a ses réserves et un nombre différent de bouches à nourrir.",
+  "Avant d’ouvrir le grenier comment connaître les besoins des familles ?",
+  "Compter les bols à table",
+  "Mesurer le grain qui reste",
+  "Tu comptes le voyageur qui passera la nuit. Il faut un bol de plus qu’hier.",
+  "Tu entends racler le fond du grenier. Tu sais qui doit recevoir du grain en premier.",
+  "De la vapeur monte du bol que tu avais compté vide. Le voyageur partage le repas de la famille.",
+  "Les voisins se passent tant de grain que les coins de la mesure commune s’arrondissent.",
+  "Des années après les habits coûteux commencent à diviser le peuple. Les portes des greniers communs se ferment.",
+  "Le peuple a cessé d’utiliser les anciens noms qui le divisaient. Tous étaient enfants du Christ."
+ ],
+ "e8q0": [
+  "Un gardien de dix ans",
+  "Mormon avait à peine dix ans quand Ammaron a caché les annales. Sa mission semble encore lointaine.",
+  "De quoi aideras-tu le jeune Mormon à se souvenir en premier ?",
+  "Compter les ans sur tes doigts",
+  "Dessiner la colline au sol",
+  "Tes dix doigts sont dépliés et il reste des années à compter. Que verra-t-il pendant ce temps ?",
+  "Tu traces le pays d’Antum et la colline de Shim dans la terre. Un geste efface un versant.",
+  "Les événements de chaque année comptée sur tes doigts deviennent les annales que Mormon va graver.",
+  "Le dessin a disparu depuis longtemps. Les noms d’Antum et de la colline de Shim restent.",
+  "La guerre s’étend dans le pays. Mormon sait qu’il est temps de déplacer les annales.",
+  "À onze ans Mormon est allé avec son père à Zarahemla. Les bâtiments couvraient le pays et les habitants étaient aussi nombreux que les grains de sable."
+ ],
+ "e8q1": [
+  "Que garder sur les plaques ?",
+  "Les annales de plusieurs générations sont devant Mormon. La place manque pour tout recopier.",
+  "En regardant ce qu’il transmettra à son fils Moroni par où commenceras-tu ?",
+  "Lire les petites plaques",
+  "Suivre les noms des gardiens",
+  "Sur les petites plaques tu trouves les anciennes prophéties de Néphi. Que s’est-il passé ensuite ?",
+  "À la fin des annales de Néphi qui a quitté Jérusalem tu trouves le nom de son petit frère Jacob.",
+  "Mormon ajoute à ses annales les petites plaques dont les prophéties l’ont profondément touché.",
+  "Le doigt qui a suivi les noms de Néphi et de Jacob rejoint maintenant un père et son fils. Mormon et Moroni.",
+  "Mormon meurt peu après. Les lignes que son fils ajoute portent la peine de cette perte.",
+  "Mormon a trouvé des petites plaques sur une époque déjà résumée. Il les a gardées sans savoir tout à fait pourquoi il fallait les deux récits."
+ ],
+ "e8q2": [
+  "L’écriture de son père",
+  "Les torches approchent. Moroni doit trouver un abri avec les plaques reçues de son père.",
+  "Y aura-t-il un abri derrière l’arbre tombé ? Tu scrutes la nuit.",
+  "Chercher un chemin à l’ombre",
+  "Suivre le murmure de l’eau",
+  "Chaque fois que la lumière bouge une ombre juste assez grande pour une personne se forme derrière un arbre.",
+  "Le vent tombe mais un murmure persiste. L’eau coule entre les pierres sous tes pieds.",
+  "Les torches s’éloignent. Dans l’ombre tes doigts sentent la profondeur des lettres gravées par son père.",
+  "Tu t’assieds au bord de l’eau et sèches tes mains. Les mots de son père sont encore là sous tes doigts.",
+  "Moroni conserve aussi les lettres que son père lui avait envoyées de son vivant.",
+  "Après avoir résumé le récit du peuple de Jared Moroni pensait avoir fini. Comme il était encore en vie il a décidé d’ajouter quelques lignes."
+ ],
+ "e8q3": [
+  "Au-delà de la dernière ligne",
+  "La main qui gravait les plaques s’arrête. À qui Moroni s’adresse-t-il une dernière fois ?",
+  "Avant de rejoindre le coffre de pierre rappelle-toi un instant de ce long voyage.",
+  "Revoir la lumière de la barque",
+  "Revoir Mormon à dix ans",
+  "Même en pleine tempête les pierres aux deux bouts de la barque éclairaient les visages dans la nuit.",
+  "L’enfant qui semblait trop jeune pour garder des annales a grandi et transmis ces plaques à son fils.",
+  "Un à un les rayons disparaissent dans le coffre de pierre. Tu vois encore la petite lumière sur la mer.",
+  "Le coffre se ferme. Un jour un enfant de dix ans pourra ouvrir ces annales et y rencontrer Mormon.",
+  "L’adieu que Moroni adressait à un avenir lointain vient enfin de te parvenir.",
+  "Moroni a d’abord demandé à ceux qui recevraient ces annales de se souvenir de la miséricorde du Seigneur depuis les temps anciens jusqu’à ce jour."
+ ],
+ "echo": {
+  "e0q1": [
+   "Tu as bouché la fente entre les planches. Ce fil de soleil te manque. Comment laisser entrer la lumière sans laisser passer l’eau ?",
+   "La porte ferme parfaitement. Un enfant frappe de l’intérieur. Pourquoi fait-il déjà nuit alors que le soleil brille encore ?"
+  ],
+  "e0q2": [
+   "Un bol roule au gré des vagues. Tu l’enveloppes dans le tissu qui contenait les pierres. Les huit plis sont encore là.",
+   "Même quand la barque penche un point brille à chaque bout. Tu te tournes vers les deux places que tu avais marquées au sol."
+  ],
+  "e1q1": [
+   "Cette fois tu comptes les tournants en sens inverse. Tu dépasses l’endroit où les frères attendaient et tu reconnais la porte.",
+   "Une charrette franchit la porte. Ces roues grinçaient déjà la nuit où Zoram vous a rejoints."
+  ],
+  "e1q3": [
+   "Tu plies une branche comme pour l’arc. Un petit arc a nourri la famille. Maintenant il faut un navire pour les emmener tous.",
+   "Tu scrutes la forêt du même œil qui a choisi la tige de ta flèche. Des troncs bien droits poussent jusqu’au bord de la mer."
+  ],
+  "e2q0": [
+   "Au départ du navire tu cherchais un passage dans l’eau. Maintenant tu remontes un ruisseau en quête d’eau à boire.",
+   "Tu dégages un chemin comme pour faire rouler les troncs du navire. Cette fois votre maison se dressera au bout."
+  ],
+  "e2q2": [
+   "Tu repenses à la nuit où tu as noté côte à côte les premiers et les derniers mots de Shérem. Une longue nuit attend aussi le fils de Jacob.",
+   "Tu te rappelles avoir ouvert les Écritures auprès de Jacob. Dans la forêt son fils Énos se souvient aussi des paroles de son père."
+  ],
+  "e3q0": [
+   "Dans la grotte d’Éther tu as glissé ton habit sous les plaques pour éviter le bruit. Après tant d’années qui va les ramasser ?",
+   "Te souviens-tu du bruit du métal couvert par le vent dans la grotte ? Des pas inconnus approchent de cette terre redevenue silencieuse."
+  ],
+  "e3q2": [
+   "Beaucoup ont entendu la réponse d’Abinadi au palais. Aujourd’hui tu vas dans les bois à la recherche d’Alma qui l’a mise par écrit.",
+   "Tu te souviens du jeune prêtre qui a levé la tête ce jour-là ? Un message t’apprend que tu peux écouter Alma dans les bois près de la source."
+  ],
+  "e3q3": [
+   "Ceux qui ont partagé un fardeau au bord de l’eau sont partis. En ville aussi on s’affaire à préparer les bagages de ses voisins.",
+   "Tu repenses au sentier qui a permis à la dernière famille de vous rejoindre. Il faut aussi une issue pour tout le peuple de Limhi."
+  ],
+  "e4q1": [
+   "Le serviteur que tu as relevé au bord de l’eau se tient devant le roi. À la question suivante sa voix cesse de trembler.",
+   "De retour de la colline les serviteurs finissent de raconter au roi l’histoire du troupeau. Le roi regarde la porte vide. Où est Ammon ?"
+  ],
+  "e5q2": [
+   "Les épées reposent toujours au fond de la fosse. Les jeunes gens en rang aujourd’hui sont les fils de ceux qui les ont enterrées.",
+   "Tu avais reçu ce lourd paquet d’épées. Aujourd’hui les mains vides de ces parents serrent les épaules de leurs fils."
+  ],
+  "e6q2": [
+   "Depuis cinq ans tu guettes le coucher de soleil vu du rempart. Aujourd’hui le soleil touche la crête et personne ne détourne les yeux.",
+   "Tu traces du doigt les constellations apprises en cherchant la nouvelle étoile. Aujourd’hui tous lèvent les yeux avant la première étoile."
+  ],
+  "e7q1": [
+   "La main qui tenait ta manche dans le noir te salue aujourd’hui. On t’a gardé une place devant le temple.",
+   "Deux claquements de mains résonnent près du temple. Pendant trois jours ce signal vous a aidés à vous retrouver dans le noir."
+  ],
+  "e7q2": [
+   "Le passage que tu as ouvert dans la foule se dégage de nouveau. Deux personnes avancent en soutenant quelqu’un entre elles.",
+   "Ceux qui ont relayé ton geste jusqu’au dernier rang lèvent encore les bras. Ils demandent à la foule de laisser passer une civière."
+  ],
+  "e8q1": [
+   "À dix ans tu comptais les années sur tes doigts. Maintenant tu les comptes en tournant les plaques. Certaines années en remplissent plus d’une.",
+   "Un geste avait effacé la colline de Shim dans la terre. Sur les plaques venues de cette colline les mots gravés il y a des siècles restent nets."
+  ],
+  "e8q2": [
+   "Les voix de ceux que tu as rencontrés dans les petites plaques partent à leur tour avec Moroni.",
+   "Tu suis encore du doigt les noms des gardiens des annales. Après celui de Moroni il n’y a pas encore de nom."
+  ],
+  "e8q3": [
+   "Dans ta tête tu déplies le tissu plié en huit. Chaque fois que tu déplaces le doigt deux points de lumière reprennent vie.",
+   "Tu avais tracé un point à chaque bout de la barque. Même après tant de scènes tu fermes les yeux et tu les revois tous les deux.",
+   "Sur tes deux mains tu as compté les années d’attente de Mormon à dix ans. Il ne reste que la dernière ligne de son fils.",
+   "Tu repenses au jour où tu as dessiné la colline de Shim dans la terre. Une autre colline se dresse devant toi pour abriter les annales."
+  ]
+ }
+}

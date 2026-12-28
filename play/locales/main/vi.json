@@ -1,0 +1,552 @@
+{
+  "labels": [
+    "Lựa chọn trong truyện",
+    "Con đường tôi chọn",
+    "Thời đại kế tiếp",
+    "Chuyện đã qua",
+    "Giải thích thánh thư",
+    "Đọc lại",
+    "Chuyện tiếp theo",
+    "Mở sử ký"
+  ],
+  "e0q0": [
+    "Khi cửa đóng",
+    "Bạn vẽ thuyền trên cát. Nước tràn qua cả mạn thuyền.",
+    "Dù chìm trong sóng cũng không được lọt một giọt nước. Xem đâu trước?",
+    "Soi kẽ ván",
+    "Đo khung cửa",
+    "Bạn áp hai tấm ván dưới nắng. Một sợi sáng lọt qua.",
+    "Dây đo cho thấy mép dưới rộng hơn một ngón tay.",
+    "Bạn trám nhựa đường vào kẽ sáng. Sóng đập mà khoang vẫn khô.",
+    "Bạn gọt cửa theo dây đo. Nước dừng ngay trước ngưỡng.",
+    "Nhưng đóng cửa rồi thì ngay bàn tay trước mặt cũng biến mất.",
+    "Nếu thiếu hơi thở thì sao? Anh của Gia Rết đục lỗ trên và dưới thuyền để có thể bịt lại khi nước vào."
+  ],
+  "e0q1": [
+    "Chỗ cho ánh sáng",
+    "Đá núi Se Lem trong đến mức nhìn thấu màu tảng đá bên dưới.",
+    "Chia đá cho tám thuyền thế nào để không sót viên nào?",
+    "Gấp vải thành tám ô",
+    "Vẽ hai chỗ mỗi thuyền",
+    "Trải vải ra. Các nếp gấp như tám thuyền neo cạnh nhau.",
+    "Bạn vẽ thuyền trên đất rồi ấn ngón tay tạo hõm ở mũi và đuôi.",
+    "Mỗi ô có hai đốm sáng. Gấp vải lại vẫn thấy sáng bên trong.",
+    "Đặt đá vào hai đầu mỗi hình vẽ. Tám chiếc thuyền hiện lên trong ánh sáng.",
+    "Bạn vào thuyền đóng chặt cửa. Lần này thấy cả nụ cười ở đầu kia.",
+    "Khi một ngón tay chạm vào đá thì anh của Gia Rết kinh ngạc sấp mình. Ông đã thấy ngón tay của Chúa."
+  ],
+  "e0q2": [
+    "Bài ca chìm trong sóng",
+    "Tiếng hát ngợi khen vang khắp khoang. Một đợt sóng lớn lăn qua đầu nuốt chửng tiếng hát.",
+    "Phải cùng đóng nắp trước khi nước vào. Ra hiệu thế nào?",
+    "Giậm chân xuống sàn",
+    "Vẫy tay trước đá sáng",
+    "Thình thình. Lòng bàn chân cảm thấy tiếng đáp từ đầu kia. Ai cũng đặt tay lên nắp.",
+    "Bóng tay lớn lướt trên vách. Đằng xa một bàn tay cũng giơ lên.",
+    "Nghe đề nghị lập vua bạn nhớ nhịp giậm chân hai lần. Thuở ấy ai cũng biết nhịp này.",
+    "Tiếng đòi lập vua lớn dần. Những bàn tay từng chờ hiệu của nhau trên thuyền lần lượt giơ lên.",
+    "Năm tháng trôi qua. Con cháu của những người từng cùng hát bắt đầu tranh ngôi.",
+    "Dù chìm sâu trong sóng đá vẫn sáng. Bài ca cất lên từ ban ngày còn vang trong thuyền lúc đêm về."
+  ],
+  "e0q3": [
+    "Âm vang trong hang",
+    "Mỗi lần đèn tuần tra quét qua cửa hang thì nét chữ trong khe đá lại lóe lên.",
+    "Bảng đầu tiên dễ va vào đá khi lấy ra. Bạn làm gì?",
+    "Lót vạt áo",
+    "Đợi gió mạnh",
+    "Sỏi rơi êm vào vạt áo. Ánh đèn lướt qua đầu.",
+    "Gió rít ở cửa hang át tiếng kim loại cọ đá.",
+    "Bạn mở vạt áo xếp ba bảng chồng lên nhau. Bảng trên kể chuyện đoàn người vượt biển bình an.",
+    "Gió lặng. Chỉ còn tiếng Ê The khắc chữ cuối vang mãi trong hang.",
+    "Rất lâu sau một dân khác sẽ tìm ra sử ký này. Họ khởi hành từ Giê Ru Sa Lem xa xôi.",
+    "Ê The để lại sử ký cho dân Lim Hi tìm thấy về sau. Câu chuyện vượt xa hang ông ẩn náu."
+  ],
+  "e1q0": [
+    "Đợi ngoài cổng thành",
+    "Lần đầu bị từ chối. Lần sau mất cả vàng bạc. Nê Phi lại bước vào thành.",
+    "Anh em đợi ngoài thành. Làm sao nhận ra đường về trong đêm?",
+    "Đếm góc tường thành",
+    "Nhớ tiếng cổng",
+    "Mỗi góc bạn gập một ngón tay. Vừa nắm tay lại thì thấy mái kho báu.",
+    "Cổng kêu cót két trong gió. Qua hai khúc ngoặt vẫn nghe rõ.",
+    "Bạn nhớ đêm trở về vừa đi vừa duỗi từng ngón tay. Anh em đợi ở góc cuối.",
+    "Đêm qua cổng có thêm một tiếng chân. Giô Ram cũng đi đến lều trong vùng hoang dã.",
+    "Lê Hi mở các bảng đồng. Lần theo tên tổ tiên ông tìm thấy Giô Sép từng bị bán sang Ai Cập.",
+    "Trong lều Sa Ri A đau buồn vì nghĩ đã mất các con trai. Lê Hi ở bên an ủi vợ."
+  ],
+  "e1q1": [
+    "Lại qua cổng",
+    "Lần trước bạn ôm bảng đồng qua cổng. Lần này cả một gia đình phải rời nhà.",
+    "Nhà Ích Ma Ên ngừng gói đồ. Bạn kể gì trước?",
+    "Vẽ trại ngoài hoang dã",
+    "Kể ngày rời nhà",
+    "Bạn vẽ thêm chỗ cho một gia đình cạnh các lều. Ai đó vẽ thêm đống lửa nhỏ.",
+    "Bạn kể mình ngoảnh nhìn cổng bao lần. Những người đang đi lại nơi cửa cũng đến ngồi bên.",
+    "Những người bênh vực Nê Phi ngồi thành vòng tròn trên đường. Đó chính là chỗ bạn vẽ đống lửa.",
+    "Những người từng ngoảnh nhìn cổng giờ quay lại tìm anh em tụt phía sau.",
+    "Nê Phi tha thứ cho các anh. Hai gia đình cuối cùng cũng đến lều Lê Hi.",
+    "Dây trói đã tuột mà các anh vẫn giận. Một con gái của Ích Ma Ên cùng mẹ và một người con trai đứng ra van xin."
+  ],
+  "e1q2": [
+    "Chiều bát trống",
+    "Sắp tối mà không ai lấy bát ra. Trên cát là hai đoạn cung gãy.",
+    "Phải có cung tên mới trước hoàng hôn. Chọn gì trước?",
+    "Tìm cành dẻo",
+    "Chọn thân tên thẳng",
+    "Vừa buông tay cành đã bật mạnh vào lòng bàn tay. Cành này chịu được dây cung.",
+    "Bạn lăn các que trên đá phẳng và chọn một que lăn thẳng không chao.",
+    "Từ núi về bạn tháo dây cung. Cành duỗi thẳng trở lại. Thịt chất bên cạnh.",
+    "Thân tên bạn chọn còn dính đất núi. Lâu lắm rồi mới lại nghe tiếng bát chạm nhau trong lều.",
+    "Đường vẫn như hôm qua mà chữ trên quả cầu đã đổi. Hãy xem lại hướng đi hôm nay.",
+    "Quả cầu đồng tìm thấy trước lều có hai kim. Một kim chỉ đường đi trong vùng hoang dã."
+  ],
+  "e1q3": [
+    "Giữa núi và biển",
+    "Sau tám năm đi trong hoang dã dấu chân dừng trước sóng ở xứ Phong Phú.",
+    "Nê Phi lên núi tìm quặng. Bạn chuẩn bị gì ở bờ biển?",
+    "Tìm luồng hạ thủy",
+    "Dọn đường chở gỗ",
+    "Sóng rút lộ đá ngầm. Một dải cát dài chạy giữa đá.",
+    "Bạn dời đá lớn rồi xếp các khúc gỗ nhỏ song song. Gỗ nặng lăn trên đó.",
+    "Bàn tay từng đẩy thuyền ở Phong Phú giờ chống lên cát miền đất mới. Dưới chân không còn chòng chành.",
+    "Lên bờ dỡ đồ. Những bàn tay từng khiêng gỗ giờ đón lấy bao hạt giống.",
+    "Cổ tay vẫn còn hằn dây. Nê Phi gieo những hạt mang đến vùng đất mới.",
+    "Khi các anh trói Nê Phi thì la bàn ngừng chạy. Đến ngày thứ tư thuyền bị đẩy lùi thì bão càng dữ."
+  ],
+  "e2q0": [
+    "Ngưỡng cửa đầu tiên",
+    "Bạn đã chia tay những anh em từng đi cùng bao năm. Gió lùa qua đồ đạc vừa đặt xuống.",
+    "Trước tối sẽ mở con đường đầu tiên của làng. Nối nơi nào?",
+    "Nối ruộng với nhà",
+    "Nối xưởng với đồi",
+    "Bạn vác bao hạt đi thử rồi lót đá phẳng vào chỗ chân lún.",
+    "Bạn phát bụi rộng bằng lối xe. Giờ có đường kéo gỗ dài lên đồi.",
+    "Con đường đá từng đón một bao hạt giờ đón cả gánh lúa phải hai người khiêng.",
+    "Đường kéo gỗ hằn sâu vết bánh xe. Cuối đường là đền thờ.",
+    "Gia Cốp em của Nê Phi được giao việc dạy dân nơi đây.",
+    "Lúc ra đi Nê Phi mang theo các bảng đồng và la bàn từng chỉ đường trong vùng hoang dã."
+  ],
+  "e2q1": [
+    "Khi lời nói dứt",
+    "Mỗi lần Sê Rem dứt lời lại có người gật đầu. Gia Cốp còn chưa đáp.",
+    "Muốn khỏi bị cuốn theo lời khéo thì xem gì trước?",
+    "Ghi luận điểm của Sê Rem",
+    "Mở lời chứng các tiên tri",
+    "Bỏ hết lời hoa mỹ chỉ còn một ý. Đấng Ky Tô sẽ không đến.",
+    "Bạn đặt những lời từ nhiều thời cạnh nhau. Các tiên tri đều nói về ai?",
+    "Bạn ghi lời chứng cuối của Sê Rem cạnh điều ông nói lúc đầu. Cùng một người mà lời trái ngược hẳn.",
+    "Mọi người tụ quanh quyển thánh thư đang mở. Đọc xong một dòng vẫn không ai đi.",
+    "Nhiều năm sau Gia Cốp già yếu gọi con trai Ê Nót đến trao các bảng khắc.",
+    "Sau khi Sê Rem chết dân lại mở thánh thư. Bình an trở về giữa những người từng tranh cãi."
+  ],
+  "e2q2": [
+    "Quên săn giữa rừng",
+    "Đây là nơi bước chân theo dấu thú dừng lại. Chiều xuống lá khô phủ dấu chân.",
+    "Đêm về Ê Nót vẫn quỳ. Bạn theo dõi lời cầu nguyện dài ấy thế nào?",
+    "Nhớ lời cha dạy",
+    "Đếm người ông cầu thay",
+    "Bạn nhớ lời cha ông kể về niềm vui của các thánh hữu. Ê Nót mong mỏi niềm vui nào?",
+    "Ban đầu chỉ có Ê Nót. Bên kia rừng là dân ông và anh em đã quay lưng với họ.",
+    "Ê Nót mong cả con cháu những người từng chống mình cũng được hưởng niềm vui cha đã kể.",
+    "Đếm đến cuối mới thấy ông còn cầu cho con cháu người La Man chưa ra đời.",
+    "Ê Nót xin gìn giữ sử ký của dân mình để sau này họ có thể đọc.",
+    "Dù dân mình có mất đi Ê Nót vẫn mong sử ký còn lại và một ngày đến tay người La Man."
+  ],
+  "e2q3": [
+    "Xa hơn tiếng vua",
+    "Lều trải từ đền thờ đến tận đồng xa. Thấy đỉnh tháp mà không nghe tiếng vua.",
+    "Lời vua sẽ được viết ra. Làm sao chuyển đến lều cuối?",
+    "Mở lối giữa các lều",
+    "Tìm người đọc hộ",
+    "Bạn nâng dây lều lên. Một lối vừa đủ cho một người chạy từ tháp đến đây mở ra.",
+    "Mỗi lều có một người biết đọc đứng trước. Tận lều xa nhất cũng có tay giơ lên.",
+    "Lời vua đến theo lối bạn mở. Cả lều cuối cũng nghe lời dạy phục vụ người lân cận.",
+    "Vua ngừng nói mà đồng vẫn chưa yên. Những tiếng đọc cho gia đình cứ tiếp nối nhau.",
+    "Ít lâu sau từ Gia Ra Hem La có người lên đường tìm nhóm dân đã đi biệt tin từ lâu.",
+    "Ngay trên tháp vua vẫn không thể nói cho hàng cuối nghe. Ông cho chép lại lời mình và gửi đi."
+  ],
+  "e3q0": [
+    "Chữ không ai đọc được",
+    "Đoàn tìm Gia Ra Hem La bắt gặp phế tích vắng tanh.",
+    "Chân bạn vấp phải kim loại dưới tường đổ. Xem đâu trước?",
+    "Nhấc kiếm gỉ",
+    "Gạt đất dọc tường",
+    "Chuôi kiếm đã mục. Dưới lưỡi kiếm lộ ra một cạnh thẳng màu vàng.",
+    "Đầu ngón tay chạm rãnh nhỏ. Phủi đất đi lại thấy chữ ấy ở khe đá khác.",
+    "Kiếm mục đến khó cầm mà chữ trên bảng vẫn còn từng nét.",
+    "Xếp các bảng cạnh nhau mới thấy chữ trong khe đá lặp lại trên nhiều dòng.",
+    "Vì sao dân Lim Hi cần được cứu? Câu chuyện trở về thời Nô Ê là cha ông.",
+    "Đoàn còn mang về những tấm giáp ngực bằng đồng. Giáp vẫn nguyên mà kiếm chẳng còn chuôi."
+  ],
+  "e3q1": [
+    "Một tiếng nói",
+    "Các thầy tư tế thay nhau chất vấn. Giờ đến lượt họ đáp câu hỏi của A Bi Na Đi.",
+    "Vua đứng dậy. Bạn chú ý điều gì?",
+    "Nghe A Bi Na Đi đáp",
+    "Quan sát các thầy tư tế",
+    "A Bi Na Đi nhắc từng điều giáo lệnh. Cung điện ồn ào lặng đi.",
+    "Các thầy khác nhìn sắc mặt vua. Một thầy trẻ không rời mắt khỏi vị tiên tri.",
+    "Bạn gặp lại lời từng nghe ở cung điện. An Ma đã ghi từng dòng khi ẩn náu.",
+    "An Ma là thầy trẻ duy nhất lên tiếng trước vua hôm ấy. Dù ẩn mình ông vẫn làm chứng.",
+    "Tránh mắt vua những người đến nghe An Ma để lại dấu chân vào sâu trong rừng.",
+    "Sau khi xin tha mạng cho A Bi Na Đi thì An Ma bị tôi tớ vua đuổi theo. Ông ẩn mình viết suốt nhiều ngày."
+  ],
+  "e3q2": [
+    "Gánh bên dòng nước",
+    "Đường rừng rẽ hai. Người phía sau đặt gói nặng xuống lấy hơi.",
+    "Xa xa có tiếng nước. Làm sao cùng đi tiếp?",
+    "Chia nhau mang",
+    "Đi trước tìm lối dễ",
+    "Bạn mở gói chia đôi. Hai tiếng chân giờ đi cạnh nhau.",
+    "Vòng qua dốc đứng có lối thoai thoải đến trẻ em cũng đi được.",
+    "Nhìn hai gói nhỏ bên nước bạn nhớ lời hứa An Ma nói. Nó rõ như dấu hằn trong tay.",
+    "Quay lại đã thấy cả gia đình đến muộn theo lối bạn tìm đến bờ nước.",
+    "Ít lâu sau quân vua đến gần. Mọi người đưa gia đình và hành trang vào vùng hoang dã.",
+    "Lời hứa bên nước vẫn được giữ khi về nhà. Người dư dả chia sẻ nhiều. Người tay trắng được giúp đỡ."
+  ],
+  "e3q3": [
+    "Bình minh ngoài thành",
+    "Dân Lim Hi tụ ở cổng sau. Mỗi lần đuốc quay lại bóng dưới tường dài thêm.",
+    "Bạn giữ đoàn khỏi đứt quãng trong đêm thế nào?",
+    "Dò đường dẫn đầu",
+    "Đếm gia đình cuối đoàn",
+    "Qua góc tường có lối hẹp khuất ánh đuốc. Bạn hạ tay vẫy nhẹ.",
+    "Nhà cuối chưa đến. Một lát sau hai người xuất hiện cùng khiêng bao lúa.",
+    "Đang dò đường thì thấy Gia Ra Hem La. Tiếng reo vang cả cuối đoàn.",
+    "Đến nơi bạn vẫn quen đếm từng nhà. Hai người khiêng bao lúa cuối cũng có mặt.",
+    "Vua Mô Si A đón cả hai đoàn. Sau này các con trai ông sẽ đi giảng phúc âm cho người La Man.",
+    "Lúc ấy dân An Ma bị giam nơi khác và bị cấm cả cầu nguyện thành tiếng. Họ cầu nguyện trong lòng."
+  ],
+  "e4q0": [
+    "Con chiên bên suối",
+    "Đàn chiên tản lên dốc. Một đầy tớ biết hình phạt khi mất chiên nên ngồi sụp xuống.",
+    "Bạn chạy về phía nào trước?",
+    "Đỡ người đầy tớ dậy",
+    "Chạy đón đầu trên dốc",
+    "Anh chỉ về bờ nước. Một con chiên non đang kêu giữa đám sậy.",
+    "Nhìn từ đồi chỉ thấy một chiên mẹ đi quanh quẩn cứ ngoảnh về suối.",
+    "Chiên non chạy về với mẹ. Người từng ngồi sụp giờ kể với vua việc Am Môn làm.",
+    "Chiên mẹ tìm được con giữa đám sậy và dẫn ra. Đàn trên dốc đã về đủ.",
+    "Vua đang tìm Am Môn. Ông ở đâu? Ông đang cho những con ngựa vua giao ăn.",
+    "Khi đàn sắp tan lần nữa Am Môn bảo các đầy tớ vây quanh đàn rồi tiến đến chỗ những người xua chiên."
+  ],
+  "e4q1": [
+    "Tin lan trong cung",
+    "Vua định hỏi chuyện bên suối Sê Bút. Chuyện đã dẫn về thuở khai thiên lập địa.",
+    "Bạn kể lại lời vua và Am Môn cho người đứng cửa ra sao?",
+    "Kể câu hỏi đầu của vua",
+    "Chỉ lên trời giải thích",
+    "Bạn nhớ vẻ mặt vua nóng lòng muốn biết ai đã bảo vệ đàn chiên bên suối.",
+    "Ngoài cửa là trời xanh. Mọi người ngẩng đầu nghe chuyện sáng tạo Am Môn kể.",
+    "Những người nghe câu hỏi của vua giờ đến gần để tự mình hỏi Am Môn.",
+    "Những người vừa nhìn trời nghe hoàng hậu cầu nguyện. Bà xin lòng thương xót cho chính họ.",
+    "Giờ đến thành Am Mô Ni Ha. Ở đó cũng có người nêu câu hỏi khó.",
+    "A Bích gọi dân đến rồi khóc khi thấy họ cãi nhau. Khi bà nắm tay hoàng hậu thì hoàng hậu đứng dậy."
+  ],
+  "e4q2": [
+    "Sáu ôn ti bạc",
+    "Giê Rôm chìa bạc để A Mu Léc phủ nhận Thượng Đế. Mọi ánh mắt dồn vào bạc.",
+    "Chỉ cần cầm bạc lên là ai cũng thấy. Bạn xét điều gì?",
+    "Tính giá trị số bạc",
+    "Xét điều kiện trao đổi",
+    "Đó là tiền công bốn mươi hai ngày của phán quan. Tay A Mu Léc không nhúc nhích.",
+    "Nếu A Mu Léc phủ nhận Thượng Đế thì cả đám đông sẽ là nhân chứng cho lời đó.",
+    "Giê Rôm từng ra giá bốn mươi hai ngày công. Trên giường bệnh ông mong mỏi gặp An Ma và A Mu Léc.",
+    "Người từng định gài bẫy A Mu Léc bằng một lời nói sau này lại dạy dân về Đấng Ky Tô.",
+    "Ngày quyết định cũng đến gần với dân đã cải đạo của La Mô Ni.",
+    "Ở Si Đôm sau lời cầu nguyện của An Ma thì Giê Rôm bật dậy bước đi. Ông xin An Ma làm phép báp têm."
+  ],
+  "e4q3": [
+    "Buông gươm",
+    "Trời in bóng trên lưỡi gươm vừa đánh sáng. Có tin quân đang đến gần.",
+    "Bạn giúp người buông gươm việc gì?",
+    "Đào sâu nền đất cứng",
+    "Đỡ bó gươm nặng",
+    "Lòng bàn tay tê rần. Càng đào sâu tiếng chân trên mặt đất càng nhỏ.",
+    "Đỡ cả hai tay vẫn lảo đảo. Người trao gươm nhìn đôi tay trống rất lâu.",
+    "Bạn lấp lớp đất cuối. Ngay cả khi quân đến cũng không ai đào chỗ ấy lên.",
+    "Những người trao gươm quỳ xuống tay không. Thấy vậy vài người bên địch cũng bỏ vũ khí.",
+    "Rồi các con trai họ sẽ đối mặt với chiến tranh. Trước đó người Nê Phi lâm vào tranh chấp lớn.",
+    "Trong số người cầm vũ khí xông đến cũng có người buông gươm. Họ sấp mình bên anh em."
+  ],
+  "e5q0": [
+    "Chữ khuất trong gió",
+    "Vạt áo rách của lãnh binh Mô Rô Ni bay trong gió. Dưới đồi khó thấy dòng cuối.",
+    "Làm sao truyền lời trên cờ xuống chân đồi?",
+    "Đọc to từng dòng",
+    "Dẫn đến chỗ thấy rõ",
+    "Gió tạm lặng. Hàng sau hô vang lời hàng trước vừa đọc.",
+    "Đi ngang dốc vài bước thì vải bung ra. Thấy rõ cả dòng cuối.",
+    "Từ chân đồi vọng về lời nhắc nhớ gia đình. Tiếng đáp to hơn giọng bạn nhiều.",
+    "Đọc dòng cuối nhắc nhớ con cái có người nắm chặt tay đứa trẻ bên mình.",
+    "Xuống đồi mọi người cầm xẻng và gỗ để bảo vệ thành nơi gia đình sống.",
+    "Thấy cờ dân mặc giáp chạy đến. Họ cũng xé áo mình để hứa không từ bỏ Thượng Đế."
+  ],
+  "e5q1": [
+    "Đoạn lũy thấp",
+    "Bạn chuyển đất dưới tường. Nhìn từ đây lũy khá cao. Ngoài cổng thì sao?",
+    "Trong ba đoạn làm sao biết nên sửa đâu trước?",
+    "Ra ngoài so độ cao",
+    "Đi trên mặt lũy",
+    "Lùi xa mới thấy rõ mái nhà sau một đoạn lũy.",
+    "Đất dưới chân lún hẳn xuống. Lũy nhìn chắc mà bên trong có chỗ rỗng.",
+    "Ra ngoài lần nữa. Nhà vừa thấy đã khuất sau lũy chắc chắn.",
+    "Tháp canh mọc lên nơi đất được nện chặt. Lính gác lên mà chân không hề rung.",
+    "Ở thành khác các chàng trai xếp hàng. Họ muốn giúp cha mẹ giữ lời hứa khi chôn gươm.",
+    "Quân tấn công dừng trước thành. Đá và tên đều vô dụng trước lũy đất cao như đồi."
+  ],
+  "e5q2": [
+    "Tiếng đáp cuối hàng",
+    "Các chàng trai kề khiên nhớ lời mẹ dạy. Khiên bên cạnh khẽ rung.",
+    "Còn một lát trước loạt tên đầu. Bạn làm gì?",
+    "Ghép khiên sát nhau",
+    "Gọi tên nhau",
+    "Mép khiên chồng lên nhau. Qua tay cầm bạn cảm thấy người bên cạnh run.",
+    "Tiếng gọi tên nối đến cuối hàng. Từ đó vang lên tiếng đáp mạnh mẽ.",
+    "Tan trận bạn nhấc những tấm khiên chồng lên nhau. Người bên cạnh bị thương nhưng vẫn thở.",
+    "Bạn gọi lại rồi chạy đến người không đáp. Anh ngã vì thương tích nhưng mạch vẫn đập.",
+    "Các gia đình khác cũng chờ tin. Sử ký quay về thành Ghi Đơ nơi giam tù binh.",
+    "Tính cả sáu mươi người bổ sung thì cả hai nghìn không trăm sáu mươi người đều bị thương. Hai trăm người ngã vì mất máu. Không ai chết."
+  ],
+  "e5q3": [
+    "Đêm không tiếng chân",
+    "Lính gác thành Ghi Đơ đã ngủ. Sau tường các gia đình bị bắt ngồi tựa nhau.",
+    "Ra hiệu cho tù binh thế nào trước khi đuốc quay lại?",
+    "Chỉ vào bóng tối",
+    "Vỗ vai người phía trước",
+    "Người gần nhất gật đầu rồi cúi thấp cho đứa trẻ sau lưng thấy.",
+    "Cái vỗ nhẹ truyền từ vai này sang vai khác. Cả nhóm cuối cũng lặng lẽ đứng dậy.",
+    "Đứa trẻ nhỏ nhất cũng chạy khỏi bóng tối về với gia đình. Lính gác đều sống đến sáng.",
+    "Ngoài thành ai đó khẽ vỗ vai bạn. Đó là gia đình nhận tín hiệu cuối cùng.",
+    "Nhiều năm sau chuyện xảy ra tại ghế xét xử ở Gia Ra Hem La lại làm cả dân chấn động.",
+    "Có thể làm hại lính đang ngủ nhưng Mô Rô Ni tha mạng họ và cho quân vây ngoài thành."
+  ],
+  "e6q0": [
+    "Đường đến ghế xét xử",
+    "Có tin đồn năm người ngã bên ghế xét xử đã hại trưởng phán quan.",
+    "Đám đông vây họ. Bạn xác minh từ đâu?",
+    "Đi lại đường họ đã chạy",
+    "Nghe năm người kể",
+    "Bạn đứng nơi Nê Phi đã hô. Từ đây cả ghế xét xử cũng không nhìn thấy.",
+    "Họ thú nhận lúc đầu chính mình cũng không tin lời Nê Phi.",
+    "Trước cả khi họ chạy Nê Phi đã biết chuyện xảy ra với trưởng phán quan.",
+    "Năm người từng nghi ngờ giờ làm chứng cho lời Nê Phi.",
+    "Manh mối dập tắt tin đồn là máu dính trên vạt áo Sê An Tum.",
+    "Năm người bị giam chính là những người được cử đi xác nhận cái chết của trưởng phán quan. Hãy nghe họ kể."
+  ],
+  "e6q1": [
+    "Tiếng trên tường thành",
+    "Theo hướng tay Sa Mu Ên là trời trưa xanh trên tường thành.",
+    "Để năm năm nữa vẫn nhớ lời tiên tri bạn ghi hình ảnh nào vào lòng?",
+    "Nhìn nơi mặt trời lặn",
+    "Nhìn nơi sao mới sẽ mọc",
+    "Bóng tường chạm mũi chân. Bạn hình dung đêm mặt trời đã lặn mà vẫn sáng như ngày.",
+    "Chưa thấy ngôi sao nào. Bạn hình dung một khoảng trống giữa những sao quen thuộc.",
+    "Đá ngừng bay. Dân tản đi. Mỗi chiều bạn đã có một nơi để ngoảnh nhìn.",
+    "Sao mọc nơi tên vừa bay qua. Từ nay bạn nhìn kỹ khoảng giữa các sao.",
+    "Năm năm trôi qua. Mạng sống của những người tin Sa Mu Ên giờ tùy vào một đêm.",
+    "Khi đám đông đến bắt thì Sa Mu Ên nhảy khỏi tường. Về quê ông tiếp tục nói tiên tri cho dân mình."
+  ],
+  "e6q2": [
+    "Đêm không thắp đèn",
+    "Nhà nhà đóng cửa. Những người đợi điềm nhìn tia nắng cuối cùng biến mất.",
+    "Mặt trời đã lặn mà cát trên đường vẫn sáng. Báo cho người đang sợ thế nào?",
+    "Mở toang cửa",
+    "Giúp bàn tay run mở ra",
+    "Ánh sáng vượt ngưỡng cửa rọi sâu vào căn phòng tối.",
+    "Lòng bàn tay từng nắm chặt hằn bốn dấu móng. Đèn vẫn chưa thắp.",
+    "Cửa mở đến tận bình minh. Những người trốn trong nhà bước ra đường.",
+    "Bàn tay nắm suốt đêm dần buông ra rồi chỉ một ngôi sao mới trên trời.",
+    "Về sau dân bắt đầu đếm lại năm từ chính ngày điềm hiện ra.",
+    "Cả những kẻ đã định ngày giết người tin cũng thấy đêm sáng ấy. Kế hoạch của họ tan vỡ."
+  ],
+  "e6q3": [
+    "Lương thực ngày trở về",
+    "Đến ngày rời nhà. Chiên đầy chuồng. Bao lúa chất đầy sân.",
+    "Dân sẽ tập trung một nơi. Bạn chuẩn bị gì cho ngày trở về?",
+    "Nhớ dấu trên đàn chiên",
+    "Khâu thêm lớp vá bao",
+    "Trong đàn trắng có con non chỉ đen một tai. Tai mẹ nó cũng hệt vậy.",
+    "Nhấc bao lên hạt rơi qua đáy. Bạn vá thêm lớp vải lên lỗ thủng.",
+    "Trên đường về bạn nhận ra hai tai đen đi cạnh nhau. Con non đã lớn hẳn.",
+    "Đường về bao vẫn nặng trĩu. Còn hạt để gieo lại trên đồng.",
+    "Dân về quê dựng lại thành đổ nát. Nhiều năm sau một ngày kia đất rung chuyển dữ dội.",
+    "Bọn cướp định vây lâu cho dân đói. Kế hoạch thất bại vì trong thành đủ lương thực mọi người góp lại."
+  ],
+  "e7q0": [
+    "Một gang tay trong tối",
+    "Tay ngay trước mặt cũng không thấy. Có người lấy hơi gần bên.",
+    "Trước khi nghe tiếng lần nữa làm sao giữ liên lạc với người bên cạnh?",
+    "Đưa ống tay áo ra",
+    "Hẹn tín hiệu vỗ tay",
+    "Cổ tay hơi nặng. Hai người hẹn khi tay áo căng thì đi chậm lại.",
+    "Bạn vỗ hai lần. Chốc sau từ bóng tối vọng lại hai tiếng cùng nhịp.",
+    "Ánh sáng trở lại lộ mép tay áo nhăn nhúm. Đó là chỗ người kia nắm suốt ba ngày.",
+    "Trong nắng sớm có người vỗ tay hai lần. Giờ bạn mới gặp ánh mắt của người ấy.",
+    "Rồi dân tụ bên đền thờ xứ Phong Phú kể về tiếng họ nghe trong bóng tối.",
+    "Sau lời từ trời cả người đang khóc mất thân nhân cũng lặng đi. Sự tĩnh lặng bao trùm mặt đất nhiều giờ."
+  ],
+  "e7q1": [
+    "Lần thứ ba nghe tiếng",
+    "Dân tụ ngoài đền thờ xứ Phong Phú. Những người đằng sau kiễng chân nhìn vào.",
+    "Làm gì trước để người ở xa cũng được tham dự?",
+    "Mở lối giữa đám đông",
+    "Ra hiệu đến hàng sau",
+    "Mỗi người bước sang bên một bước. Lối hẹp mở đến giữa sân.",
+    "Bạn giơ tay cao. Những bàn tay nối nhau như sóng. Hàng cuối chuyển động.",
+    "Bạn nhớ lối từng người bước lên. Người đứng sau cùng cũng đã đến trước Ngài.",
+    "Những người cùng giơ tay ra hiệu giờ dùng chính tay ấy chạm vào vết thương của Chúa.",
+    "Khi Ngài sắp đi thì dân trong sân ngước nhìn Ngài mắt ngấn lệ.",
+    "Hai lần đầu dân không hiểu tiếng nói. Lần thứ ba họ lắng tai hướng lên trời nơi tiếng ấy phát ra."
+  ],
+  "e7q2": [
+    "Bước chân trở về",
+    "Đường ngắn đến sân đền thờ hôm nay sao xa thế. Cứ vài bước cả nhóm lại dừng.",
+    "Người trước và sau cách nhau dần. Làm sao cùng đi?",
+    "Đưa tay đỡ cụ ông",
+    "Ngồi xuống cạnh trẻ",
+    "Hai bàn tay đặt lên khuỷu tay bạn. Bạn đứng bên chờ cụ bước một bước.",
+    "Ngang tầm mắt trẻ chỉ thấy lưng người lớn. Bạn nắm tay em đến chỗ nhìn thoáng hơn.",
+    "Đường về khuỷu tay nhẹ hẳn. Cụ ông leo lên đồi trước rồi ngoảnh lại.",
+    "Bạn lại ngồi cạnh em. Em dang rộng hai tay cho bạn thấy Chúa đã ôm em thế nào.",
+    "Từ đền thờ về mọi người bắt đầu đến nhà thăm nhau mỗi ngày.",
+    "Những người được chữa lành rơi lệ trên chân Chúa. Khi ấy Ngài truyền đem trẻ nhỏ đến."
+  ],
+  "e7q3": [
+    "Đấu đong mòn cạnh",
+    "Đến ngày chia lúa. Mỗi kho đầy vơi khác nhau. Số người mỗi nhà cũng khác.",
+    "Trước khi mở kho làm sao biết từng nhà cần bao nhiêu?",
+    "Đếm bát trên bàn",
+    "Cùng đong lúa còn lại",
+    "Tính cả bát của khách trọ một đêm thì hôm nay cần thêm một bát.",
+    "Có tiếng vét đáy kho. Bạn biết nhà nào nên nhận lúa trước.",
+    "Bát trống nay bốc khói. Đêm đó khách cũng ngồi cùng bàn với cả nhà.",
+    "Lúa qua lại giữa hàng xóm nhiều đến nỗi góc đấu đong nhà nào cũng mòn tròn.",
+    "Nhiều năm sau dân bắt đầu phân biệt nhau bằng áo quần đắt tiền. Cửa kho chung cũng đóng lại.",
+    "Dân thôi dùng những tên cũ từng chia rẽ họ. Tất cả đều là con cái của Đấng Ky Tô."
+  ],
+  "e8q0": [
+    "Người ghi sử mười tuổi",
+    "Lúc Am Ma Rôn giấu sử ký thì Mặc Môn mới mười tuổi. Ngày thực hiện lời dặn còn xa.",
+    "Bạn cùng Mặc Môn ghi nhớ điều gì trước?",
+    "Đếm năm trên ngón tay",
+    "Vẽ đồi trên đất",
+    "Xòe hết mười ngón vẫn cần đếm thêm vài năm. Trong thời gian ấy sẽ thấy gì?",
+    "Bạn vẽ xứ An Tum và đồi Sim. Tay vừa quệt qua đã xóa một bên đồi.",
+    "Chuyện của dân trong từng năm đếm trên tay giờ thành sử ký Mặc Môn sẽ khắc.",
+    "Đồi vẽ trên đất đã mất từ lâu nhưng tên xứ An Tum và đồi Sim vẫn còn.",
+    "Chiến tranh lan khắp xứ. Mặc Môn biết đã đến lúc chuyển sử ký đi.",
+    "Mười một tuổi Mặc Môn theo cha đến Gia Ra Hem La. Nhà cửa phủ khắp đất. Người đông như cát."
+  ],
+  "e8q1": [
+    "Điều giữ trên bảng",
+    "Trước Mặc Môn là sử ký nhiều thế hệ. Không đủ chỗ khắc lại tất cả.",
+    "Xem sử ký sắp trao con trai Mô Rô Ni thì bạn chú ý phần nào trước?",
+    "Đọc tiên tri trên bảng nhỏ",
+    "Lần theo tên người giữ sử",
+    "Trên bảng nhỏ bạn thấy đoạn Nê Phi xưa kia nhìn trước tương lai. Bạn muốn biết chuyện tiếp theo.",
+    "Cuối sử ký của Nê Phi là người rời Giê Ru Sa Lem bạn thấy tên em ông là Gia Cốp.",
+    "Mặc Môn ghép vào sử ký cả những bảng nhỏ chứa lời tiên tri làm ông xúc động sâu xa.",
+    "Ngón tay từng lần tên Nê Phi và Gia Cốp giờ chạm đến cha Mặc Môn và con Mô Rô Ni.",
+    "Mặc Môn qua đời ít lâu sau. Trong những dòng con trai viết tiếp có nỗi buồn mất cha.",
+    "Mặc Môn tìm thấy bảng nhỏ kể về thời đã tóm lược. Dù chưa hiểu hết vì sao phải giữ hai lần ông vẫn giữ lại."
+  ],
+  "e8q2": [
+    "Nét chữ của cha",
+    "Đuốc đến gần. Mô Rô Ni phải tìm đường đi với các bảng cha trao.",
+    "Sau thân cây đổ có chỗ nghỉ chăng? Bạn dò đường trong tối.",
+    "Tìm lối khuất ánh đuốc",
+    "Theo tiếng nước dưới chân",
+    "Mỗi khi ánh đuốc chuyển ngang lại có bóng vừa đủ một người nấp sau cây.",
+    "Gió ngừng vẫn còn tiếng rì rào. Nước chảy qua khe đá dưới chân.",
+    "Đuốc xa dần. Nấp trong bóng bạn sờ bảng và cảm thấy độ sâu từng nét chữ cha khắc.",
+    "Ngồi bên nước bạn lau khô tay. Trên bảng dưới đầu ngón tay vẫn còn chữ cha.",
+    "Mô Rô Ni còn ghi lại những lá thư cha gửi ông lúc sinh thời.",
+    "Tóm lược xong chuyện dân Gia Rết thì Mô Rô Ni nghĩ sử ký đã hết. Vì còn sống ông quyết định viết thêm vài dòng."
+  ],
+  "e8q3": [
+    "Sau dòng cuối",
+    "Bàn tay khắc chữ dừng lại. Mô Rô Ni ngỏ lời cuối với ai?",
+    "Trước khi đến bên hộp đá hãy nhớ lại một cảnh trong hành trình dài.",
+    "Nhớ ánh sáng thuyền đầu",
+    "Nhớ Mặc Môn mười tuổi",
+    "Giữa biển động đá nhỏ ở hai đầu thuyền vẫn soi những gương mặt trong tối.",
+    "Cậu bé tưởng chừng quá nhỏ để giữ sử ký đã lớn và trao các bảng này cho con trai.",
+    "Từng tia sáng khuất vào hộp đá. Đốm sáng từ biển xa vẫn hiện rõ trước mắt.",
+    "Hộp đá khép lại. Một ngày kia cả trẻ mười tuổi cũng có thể mở sử ký này và gặp Mặc Môn.",
+    "Lời chào cuối Mô Rô Ni dành cho tương lai xa xôi giờ đến với chính bạn.",
+    "Mô Rô Ni xin người nhận sử ký trước hết hãy nhớ lòng thương xót Chúa đã ban từ xa xưa đến hôm nay."
+  ],
+  "echo": {
+    "e0q1": [
+      "Bịt kín kẽ ván rồi bạn lại nhớ tia nắng mảnh mai ấy. Có cách nào ngăn nước mà vẫn cho ánh sáng vào không?",
+      "Cửa vừa khít. Đứa trẻ bên trong gõ cửa hỏi sao đang ban ngày mà trời đã tối."
+    ],
+    "e0q2": [
+      "Sóng làm bát lăn. Bạn lấy tấm vải từng đựng đá bọc bát lại. Tám ô gấp vẫn còn nguyên.",
+      "Thuyền nghiêng mà vẫn thấy hai đốm sáng trước sau. Bạn xoay người ngồi theo hai dấu đã vẽ trên sàn."
+    ],
+    "e1q1": [
+      "Lần này bạn đếm ngược các góc tường khi vào thành. Qua chỗ anh em từng đợi là thấy cánh cổng quen.",
+      "Tiếng xe qua cổng thành đấy. Đêm Giô Ram nhập đoàn bánh xe cũng kêu cót két như thế."
+    ],
+    "e1q3": [
+      "Bạn uốn nhẹ cành như khi làm cung. Cây cung nhỏ từng nuôi cả nhà. Giờ cần một con thuyền chở được cả nhà.",
+      "Đôi mắt từng tìm thân tên thẳng giờ nhìn khắp rừng. Từ đây ra đến biển có bao thân cây thẳng tắp."
+    ],
+    "e2q0": [
+      "Ngày hạ thủy bạn tìm luồng cho thuyền đi. Giờ bạn ngược suối tìm nước uống.",
+      "Bạn dọn đường như hồi lăn gỗ đóng thuyền. Lần này ở cuối đường sẽ có nhà của chúng ta."
+    ],
+    "e2q2": [
+      "Bạn nhớ đêm ghi lời đầu và lời cuối của Sê Rem cạnh nhau. Đêm nay con trai Gia Cốp cũng sẽ trải qua một đêm dài.",
+      "Bạn nhớ ngày mở thánh thư bên Gia Cốp. Trong rừng con trai ông là Ê Nót cũng nhớ lời cha."
+    ],
+    "e3q0": [
+      "Trong hang Ê The bạn từng lót vạt áo để bảng khỏi va vào đá. Sau bao năm ai sẽ nhặt những bảng ấy lên?",
+      "Bạn còn nhớ tiếng kim loại chìm trong tiếng gió ở hang không? Giờ có tiếng chân lạ đến gần miền đất đã im tiếng ấy."
+    ],
+    "e3q2": [
+      "Nhiều người trong cung từng nghe lời đáp của A Bi Na Đi. Hôm nay bạn vào rừng tìm An Ma là người đã ghi lại lời ấy.",
+      "Bạn nhớ thầy tư tế trẻ ngẩng mặt lên hôm đó chứ? Có người nhắn muốn nghe An Ma thì hãy đến khu rừng có suối."
+    ],
+    "e3q3": [
+      "Những người từng chia đôi gánh bên nước đã đi rồi. Trong thành bao đôi tay cũng đang tất bật lo cả hành lý cho hàng xóm.",
+      "Bạn nhớ lối rừng giúp cả gia đình đến muộn cũng theo kịp. Dân Lim Hi trong thành cũng cần một lối thoát cho tất cả."
+    ],
+    "e4q1": [
+      "Người đầy tớ bạn đỡ dậy bên nước đang đứng trước vua. Khi vua hỏi lại giọng anh từ run rẩy trở nên rõ ràng.",
+      "Các đầy tớ từ sườn đồi về vừa kể xong chuyện đàn chiên. Vua nhìn ra cửa trống. Lại chẳng thấy Am Môn đâu."
+    ],
+    "e5q2": [
+      "Những thanh gươm vùi trong hố sâu vẫn nằm dưới đất. Các chàng trai đứng trong hàng hôm nay là con của những người đã chôn gươm.",
+      "Hôm ấy bạn đỡ lấy bó gươm nặng. Hôm nay những người cha mẹ ấy dùng đôi tay không còn cầm gươm ôm chặt vai con."
+    ],
+    "e6q2": [
+      "Suốt năm năm bạn dõi theo hoàng hôn từng thấy bên tường thành. Hôm nay khi mặt trời chạm đỉnh núi chẳng ai rời mắt được.",
+      "Bạn đưa tay lần theo những chòm sao đã thuộc khi tìm sao mới. Hôm nay chưa có vì sao đầu tiên mọi người đã nhìn trời."
+    ],
+    "e7q1": [
+      "Người từng nắm tay áo bạn trong tối nhận ra bạn và vẫy tay. Người ấy đã giữ cho bạn một chỗ trước đền thờ.",
+      "Hai tiếng vỗ tay vang bên đền thờ. Đó là tín hiệu hai người từng dùng để tìm nhau suốt ba ngày tối tăm."
+    ],
+    "e7q2": [
+      "Lối bạn mở giữa đám đông lúc nãy lại hiện ra. Lần này hai người dìu một người vào từ hai bên.",
+      "Những người từng chuyền tín hiệu đến hàng sau lại giơ tay. Họ đang xin đám đông mở đường cho cáng đi qua."
+    ],
+    "e8q1": [
+      "Những năm từng đếm trên ngón tay lúc mười tuổi giờ được đếm bằng cách lật từng bảng. Có năm khắc hết một bảng vẫn chưa đủ.",
+      "Đồi Sim vẽ trên đất chỉ quệt tay là mất. Trên các bảng mang về từ đồi ấy chữ khắc hàng trăm năm trước vẫn rõ."
+    ],
+    "e8q2": [
+      "Tiếng nói của người xưa bạn từng đọc trên các bảng nhỏ giờ cũng theo Mô Rô Ni lên đường.",
+      "Bạn lại lần theo tên những người được giao giữ sử ký. Sau Mô Rô Ni vẫn chưa thấy tên ai tiếp nối."
+    ],
+    "e8q3": [
+      "Trong trí bạn trải tấm vải từng gấp thành tám ô. Mỗi lần ngón tay chuyển ô lại có hai đốm sáng bừng lên.",
+      "Bạn từng vẽ hai chấm ở mũi và đuôi thuyền. Qua bao cảnh rồi mà giờ nhắm mắt lại bạn vẫn thấy hai chấm ấy.",
+      "Bạn từng dùng cả hai tay đếm số năm Mặc Môn mười tuổi phải đợi. Giờ chỉ còn dòng cuối của con trai ông.",
+      "Bạn nhớ ngày vẽ đồi Sim trên đất. Lần này bạn đứng trước một ngọn đồi khác sắp cất giấu sử ký."
+    ]
+  }
+}

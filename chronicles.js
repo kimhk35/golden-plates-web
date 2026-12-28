@@ -872,6 +872,384 @@ function drawLampFire(g,t,calm){
  g.restore();
 }
 
+// A brass light dial with nine inlaid stones. The small stones mirror the village lamps.
+function paintPrism(g,t,still,n) {
+ const {PI,sin,cos}=Math,turn=PI*2;
+ let c=g,seed=73;
+ const random=()=> (seed=seed*16807%2147483647)/2147483647;
+ const colors=(grad,list)=>{list.forEach((v,i)=>grad.addColorStop(i/(list.length-1),'#'+v));return grad};
+ function halo(x,y,r,...list) {
+   c.fillStyle=colors(c.createRadialGradient(x,y,0,x,y,r),list);
+   c.fillRect(x-r,y-r,2*r,2*r);
+ }
+ function ring(x,y,r,fill,line,width=1) {
+   c.beginPath();c.arc(x,y,r,0,turn);
+   if(fill){c.fillStyle=fill;c.fill()}
+   if(line){c.strokeStyle=line;c.lineWidth=width;c.stroke()}
+ }
+ function path(d,fill,line,w=1) {
+   const p=new Path2D('M'+d);
+   if(fill){c.fillStyle=fill;c.fill(p)}
+   if(line){c.strokeStyle=line;c.lineWidth=w;c.stroke(p)}
+ }
+ function gem(x,y,scale) {
+   c.save();c.translate(x,y);c.scale(scale,scale);
+   const b=colors(c.createLinearGradient(-60,-74,52,110),['ffffce','a2ffde','2accad','02817b','072c4d']);
+   path('0 -100 58 -37 68 25 0 103 -68 25 -58 -37Z',b,'#e2ffe8',2);
+   for(const d of [1,-1]){
+     c.save();c.scale(d,1);
+     path('0 -99 22 -41 57 -37Z',d>0?'#b9ffe6':'#fffedf');
+     path('57 -37 22 -41 43 21Z',d>0?'#66edc9':'#116e7e');
+     path('57 -37 43 21 67 25Z',d>0?'#0b6c78':'#46ffdf');
+     path('0 101 43 21 67 25Z',d>0?'#073950':'#0f8783');
+     path('0 101 43 21 0 42Z',d>0?'#11b29e':'#35f6c9');
+     path('0 -99 22 -41 0 -23Z',d>0?'#22bca5':'#70f8cf');
+     path('0 -23 22 -41 43 21 0 42',d>0?'#17646f70':'#d7ffe549','#afffedbe',1.3);
+     path('0 101 0 -23 57 -37',0,'#f4ffe85e',1.4);
+     c.restore();
+   }
+   c.restore();
+ }
+ if(!paintPrism.plate){
+   const plate=document.createElement('canvas');plate.width=800;plate.height=400;
+   c=plate.getContext('2d');if(!c)return;
+   c.fillStyle='#061925';c.fillRect(0,0,800,400);
+   halo(394,188,474,'279480','0e494c','051b27','020e1a');
+   const gold=colors(c.createLinearGradient(234,62,538,368),['693d1d','ffe39d','af712b','ffdf91','8d531c','f7c175']);
+   for(let i=0;i<9;i++)ring(400,203,210+i*31,null,'#7ac9b728',i%4===0?3:1);
+   for(let k=0;k<16;k++){
+     c.save();c.translate(400,203);c.rotate(turn*k/16);
+     path('205 0 339 -17 486 0 335 14Z','#1f736622','#a6ebcb3b');
+     path('239 0 363 -7 411 0 357 6Z','#d2b47938');
+     c.restore();
+   }
+   for(let i=0;i<1350;i++)ring(random()*800,random()*400,random()*1.7,'#ddffc62b');
+   ring(400,203,190,'#021620',gold,4);
+   ring(400,203,180,'#084142',gold,2);
+   ring(400,203,165,'#051c27',gold,4);
+   for(let i=0;i<90;i++){
+     c.save();c.translate(400,203);c.rotate(i*turn/90);
+     path('0 -168V-177',null,'#ffd78992',1.5);c.restore();
+   }
+   ring(400,203,156,null,'#8c672e',2);
+   ring(400,203,125,null,gold,1.5);
+   for(let i=0;i<8;i++){
+     c.save();c.translate(400,203);c.rotate(i*turn/8);
+     path('0 -155 46 -53 0 0 -46 -53Z','#09757452','#f9cf7675',1.4);
+     path('0 -155 0 -59 20 -62Z','#ffde8240');
+     c.restore();
+   }
+   for(const d of [1,-1]){
+     c.save();c.translate(400,203);c.scale(d,1);
+     path('120 0 183 -37 261 -37 314 16 408 16 M120 0 183 -6 247 -6 300 47 408 47',null,gold,4);
+     path('126 0 181 -22 254 -22 307 31 408 31',null,'#83ffe1',3);
+     for(const [x,y] of [[254,-22],[307,31]]){
+       ring(x,y,18,'#062433',gold,3);gem(x,y,.13);
+     }
+     c.restore();
+   }
+   c=g;paintPrism.plate=plate;
+ }
+ g.drawImage(paintPrism.plate,0,0);
+ for(let i=0;i<9;i++){
+   const a=i*turn/9,x=400+172*sin(a),y=203-172*cos(a);
+   ring(x,y,12,'#392413','#ffe7a2',2);ring(x,y,8,i<n?'#fff0a0':'#12928a','#66ffda');
+   if(i<n)halo(x,y,34,'ffffca','ffb62a69','ffc43000');
+ }
+ const f=sin(t*1.65);
+ halo(400,200,171+f*5,'c6ffcd','36ffbb76','00eaca00');
+ for(const d of [-1,1]){
+   const u=((t*.22+.47)%1)*320,x=400+d*(410-u),y=234-Math.min(53,Math.max(0,u-103));
+   halo(x,y,36,'fffecd','69ffe358','09fdda00');
+ }
+ gem(400,199+6*f,1.02);
+ g.globalCompositeOperation='lighter';
+ halo(400,192+6*f,76,'acffbcba','5dffc44c','00e4de00');
+ for(let i=0;i<25;i++){
+   const x=40+i*29.6+19*sin(i*13+t),y=379-(i*87+t*(10+i%4*4))%360;
+   halo(x,y,2+5*(.5+.5*sin(i+t*2)),'fffacf','ffec8900');
+ }
+ g.save();g.translate(378,157+6*f);g.scale(.9+.28*sin(3*t),1);
+ path('0 -40 3 -3 30 0 3 3 0 40 -3 3 -30 0 -3 -3Z','#ffffde');
+ g.restore();
+}
+
+function paintSea(g,t,still,n){
+ const {sin,cos,PI}=Math, X=543, Y=145, h=235;
+ let seed=81;
+ const rand=()=> (seed=seed*16807%2147483647)/2147483647,
+  band=(y,b,...colors)=>{
+   const a=g.createLinearGradient(0,y,0,b);
+   colors.forEach((c,i)=>a.addColorStop(i/(colors.length-1),c));
+   return a;
+  },
+  rect=(x,y,w,b,c)=>{g.fillStyle=c;g.fillRect(x,y,w,b)},
+  glow=(x,y,r,c)=>{
+   const a=g.createRadialGradient(x,y,0,x,y,r);
+   a.addColorStop(0,c);a.addColorStop(1,'transparent');rect(x-r,y-r,2*r,2*r,a);
+  },
+  line=(d,c,w=1)=>{g.strokeStyle=c;g.lineWidth=w;g.stroke(new Path2D('M'+d))},
+  fill=(d,c)=>{g.fillStyle=c;g.fill(new Path2D('M'+d))};
+ g.save();
+ if(still)t=0;
+ rect(0,0,800,h,band(0,h,'#040e26','#0b2950','#135675','#f1bb87'));
+ glow(X,Y,230,'#79f8ffad');
+ for(let i=0;i<220;i++){
+  let x=800*rand(),y=185*rand(),s=rand()**4+0.5;
+  g.globalAlpha=.6+.34*sin(t*2+x);rect(x,y,s,s,'#cfffff');
+ }
+ g.globalAlpha=1;
+ glow(X,Y,103,'#fff6bd');
+ g.beginPath();g.arc(X,Y,36,0,2*PI);g.fillStyle='#fff9dc';g.fill();
+ for(let i=0;i<34;i++){
+  let y=153+68*rand(),x=(800*rand()+t*2)%940-125;
+  fill(x+' '+y+'q62 -8 134 0q-54 3 -134 0',i%2?'#fff6da26':'#24557a30');
+ }
+ const points=[[77,124],[140,80],[183,101],[241,47],[289,67],[327,42]];
+ g.setLineDash([3,5]);line(points.join('L'),'#c0e8ff91');g.setLineDash([]);
+ points.forEach(([x,y],i)=>{
+  let lit=i<n,c=lit?'#ffda74':'#aaeeff',a=lit?6:4+1.3*sin(t*2-i);
+  glow(x,y,4*a,c+'92');rect(x-a,y-.5,a*2,1,c);rect(x-.5,y-a,1,a*2,c);rect(x-1,y-1,2,2,'white');
+ });
+ for(let j=0;j<3;j++){
+  g.beginPath();g.moveTo(0,h);
+  for(let i=0;i<=800;i+=4){
+   let f=Math.max(0,Math.abs(i-X)-42-j*35);
+   g.lineTo(i,h-2-Math.min(1,f/178)*(81-18*j+14*sin(i*.044+j*4)+11*cos(i*.085)+rand()*6));
+  }
+  g.lineTo(800,h);g.fillStyle=['#39587699','#203f59','#0d263b'][j];g.fill();
+ }
+ rect(0,h,800,165,band(h,410,'#478e9f','#0e435d','#09293e','#031126'));
+ for(let i=0;i<670;i++){
+  let v=rand(),y=h+166*v*v,x=rand()*820-15,l=(1+v*24)*rand(),a=sin(t*1.4+i);
+  rect(x+5*a,y,l,.65+v*v*1.6,i%3?'#04173478':'#64c6d549');
+ }
+ for(let i=0;i<410;i++){
+  let v=rand(),x=X+(rand()+rand()-1)*(48+v*99),a=sin(t*2.3+i),y=h+165*v*v;
+  g.globalAlpha=(.63+.37*a)*(1-.8*v);
+  rect(x+a*6,y,rand()*(7+v*16),1+v,'#ffedba');
+ }
+ g.globalAlpha=1;
+ g.save();g.translate(360,290+2.8*sin(t*1.3));g.rotate(.018*cos(t*1.3));
+ glow(-40,0,138,'#020d1ece');
+ // Timber strakes, foredeck and two yards
+ fill('-148 -52Q-82 -11 143 -53Q131 -28 93 1L-92 1Q-134 -12 -148 -52',band(-55,0,'#a16a42','#341f24','#071122'));
+ for(let i=0;i<5;i++)line((-146+i*5)+' '+(-48+i*6)+'Q-40 '+(-17+i*4)+' '+(140-i*6)+' '+(-50+i*6),i?'#a279465f':'#ffca7c',i?1:2);
+ line('-116 -34L-124 -142M8 -22L21 -218M96 -39L166 -69','#271c22',4);
+ line('-141 -43L21 -211L133 -49M-146 -46L-123 -138L-35 -28M-83 -31L20 -197L83 -42M-38 -27L21 -215L-16 -26M-90 -45L32 -28L123 -65','#201d26d3');
+ for(let j=0;j<2;j++){
+  g.save();if(j){g.translate(-131,-27);g.scale(.55,.54)}
+  let a=4*sin(t*1.6+j);
+  let cloth='-51 -160L72 -201Q'+(127+a)+' -152 111 -73Q40 -89 -52 -48Q-25 -111 -51 -160';
+  fill(cloth,band(-199,-45,'#ffeec1','#dea76c','#96603e','#ffd799'));
+  g.save();g.clip(new Path2D('M'+cloth));
+  for(let i=0;i<9;i++){
+   let d=(-59+i*16)+' '+(-157-i*5.35)+'q'+(27+i*4+a)+' 52 '+i*5+' '+(115+2*i);
+   line(d,'#773e333d',3);line(d,'#fff3ba61',1);
+  }
+  glow(96,-135,114,'#fff9bcbd');
+  g.restore();
+  line('-58 -157L79 -203','#3b2923',4);line('-58 -159L79 -205','#ffe69c',1);
+  line(j?'-51 -160L-24 -35M72 -201L122 0M111 -73L116 -7':'-51 -160L-95 -32M72 -201L139 -51M-52 -48L-66 -31M111 -73L114 -45','#26191d');
+  g.restore();
+ }
+ fill('83 -175Q130 -118 147 -74L119 -65Q132 -126 83 -175','#fff1c7cb');
+ for(let x of [-127,-96,-51,-7,33,73,117]){
+  let y=-33-x*x*.00082;
+  glow(x,y,18,'#ff8e23c9');rect(x-1.5,y-2,3,5,'#fff7aa');
+ }
+ g.restore();
+ for(let i=0;i<92;i++){
+  let a=rand(),x=456+35*a;
+  rect(x-110*rand(),290-13*a*a+rand()*7+3*sin(t*1.3),13*rand(),1,'#cdfeff93');
+  rect(264-90*rand(),291+7*rand()+2*sin(a*6+t*2),18*rand(),1,'#cdfeff6b');
+ }
+ for(let j=0;j<7;j++){
+  let y=291+j*19;
+  g.beginPath();g.moveTo(0,410);
+  for(let x=0;x<=800;x+=4){
+   g.lineTo(x,y+(3+j)*(sin(x*(.057-j*.005)-t*1.8+j)+.52*cos(.14*x+t+j*9)+.35*rand()));
+  }
+  g.lineTo(800,410);g.fillStyle=band(y-8,y+20,'#1364856a','#031427c4');g.fill();
+  g.strokeStyle='#54bad838';g.stroke();
+  for(let k=0;k<33;k++){
+   const x=rand()*800,a=cos(x+t*2+j);
+   rect(x+5*a,y+14*rand(),3+rand()*16,1.6,Math.abs(x-X)<69?'#ffeeba61':'#61cfed38');
+  }
+ }
+ g.restore();
+}
+
+function paintInk(g,t,still,n){
+ const {sin,cos,PI}=Math,A=2*PI;
+ let c=g,s=31;
+ const rnd=()=> (s=s*16807%2147483647)/2147483647,
+ grad=(v,a)=>(a.forEach((k,i)=>v.addColorStop(i/(a.length-1),'#'+k)),v),
+ lin=(x,y,a,b,...p)=>grad(c.createLinearGradient(x,y,a,b),p),
+ box=(x,y,w,h,k)=>{c.fillStyle=k;c.fillRect(x,y,w,h)},
+ dot=(x,y,r,h,k,b,w=1)=>{c.beginPath();c.ellipse(x,y,r,h,0,0,A);draw(k,b,w)},
+ draw=(k,b,w)=>{if(k){c.fillStyle=k;c.fill()}if(b){c.strokeStyle=b;c.lineWidth=w;c.stroke()}},
+ path=(d,k,b,w=1)=>{c.beginPath();const p=new Path2D('M'+d);if(k){c.fillStyle=k;c.fill(p)}if(b){c.strokeStyle=b;c.lineWidth=w;c.stroke(p)}},
+ glow=(x,y,r,...p)=>box(x-r,y-r,r*2,r*2,grad(c.createRadialGradient(x,y,0,x,y,r),p)),
+ shade=(b=0)=>{c.shadowOffsetY=b*.64;c.shadowBlur=b;c.shadowColor=b?'#100510df':'transparent'};
+ if(!paintInk.paper){
+  const layer=document.createElement('canvas');layer.width=1200;layer.height=600;
+  c=layer.getContext('2d');c.scale(1.5,1.5);
+  box(0,0,800,400,lin(0,0,0,400,'030f1e','261822','5e3122','281624'));
+  glow(199,230,352,'ffb137ce','dc640e63','6d290000');
+  for(let i=0;i<460;i++){
+   const x=rnd()*800,y=158+260*rnd();
+   box(x,y,rnd()*200-90,rnd()*1.4,i%2?'#ffb35826':'#10041036')
+  }
+  for(let i=0;i<42;i++)dot(rnd()*800,rnd()*129,rnd()*7+1,rnd()*6+2,'#ffb35718');
+  const brass=lin(82,0,216,0,'1c1016','b6601b','fff09e','bc5913','5d270e','210c0d','985421','2b1420');
+  shade(15);dot(149,248,77,28,'#29100d');shade();
+  dot(149,244,76,25,brass);dot(149,236,78,26,'#3a1611','#ffc261',2);
+  dot(149,234,75,24,brass);dot(149,237,65,19,'#4a1e0a','#ffc145');
+  dot(149,232,46,18,brass);dot(149,229,43,13,brass,'#ffc352');
+  path('116 122L182 122 182 224Q152 240 116 224Z',lin(115,0,184,0,'732c0f','eda53b','c6721a','64230e'));
+  path('116 123v54q5 8 6-16t6 7v28q6 17 8-7v-48q5 32 18 9t9 19q4 8 9-14l10 5v-37Z',lin(0,122,0,205,'fff396','ffbe49','bb6418'),'#ffe89b66');
+  dot(149,122,33,8,'#fff3ad','#ffe385',2);dot(149,122,19,5,'#fba635');
+  path('149 121l-2 -14',null,'#65251c',3);
+  c.save();c.translate(400,213);c.rotate(-.23);
+  shade(18);box(-175,-127,367,255,lin(-167,-121,131,67,'8c451d','f8c269','965225','4a2522'));shade();
+  c.strokeStyle='#93461b';c.strokeRect(-162,-115,341,230);c.strokeRect(-158,-111,333,222);
+  for(let j=0;j<11;j++)for(let x=-142;x<148;x+=6+rnd()*4){
+   const y=j*17-94;
+   path(x+' '+y+'q'+rnd()*15+' -'+(rnd()*10)+' 6 0t'+rnd()*10+' -3',null,'#601f11ac',1.2)
+  }
+  c.restore();
+  c.save();c.translate(382,230);c.rotate(.115);
+  shade(14);
+  box(-180,-101,360,207,'#47201b');shade();
+  const fold=(d,...a)=>path(d,lin(-101,-104,98,118,...a),'#ffd37da6',1.4);
+  box(-180,-101,360,202,lin(-180,-98,184,76,'ffdb88','ce853e','8c471a','672b15'));
+  fold('-180 101L-20 -6 18 -7 180 101Z','733711','ffdc83','af5921');
+  shade(11);
+  fold('-180 -101H180L11 17Q1 23 -10 19Z','ffd47c','fff1ae','e69b3d','a64209');
+  shade();
+  for(let i=0;i<8500;i++)box(360*rnd()-180,202*rnd()-101,rnd()*3,rnd()*2,i%2?'#63210111':'#ffe39714');
+  for(let k=0;k<2;k++)path('-164 '+(-98+k*6)+'L0 '+(8+k*5)+' 165 '+(-98+k*6),null,'#a0551e9a',1.5);
+  c.translate(0,8);
+  const ruby=lin(-15,-31,15,33,'ffa35a','bb2116','610012','ac0e10','340617');
+  c.beginPath();
+  for(let i=0;i<101;i++){
+   const a=A*i/100,r=37+2*sin(a*5)+2*cos(7*a)+rnd();
+   c.lineTo(cos(a)*r,sin(a)*r)
+  }
+  c.closePath();shade(8);draw(ruby,'#610514',2);shade();
+  dot(0,0,31,31,'#80061a','#ff7550',2);dot(0,0,28,28,ruby,'#420619',3);
+  for(let i=0;i<8;i++){
+   c.rotate(PI/4);path('0 -24L5 -5 0 0 -5 -5Z',i%2?'#cf4527':'#ffb34e','#7b0d10',2);
+   path('0 -21L4 -5 0 -1Z','#951712')
+  }
+  dot(0,0,6,6,'#ffe998','#9b3414',2);c.restore();
+  c.save();c.translate(528,359);c.rotate(.55);
+  const plume='0 -75Q-73 -121 9 -367Q62 -152 0 -75Z';
+  shade(17);path(plume,'#4c2b1a');shade();
+  c.clip(new Path2D('M'+plume));
+  box(-70,-370,145,360,lin(-39,0,41,0,'d0813c','ffefb7','d49e56','54311a','ffe290'));
+  for(let i=0;i<450;i++){
+   const y=-36-rnd()*340;
+   path('-57 '+(y-64)+'Q-19 '+(y-14)+' 2 '+y+'l44 -75',null,i%16?'#fff8cf79':'#130f20cd',i%16?rnd()*1.2:2)
+  }
+  c.restore();
+  path('528 359Q600 223 728 51Q609 227 528 359',lin(529,352,610,220,'170b14','ffaa33','ffe7a5'));
+  glow(382,219,467,'04102100','03142a09','041125e0');
+  glow(149,106,205,'fff6baed','ffb02265','fa590d00');
+  paintInk.paper=layer
+ }
+ c=g;s=37;c.save();c.drawImage(paintInk.paper,0,0,800,400);
+ if(still)t=0;
+ const f=sin(6*t)+.7*sin(12*t)+.5*sin(18.5*t);
+ c.globalCompositeOperation='lighter';
+ glow(149,94,121+f*9,'ff8c3bed','ef5d2333','c6520700');
+ c.save();c.translate(148,107);c.transform(1,0,.04*f,1+.06*f,0,0);
+ path('0 5C-23 -2 2 -28 1 -60Q23 -2 0 5','#ffcc6e');
+ c.restore();
+ for(let i=0;i<n&&i<3;i++)glow(383+19*(i-1),215+6*(i-1)**2,8+2*sin(2*t+i),'fffaad','ffa7245e','e4760b00');
+ for(let i=0;i<44;i++){
+  const x=800*rnd()+8*sin(t+i),y=400-(rnd()*400+t*(5+rnd()*8))%400;
+  c.globalAlpha=.39+.33*sin(t*1.7+i);
+  glow(x,y,2+rnd()*5,'ffe28e','ff9d2939','e4760b00')
+ }
+ c.restore()
+}
+
+// Read only the active game's counters. No profile names or save data leave this browser.
+const journalText={"ko":[["모험 수첩","이 기기의 기록","삽화 멈추기","삽화 재생","등불","항로","결말","돌판을 돌려 보석에 빛을 이으세요.","암초를 피해 별빛을 모으고 미루의 누나를 찾아보세요.","등대의 불빛을 산으로 돌려 달라는 편지가 왔어요.","시작","이어서","다시 보기","모두 발견","저장 기록을 읽을 수 없습니다"],["빛의 길","별빛 항로","부치지 못한 편지","걸음이 빨라져요.","더 멀리서 빛 조각을 모을 수 있어요.","더 멀리서 대화하고 조사할 수 있어요.","아홉 마을의 등불을 모두 밝혔어요.","여섯 항로를 모두 마쳤어요.","발견한 단서","달이 여는 문","폭풍 속의 종소리","새벽의 물살","초록빛 하늘 아래","아홉 번째 불빛","별빛","영구 효과","다른 길로 떠나기"]],"en":[["Adventure journal","On this device","Pause artwork","Play artwork","Lamps","Passages","Endings","Turn the stones to guide light through the gems.","Dodge reefs and gather stars to find Miru’s sister.","A letter asks you to turn the lighthouse toward the hills.","Start","Continue","Revisit","All found","Saved progress unavailable"],["Path of Light","Starlit Passage","The Unsent Letter","Walk faster","Gather shards from farther away","Talk and inspect from farther away","All nine lamps are lit","All six passages complete","Clues found","The moon gate","Bells in the storm","Dawn currents","Under a green sky","The ninth light","Starlight","Permanent bonus","Try another path"]],"es":[["Diario de aventuras","En este dispositivo","Pausar ilustraciones","Animar ilustraciones","Faroles","Rutas","Finales","Gira las piedras para llevar la luz a las gemas.","Esquiva los arrecifes y reúne estrellas para encontrar a la hermana de Miru.","Una carta te pide dirigir la luz del faro hacia las colinas.","Empezar","Continuar","Volver","Todo descubierto","No se pudo leer el progreso"],["Senda de luz","Ruta de las estrellas","La carta que nunca se envió","Caminas más rápido","Recoges fragmentos desde más lejos","Hablas e investigas desde más lejos","¡Los nueve faroles están encendidos!","¡Has completado las seis rutas!","Pistas halladas","La puerta de la luna","Campanas en la tormenta","Corrientes del alba","Bajo un cielo verde","La novena luz","Luz estelar","Mejora permanente","Probar otro camino"]],"fr":[["Carnet d’aventures","Sur cet appareil","Figer les illustrations","Animer les illustrations","Lampes","Traversées","Fins","Tourne les pierres pour guider la lumière vers les gemmes.","Évite les récifs et collecte des étoiles pour retrouver la sœur de Miru.","Une lettre te demande de tourner le phare vers les collines.","Jouer","Continuer","Revoir","Tout découvert","Progression indisponible"],["Chemin de lumière","La route des étoiles","La lettre jamais envoyée","Tu marches plus vite","Tu ramasses les éclats de plus loin","Tu parles et tu examines de plus loin","Les neuf lampes sont allumées !","Les six étapes sont terminées !","Indices trouvés","La porte de la lune","Cloches dans la tempête","Courants de l’aube","Sous un ciel vert","La neuvième lumière","Lumière des étoiles","Bonus permanent","Essayer un autre chemin"]],"de":[["Abenteuerbuch","Auf diesem Gerät","Bilder anhalten","Bilder abspielen","Lampen","Routen","Enden","Drehe die Steine und leite das Licht durch die Edelsteine.","Weiche den Riffen aus und sammle Sterne auf der Suche nach Mirus Schwester.","Ein Brief bittet dich das Licht des Leuchtturms auf die Berge zu richten.","Start","Weiter","Erneut","Alles entdeckt","Spielstand nicht verfügbar"],["Pfad des Lichts","Kurs unter Sternen","Der nie verschickte Brief","Schneller gehen","Splitter aus größerer Entfernung sammeln","Aus größerer Entfernung reden und untersuchen","Alle neun Lampen leuchten!","Alle sechs Etappen geschafft!","Gefundene Spuren","Das Mondtor","Glocken im Sturm","Strömung im Morgenrot","Unter grünem Himmel","Das neunte Licht","Sternenlicht","Dauerbonus","Einen anderen Weg gehen"]],"ja":[["冒険手帳","この端末の記録","絵を止める","絵を動かす","灯火","航路","結末","石板を回して宝石に光を通そう。","岩礁をよけて星の光を集めてミルの姉を探そう。","灯台の光を山に向けてほしいという手紙が届いた。","始める","続きから","もう一度","すべて発見","記録を読み込めません"],["光の道","星明かりの航路","出せなかった手紙","歩く速さがアップ","遠くの光のかけらも集められる","離れていても話したり調べたりできる","九つのランプが全部ついたよ","6つの航路をすべてクリアしたよ","見つけた手がかり","月が開く門","嵐の中の鐘","夜明けの海流","緑の空の下で","9つ目の明かり","星明かり","ずっと続く効果","別の道を読む"]],"zh-Hant":[["冒險手記","此裝置的進度","暫停插畫","播放插畫","燈火","航道","結局","轉動石板讓光線穿過寶石。","避開暗礁並收集星光來尋找米魯的姊姊。","一封信請你將燈塔的光轉向山上。","開始","繼續","重溫","全部找到","無法讀取進度"],["光之路","星光航道","沒能寄出的信","步行速度提升","能從更遠處收集光之碎片","能從更遠處交談和查看","九盞燈全都亮了","六段航程全部完成","已找到的線索","月亮開啟的門","暴風雨中的鐘聲","黎明的海流","綠色天空下","第九盞燈","星光","永久加成","換一條路再讀"]],"tl":[["Tala ng pakikipagsapalaran","Sa device na ito","Ihinto ang galaw","Igalaw ang mga larawan","Ilaw","Ruta","Wakas","Paikutin ang mga bato para gabayan ang liwanag sa mga hiyas.","Iwasan ang mga bahura at mangolekta ng mga bituin para mahanap ang ate ni Miru.","May liham na humihiling na itutok ang ilaw ng parola sa bundok.","Simulan","Ituloy","Balikan","Nahanap lahat","Hindi mabasa ang tala"],["Landas ng Liwanag","Ruta ng mga Bituin","Ang Liham na Hindi Naipadala","Mas mabilis maglakad","Makakuha ng mga butil ng liwanag mula sa mas malayo","Makipag-usap at magsuri mula sa mas malayo","Nakasindi na ang siyam na ilawan","Natapos mo ang lahat ng anim na ruta","Mga pahiwatig na nakita","Pintuan ng buwan","Kampana sa gitna ng bagyo","Agos sa madaling-araw","Sa ilalim ng luntiang langit","Ang ikasiyam na ilaw","Sinag ng bituin","Permanenteng bonus","Sumubok ng ibang landas"]],"ru":[["Дневник приключений","На этом устройстве","Остановить анимацию","Включить анимацию","Огни","Маршруты","Финалы","Поворачивай плиты и направь свет сквозь самоцветы.","Обходи рифы и собирай звёзды в поисках сестры Миру.","В письме просят направить свет маяка в сторону гор.","Начать","Продолжить","Снова","Всё найдено","Запись недоступна"],["Путь света","Звёздный путь","Неотправленное письмо","Шаг быстрее","Искры собираются издалека","Говорить и осматривать издалека","Все девять фонарей горят!","Все шесть этапов пройдены!","Найдено подсказок","Лунные ворота","Колокола в бурю","Течения на рассвете","Под зелёным небом","Девятый огонёк","Свет звёзд","Постоянный бонус","Попробовать другой путь"]],"vi":[["Nhật ký phiêu lưu","Trên thiết bị này","Dừng hình động","Phát hình động","Đèn","Chặng","Kết thúc","Xoay các phiến đá để dẫn ánh sáng qua những viên ngọc.","Tránh đá ngầm và thu thập các ngôi sao để tìm chị của Miru.","Một lá thư nhờ bạn hướng ánh đèn hải đăng về phía núi.","Bắt đầu","Tiếp tục","Xem lại","Đã tìm đủ","Không thể đọc tiến độ"],["Con đường ánh sáng","Hải trình ánh sao","Lá thư chưa gửi","Đi nhanh hơn","Gom mảnh ánh sáng từ xa hơn","Trò chuyện và xem xét từ xa hơn","Cả chín ngọn đèn đều đã sáng","Đã hoàn thành cả sáu chặng","Manh mối đã tìm thấy","Cánh cổng mở dưới trăng","Tiếng chuông trong bão","Dòng nước lúc bình minh","Dưới bầu trời xanh lục","Ánh đèn thứ chín","Ánh sao","Hiệu ứng vĩnh viễn","Thử một lối khác"]]};
+const adventures=['beacon','tide','letters'];
+const illustrations=[paintPrism,paintSea,paintInk];
+const motionButton=$('journalMotion');
+let paused=false;
+function progress(){
+  let s;
+  try { s=JSON.parse(localStorage.getItem('gpc_save_v2')); }
+  catch { return null; }
+  if(s!=null&&s.version!==2)return null;
+  const trail=s?.trail;
+  const lamps=Array.from({length:9},(_,i)=>trail?.lights?.[i]?.lit===true).filter(Boolean).length;
+  // Only an unbroken sequence of completed voyages unlocks the next passage.
+  let sails=0,stars=0;
+  for(const [min,max] of [[5,10],[6,13],[7,14],[8,17],[10,20],[12,23]]){
+    const v=trail?.voyages?.[sails];
+    if(!Number.isInteger(v)||v<min||v>max)break;
+    stars+=v;sails++;
+  }
+  const letter=trail?.letters,mask=(x,n)=>Number.isInteger(x)&&x>=0&&x<=n?x:0;
+  let clues=mask(letter?.clues,1023);
+  for(let i=0;i<10;i+=2)if(!((clues>>i)&3)){clues&=(1<<i)-1;break}
+  const endings=(clues>>8)?mask(letter?.ends,7)&(((clues>>4)&3)|(clues===1023?4:0)):0;
+  const count=x=>x.toString(2).split('1').length-1;
+  return {scores:[lamps,sails,count(endings)],stars,found:count(clues)};
+}
+function motionLabel(){
+  const [words]=journalText[lang()]||journalText.en;
+  const name=words[paused?3:2];
+  motionButton.setAttribute('aria-label',name);
+  motionButton.title=name;
+  motionButton.dataset.paused=String(paused);
+  motionButton.hidden=reduced.matches||typeof IntersectionObserver!=='function';
+}
+function syncJournal(){
+  const code=lang(),[w,titles]=journalText[code]||journalText.en;
+  const state=progress();
+  $('journalLink').textContent=$('journalTitle').textContent=$('journalQuick').textContent=w[0];
+  $('journalStatus').textContent=w[state?1:14];
+  motionLabel();
+  const q=['ko','en'].includes(code)?'':'?lang='+encodeURIComponent(code);
+  adventures.forEach((route,i)=>{
+    const el=$(route+'Launch'),n=state?.scores[i]||0,max=[9,6,3][i];
+    const complete=n===max,started=n>0||(i===2&&state?.found>0);
+    el.setAttribute('href','play/'+q+'#'+route+(code==='en'?'-en':''));
+    el.querySelector('h3').textContent=titles[i];
+    el.dataset.score=String(n);
+    let detail=w[7+i];
+    if(i===0&&n){
+      const tier=Math.floor(n/3),next=(tier+1)*3;
+      detail=complete?titles[6]:(code==='ko'?'등불 '+(next-n)+'개 더 밝히면 ':next+' '+w[4]+'  →  ')+titles[3+tier];
+    }
+    if(i===1&&n)detail=(complete?titles[7]:pad(n+1)+'  '+titles[8+n])+'   ✦ '+state.stars+' / 97';
+    if(i===2&&started)detail=titles[8]+'  '+state.found+' / 10'+(complete?'   ✓ '+w[13]:n?'   '+titles[16]:'');
+    el.querySelector('p').textContent=detail;
+    el.querySelector('.journey-go b').textContent=w[complete?12:started?11:10];
+    el.querySelector('.journey-units').textContent=w[4+i]+'  '+(state?n:'–')+' / '+max;
+    el.querySelectorAll('.journey-marks i').forEach((bar,j)=>bar.classList.toggle('lit',j<n));
+  });
+  document.dispatchEvent(new Event('journalpaint'));
+}
+motionButton.addEventListener('click',()=>{
+  paused=!paused;
+  document.documentElement.classList.toggle('journal-still',paused);
+  motionLabel();
+  document.dispatchEvent(new Event('journalpaint'));
+});
+document.addEventListener('languagechange',syncJournal);
+window.addEventListener('pageshow',syncJournal);
+window.addEventListener('storage',e=>{if(e.key===null||e.key==='gpc_save_v2')syncJournal()});
+reduced.addEventListener('change',motionLabel);
+syncJournal();
+
 // Both canvases share object-fit with the painting, even during a CSS camera move.
 function entranceEffects(){
   const elements=[...document.querySelectorAll('.portal-scene')].map((artwork,i)=>{
@@ -880,9 +1258,18 @@ function entranceEffects(){
     const scene={artwork,pic,canvas,ctx,visible:false,paint:i===0?drawFrontier:drawLampFire};
     pic.addEventListener('load',()=>size(scene));return scene;
   });
+  for(const [i,key] of adventures.entries()){
+    const item=$(key+'Launch'),canvas=item.querySelector('canvas');
+    const ctx=canvas.getContext('2d'),artwork=canvas.parentElement;
+    if(!ctx)continue;
+    elements.push({artwork,canvas,ctx,visible:false,transform:[1,0,0,1,0,0],
+      paint:(g,time,still)=>illustrations[i](g,still?0:time,still,Number(item.dataset.score)||0)});
+  }
+  const calm=()=>reduced.matches||paused;
   let raf=0,elapsed=0,prior=0;
   function size(scene){
     const {pic,canvas}=scene;
+    if(!pic)return;
     const w=pic.clientWidth,h=pic.clientHeight;
     if(!w||!h||!pic.naturalWidth)return;
     const [px,py]=getComputedStyle(pic).objectPosition.split(' ').map(v=>parseFloat(v)/100);
@@ -901,8 +1288,8 @@ function entranceEffects(){
   function draw(now){
     raf=0;
     if(!canPlay()){prior=0;return}
-    if(!reduced.matches&&prior&&now-prior<39){schedule();return}
-    if(prior)elapsed+=Math.min(100,now-prior)*.001;
+    if(!calm()&&prior&&now-prior<39){schedule();return}
+    if(prior&&!calm())elapsed+=Math.min(100,now-prior)*.001;
     prior=now;
     for(const o of elements){
       if(!o.ctx||!o.visible||!o.transform)continue;
@@ -910,7 +1297,7 @@ function entranceEffects(){
       ctx.clearRect(0,0,canvas.width,canvas.height);
       ctx.save();ctx.setTransform(...o.transform);o.paint(ctx,elapsed,reduced.matches);ctx.restore();
     }
-    if(!reduced.matches)schedule();
+    if(!calm())schedule();
   }
   const watch=new IntersectionObserver(rows=>{
     for(const row of rows){
@@ -922,6 +1309,7 @@ function entranceEffects(){
   });
   const resize=new ResizeObserver(()=>elements.forEach(size));
   for(const o of elements){resize.observe(o.artwork);watch.observe(o.artwork)}
+  document.addEventListener('journalpaint',schedule);
   const modals=new MutationObserver(schedule);
   for(const dialog of [art,cinema,exhibit])modals.observe(dialog,{attributes:true,attributeFilter:['open']});
   document.addEventListener('visibilitychange',schedule);
@@ -929,6 +1317,10 @@ function entranceEffects(){
   reduced.addEventListener('change',schedule);
 }
 if(typeof IntersectionObserver==='function')entranceEffects();
+else adventures.forEach((key,i)=>{
+  const g=$(key+'Launch').querySelector('canvas').getContext('2d');
+  if(g)illustrations[i](g,0,true,0);
+});
 
 // One brief travelling highlight follows the row as the artwork enters the viewport.
 if(typeof IntersectionObserver==='function'&&Element.prototype.animate){

@@ -111,7 +111,11 @@
   "Painting of the plates": "金頁片原畫",
   "Showing the original painting because 3D is unavailable on this device.": "這台裝置無法顯示3D，改以原畫呈現。",
   "Preparing the plates…": "正在準備金頁片…",
-  "Drag or use arrow keys to rotate. Pinch to zoom.": "拖曳或用方向鍵旋轉，雙指縮放。"
+  "Drag or use arrow keys to rotate. Pinch to zoom.": "拖曳或用方向鍵旋轉，雙指縮放。",
+  "Visitors": "訪客",
+  "Downloads": "下載",
+  "TODAY": "今日",
+  "TOTAL": "總計"
  },
  "eras": [
   "第一時代",

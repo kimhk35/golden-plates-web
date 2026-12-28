@@ -87,3 +87,41 @@ body[data-screen=quest]{
 }
 [data-screen=quest]:has(.story-on) .quest-bar:has(.quest-goal:empty):not(:has(.talent-button:enabled)){display:none}
 [data-screen=quest] .footer{border-color:#edce932b}
+
+/* Main story. Keep text below the landscape in both illustration and model mode. */
+.quest-area .story-painting{display:none}
+.quest-area.in-chapter:not(.gp-live) .story{display:contents}
+.quest-area.in-chapter:not(.gp-live) .stage-wrap{position:relative;overflow:hidden;border-radius:15px;height:clamp(214px,min(49vw,55svh),610px)}
+.quest-area.in-chapter:not(.gp-live) .story-painting{display:block;position:absolute;top:0;left:0;width:100%;height:clamp(214px,min(49vw,55svh),610px);object-fit:cover;border-radius:15px;opacity:0;transition:opacity .32s;pointer-events:none;z-index:8}
+.quest-area.in-chapter:not(.gp-live) .story-painting.ready{opacity:1}
+.quest-area.in-chapter:not(.gp-live) :is(.story-shade,.story-actors){display:none}
+.quest-area.in-chapter:not(.gp-live) .story-cap{position:relative;inset:auto;width:100%;transform:none;translate:0;max-height:none;overflow:visible;z-index:15;margin-top:10px}
+.quest-area.in-chapter.story-on .story-cap{--edge:#ffdb8f;border:1px solid #d6b78080;border-radius:14px;box-shadow:inset 0 0 0 4px #09152266,0 14px 25px #0002;background:radial-gradient(ellipse at 20% 0%,#234453 0,transparent 75%),#0d1b2a;color:#fff7de;text-align:left;text-shadow:none;padding:15px clamp(14px,3vw,38px) 18px;word-break:keep-all;overflow-wrap:anywhere}
+.quest-area.in-chapter .story-cap[data-passage=fact]{--edge:#a8ecd6;border-color:#90d8bc80;background:linear-gradient(115deg,#143638,#0e1c2c)}
+.quest-area.in-chapter .story-cap[data-passage=recall]{--edge:#c9d4ff;background:linear-gradient(115deg,#242f4a,#161d30)}
+.quest-area.in-chapter.story-on .story-cap :is(.story-heading,.story-text,.story-extra:not(:empty)){width:min(100%,760px);margin-inline:auto}
+.quest-area.in-chapter .story-heading{align-items:baseline;gap:10px;margin-bottom:7px}
+.quest-area.in-chapter .story-badge{margin-left:auto;font-size:13px;line-height:1.45;color:#ccdce5;text-align:right}
+.quest-area.in-chapter .story-name{font-family:var(--gp-serif);font-size:clamp(17px,1.7vw,22px);line-height:1.35;color:var(--edge);letter-spacing:0;margin:0}
+.quest-area.in-chapter .story-text{font:inherit;font-size:max(1em,clamp(16px,1.4vw,19px));line-height:1.64;font-style:normal;text-wrap:pretty}
+.quest-area.in-chapter .story-before{font-size:12px;color:inherit;opacity:.84;margin-left:auto}
+.quest-area.in-chapter .story-cap .story-next{min-height:44px;max-width:370px}
+.qb-memory{width:100%;overflow-wrap:anywhere;background:#0b2134;border:1px solid #92d6c348;color:#bbe8de;border-radius:10px;font-size:14px;line-height:1.6}
+.qb-memory summary{cursor:pointer;padding:10px 12px;font-weight:650}
+.qb-memory strong{display:block;padding:0 12px 4px;color:#ffdd96}
+.qb-memory .qb-source{border-top:1px solid #91d8c539;padding-top:10px;background:#103031}
+.qb-memory .qb-source strong{color:#abe6d3}
+.qb-memory p{margin:0;padding:0 12px 12px;color:#fff2d6}
+@media(min-width:780px){
+ .quest-area.in-chapter .story-extra:not(:empty){grid-template-columns:1fr 1fr}
+ .quest-area.in-chapter .dlg-ask{grid-column:1/-1}
+}
+@media(max-width:700px){
+ .quest-area.in-chapter:not(.gp-live) :is(.stage-wrap,.story-painting){height:clamp(167px,min(73vw,36svh),350px)}
+ .quest-area.in-chapter.story-on .story-cap{padding:13px 15px 15px}
+ .quest-area.in-chapter.story-on .story-name{font-size:17px}
+ .quest-area.in-chapter .story-badge{max-width:42%;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.quest-area .story-painting{transition:none}}
+[data-calm] .quest-area .story-painting{transition:none}
+[data-contrast] .quest-area.in-chapter .story-cap,[data-contrast] .qb-memory{background:#06101c;border:2px solid white}

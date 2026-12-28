@@ -111,7 +111,11 @@
   "Painting of the plates": "Tranh vẽ các bảng khắc",
   "Showing the original painting because 3D is unavailable on this device.": "Thiết bị này không hiển thị được 3D nên trang này cho xem tranh gốc.",
   "Preparing the plates…": "Đang chuẩn bị các bảng khắc…",
-  "Drag or use arrow keys to rotate. Pinch to zoom.": "Kéo hoặc dùng phím mũi tên để xoay. Chụm hai ngón để thu phóng."
+  "Drag or use arrow keys to rotate. Pinch to zoom.": "Kéo hoặc dùng phím mũi tên để xoay. Chụm hai ngón để thu phóng.",
+  "Visitors": "Lượt ghé thăm",
+  "Downloads": "Lượt tải",
+  "TODAY": "HÔM NAY",
+  "TOTAL": "TỔNG"
  },
  "eras": [
   "Thời đại 1",

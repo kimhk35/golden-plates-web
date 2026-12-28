@@ -1,0 +1,552 @@
+{
+ "labels": [
+  "Story choice",
+  "My path",
+  "Next era",
+  "Previously",
+  "Scripture notes",
+  "Read again",
+  "The story continues",
+  "Open the record"
+ ],
+ "e0q0": [
+  "Behind the door",
+  "You draw a boat in the sand. A wave washes right over its sides.",
+  "Not a drop must leak in even underwater. Where will you check first?",
+  "Check the planks",
+  "Measure the doorway",
+  "You hold two planks together against the sun. A thread of light slips through.",
+  "Your measuring rope shows the frame is a finger wider at the bottom.",
+  "Pitch seals the crack that let light through. Waves pound the hull but it stays dry inside.",
+  "You trim the door to fit your rope marks. Water stops at the sill.",
+  "You shut the door. You cannot even see your own hand.",
+  "What if the air runs low? The brother of Jared made openings above and below that could be sealed against the water."
+ ],
+ "e0q1": [
+  "A place for light",
+  "The stones of Mount Shelem are so clear you can see the rock beneath them.",
+  "How will you make sure all eight barges get their stones?",
+  "Fold cloth into eight sections",
+  "Mark two spots per boat",
+  "You unfold the cloth. The creases look like eight boats moored side by side.",
+  "You sketch each boat on the ground and press a fingertip into the bow and stern.",
+  "Two lights glow in each fold. Even folded up the cloth shines from within.",
+  "You set a stone at each end of every sketch. Eight boats glow at your feet.",
+  "You step inside and shut the door tight. This time you can see a smile across the barge.",
+  "As a finger touched a stone the brother of Jared fell to the ground in awe. He had seen the finger of the Lord."
+ ],
+ "e0q2": [
+  "A song lost at sea",
+  "A hymn fills the barge. A wave rolls overhead and swallows the tune.",
+  "Everyone must shut the hatch before water rushes in. How will you signal?",
+  "Stamp your feet",
+  "Wave in the stone light",
+  "Thump thump. You feel the reply through your feet. Hands reach for the hatch.",
+  "A huge hand shadow sweeps the wall. Another hand shoots up at the far end.",
+  "Calls for a king bring back those two beats. Once everyone knew that rhythm.",
+  "The call for a king grows louder. One by one the hands that waited for your signal rise.",
+  "Years pass. The children of those who once sang together fight over the throne.",
+  "Even deep beneath the waves the stones kept shining. The singing went on long into the night."
+ ],
+ "e0q3": [
+  "Echo in the cave",
+  "Each sweep of a patrol lamp lights up letters carved on a plate between the rocks.",
+  "The first plate might strike the stone. How will you slip it out?",
+  "Pad it with your robe",
+  "Wait for a gust",
+  "Pebbles land softly in your hem. The lamp passes overhead.",
+  "Wind whistles at the cave mouth and drowns out the scrape of metal on stone.",
+  "You unwrap three plates and stack them. The top one tells of a people who crossed the sea safely.",
+  "The wind dies down. Only the sound of Ether carving the last letter lingers.",
+  "Long afterward another people will find this record. Their journey begins in distant Jerusalem.",
+  "Ether’s story lived on beyond the cave. He left his record where the people of Limhi would one day find it."
+ ],
+ "e1q0": [
+  "Outside the gate",
+  "First came a refusal. Then they lost their gold and silver. Nephi enters the city again.",
+  "His brothers wait outside. How will you find the way back in the dark?",
+  "Count turns in the wall",
+  "Learn the sound of the gate",
+  "One finger curls at each turn. As your fist closes you see the treasury roof.",
+  "The gate creaks in the wind. You can still hear it two turns down the alley.",
+  "You remember opening one finger at a time on the way back. His brothers waited at the last bend.",
+  "Another set of footsteps joined you at the creaking gate. Zoram came all the way to camp.",
+  "In the wilderness Lehi traces names on the brass plates back to Joseph who was sold into Egypt.",
+  "At the tent Sariah grieved because she thought her sons were lost. Lehi stayed beside her to give her comfort."
+ ],
+ "e1q1": [
+  "Through the gate again",
+  "Last time you carried the brass plates through this gate. Now a whole family must leave home.",
+  "At Ishmael’s house everyone stops packing. What will you share first?",
+  "Sketch the camp",
+  "Tell of leaving home",
+  "You draw room for one more tent. Someone adds a little fire beside it.",
+  "You tell how often you looked back at the gate. Those lingering at the door sit beside you.",
+  "Those who spoke up for Nephi sit in a circle on the road. Your little fire would fit right there.",
+  "The people who looked back at the gate now look back for the brothers who fell behind.",
+  "Nephi forgives his brothers. Both families finally reach Lehi’s tent.",
+  "His brothers were still angry after the ropes came loose. A daughter of Ishmael pleaded with them alongside her mother and brother."
+ ],
+ "e1q2": [
+  "Empty bowls",
+  "It is nearly supper but no one sets out bowls. Two halves of a bow lie in the sand.",
+  "You need a new bow and arrow before sunset. What will you pick first?",
+  "Find a springy branch",
+  "Pick a straight shaft",
+  "The branch snaps back against your palm. It should hold a bowstring.",
+  "You roll sticks on a flat stone. One rolls true without a wobble.",
+  "Back from the mountain the branch springs straight as you unstring the bow. Meat piles up beside it.",
+  "Mountain soil clings to your arrow shaft. At last the sound of bowls rings through the tents.",
+  "The trail is familiar but the writing on the ball has changed. Look again for today’s path.",
+  "The brass ball found at the tent door had two pointers. One showed the way through the wilderness."
+ ],
+ "e1q3": [
+  "Mountain and sea",
+  "Eight years of walking through the wilderness. At Bountiful the footprints stop at the waves.",
+  "Nephi seeks ore in the hills. What will you prepare on shore?",
+  "Find a launch channel",
+  "Clear a timber trail",
+  "Waves draw back to reveal hidden rocks. A strip of sand runs between them.",
+  "You move stones and lay small logs in a row. Heavy timbers roll across them.",
+  "The hands that launched the ship at Bountiful touch the sand of a new land. The ground is still.",
+  "On shore the hands that once passed timbers now take sacks of seed from the ship.",
+  "Rope marks still circle Nephi’s wrists. He plants the seeds he brought to this new land.",
+  "When his brothers tied Nephi up the compass stopped. On the fourth day of drifting backward the storm grew fiercer."
+ ],
+ "e2q0": [
+  "The first doorstep",
+  "You have parted from brothers who traveled with you for years. Wind stirs the bundles at your new home.",
+  "The village needs a path before dark. Where will it lead?",
+  "From field to home",
+  "From workshop to hill",
+  "You carry a sack of seed and lay flat stones where your feet sink in.",
+  "You cut a cartwide track through the brush. Now long beams can go uphill.",
+  "Once you carried one sack of seed on those stones. Now it takes two people to carry a load of grain.",
+  "Cart wheels cut deep tracks along the timber trail. A temple stands at the end.",
+  "Nephi’s younger brother Jacob takes on the work of teaching the people here.",
+  "When Nephi left he took the brass plates and the compass that had guided them through the wilderness."
+ ],
+ "e2q1": [
+  "When words fall silent",
+  "Heads nod each time Sherem pauses. Jacob has yet to say a word.",
+  "How can you look past a clever speech?",
+  "Write down Sherem’s claim",
+  "Read the prophets’ words",
+  "Strip away the fine words and one claim remains. Christ will not come.",
+  "You line up writings from different ages. Who do all these prophets point to?",
+  "You write Sherem’s last testimony beside his first claim. One man said two opposite things.",
+  "People gather around the scriptures you opened. Even at the end of the line no one leaves.",
+  "Years later an aging Jacob calls his son Enos and hands him the plates.",
+  "After Sherem died the people searched the scriptures again. Peace returned among those who had quarreled."
+ ],
+ "e2q2": [
+  "The forgotten hunt",
+  "Here the hunter stopped following the tracks. As the sun sinks leaves cover them.",
+  "Night finds Enos on his knees. How will you follow his long prayer?",
+  "Recall his father’s words",
+  "Count those he prays for",
+  "His father spoke of the joy of the Saints. What kind of joy did Enos long for?",
+  "At first there is only Enos. Beyond the trees live his people and their estranged brothers.",
+  "Now Enos wants even the children of his enemies to share the joy his father taught him about.",
+  "By the end your count includes even the unborn children of the Lamanites.",
+  "Enos pleads for his people’s record to be kept safe for them to read someday.",
+  "Even if his people vanished Enos hoped their record would survive and one day reach the Lamanites."
+ ],
+ "e2q3": [
+  "Beyond the king’s voice",
+  "Tents stretch far beyond the temple. You can see the tower but cannot hear the king.",
+  "His words will be written down. How will they reach the last tent?",
+  "Open a lane between tents",
+  "Find people to read aloud",
+  "You lift the tent ropes. A runner can get all the way here from the tower.",
+  "Readers stand by their tents. Even at the farthest one a hand goes up.",
+  "The king’s words travel down your lane. Even the last tent hears about serving others.",
+  "The king falls silent but the field hums with voices reading to their families.",
+  "Soon a party leaves Zarahemla to look for a people who left long ago and never sent word.",
+  "Even from the tower the king could not reach the back row. He had his words written down and sent out."
+ ],
+ "e3q0": [
+  "Unreadable signs",
+  "The party seeking Zarahemla comes upon ruins without a soul in sight.",
+  "You trip over metal by a fallen wall. Where will you look first?",
+  "Lift a rusty sword",
+  "Brush soil off the wall",
+  "The hilt has rotted away. Beneath the blade a straight golden edge gleams.",
+  "Your finger catches a groove. You brush off soil and spot the same sign between other stones.",
+  "The sword crumbles in your hand but every stroke on the plates survives.",
+  "You line up the plates. The sign you found among the stones appears again and again.",
+  "Why did Limhi’s people need rescue? We go back to the reign of his father Noah.",
+  "The party also brought back copper breastplates. They were whole but the swords had lost even their hilts."
+ ],
+ "e3q1": [
+  "One voice",
+  "Priests fire questions in turn. Now Abinadi has a question for them.",
+  "The king rises. Where will you turn your attention?",
+  "Listen to Abinadi",
+  "Watch the priests",
+  "Abinadi goes through the commandments one by one. The noisy court falls still.",
+  "The other priests watch the king. One young priest never takes his eyes off the prophet.",
+  "You find those same words from the court in the lines Alma wrote in hiding.",
+  "Alma was the young priest who spoke up alone before the king. In hiding he keeps bearing witness.",
+  "A path winds deep into the woods. People slip away to hear Alma out of the king’s sight.",
+  "The king’s servants chased Alma for pleading for Abinadi’s life. Alma hid and wrote for days."
+ ],
+ "e3q2": [
+  "Burdens by the water",
+  "The forest path forks. A traveler behind you puts down a heavy bundle to catch a breath.",
+  "You hear water in the distance. How can you get there together?",
+  "Share the load",
+  "Scout an easier path",
+  "You split the bundle in two. Now two sets of footsteps fall in time.",
+  "A gentle path skirts the steep slope. Even children can walk it.",
+  "Two small bundles rest by the water. Alma’s words of promise are as clear as the marks on your palms.",
+  "You look back. Even the last family has reached the water by the path you found.",
+  "Soon the king’s army draws near. The families by the water gather their things and flee into the wilderness.",
+  "They kept their promise at home too. Those with plenty gave much and those with nothing received help."
+ ],
+ "e3q3": [
+  "Dawn beyond the wall",
+  "Limhi’s people gather at the back gate. Shadows stretch along the wall each time a torch passes.",
+  "How will you keep the long line together in the dark?",
+  "Scout the way ahead",
+  "Count families at the rear",
+  "Around the bend a narrow path lies in the shadow of the wall. You signal low.",
+  "One family is missing. Then two figures appear carrying a sack of grain between them.",
+  "At last you spot Zarahemla ahead. Cheers rise even from the end of the line.",
+  "At journey’s end you count again out of habit. There are the two who carried the last sack.",
+  "King Mosiah welcomes both groups. His sons will one day leave to preach to the Lamanites.",
+  "Elsewhere Alma’s captive people were forbidden even to pray aloud. They prayed in their hearts."
+ ],
+ "e4q0": [
+  "One lamb by the water",
+  "Sheep scatter up the hillside. A servant sinks to the ground knowing the penalty for losing them.",
+  "Where will you run first?",
+  "Help the servant up",
+  "Race up the slope",
+  "The servant points to the water. A lamb bleats among the reeds.",
+  "From the hill you see one ewe circling in place and looking back at the water.",
+  "The lamb runs to its mother. The servant you helped now tells the king what Ammon did.",
+  "The ewe leads her lamb out of the reeds. Every sheep on the slope is back.",
+  "Where is the Ammon the king seeks? He is feeding the horses the king placed in his care.",
+  "As the flock began to scatter again Ammon had the servants surround it while he faced those driving it away."
+ ],
+ "e4q1": [
+  "Word spreads at court",
+  "The king meant to ask about the waters of Sebus. Now they are talking about the beginning of the world.",
+  "How will you share Ammon’s talk with the king at the doorway?",
+  "Repeat the first question",
+  "Point to the sky",
+  "You recall the king’s eager face as he asked who had protected the flock.",
+  "Blue sky shows through the door. People look up as you tell how Ammon described the Creation.",
+  "Those who heard the king’s question from you now step up to ask Ammon themselves.",
+  "The people who looked up now hear the queen pray. She is asking for mercy for them.",
+  "Next comes the city of Ammonihah. Someone there has a difficult question too.",
+  "Abish wept to see the people she had gathered arguing. When she took the queen’s hand the queen stood up."
+ ],
+ "e4q2": [
+  "Six silver onties",
+  "Zeezrom offers Amulek silver to deny God. Every eye follows the silver.",
+  "Everyone would see him take it. What will you examine?",
+  "Work out its value",
+  "Look at the terms",
+  "A judge earns this much in forty-two days. Amulek’s hand stays still.",
+  "If Amulek denies God even once the whole crowd can testify to it.",
+  "On his sickbed the man who offered forty-two days’ pay longs for Alma and Amulek to come.",
+  "The man who tried to trap Amulek with a word later teaches Christ in public.",
+  "A day of decision draws near for Lamoni’s people who have had a change of heart.",
+  "When Alma prayed in Sidom the sick Zeezrom sprang up and walked. He asked Alma to baptize him."
+ ],
+ "e4q3": [
+  "Empty hands",
+  "The sky shines in a freshly polished blade. Word comes of an army on the march.",
+  "How will you help those laying down their swords?",
+  "Dig deeper into hard ground",
+  "Take a bundle of swords",
+  "Your palms sting. With each scoop the footsteps above grow fainter.",
+  "You stagger even with both hands. The giver gazes at empty palms for a long time.",
+  "You cover the deep pit. Even when the army arrives no one digs it up again.",
+  "Those empty hands rest on knees as the people kneel. Some enemies lay down their weapons too.",
+  "Their sons will also face war. First a bitter quarrel divides the Nephites.",
+  "Some who charged with weapons lowered their swords. They lay down beside their brothers."
+ ],
+ "e5q0": [
+  "Words in the wind",
+  "Captain Moroni’s torn coat flaps in the wind. The last line is hard to read from below.",
+  "How will the words on the banner reach the foot of the hill?",
+  "Read one line at a time",
+  "Lead people to a better view",
+  "The wind drops. The back row shouts back the words you read to the front.",
+  "A few steps along the slope and the cloth unfurls. Even the last line is clear.",
+  "The call to remember our families echoes up the hill far louder than your first reading.",
+  "At the last words about remembering our children a reader squeezes a child’s hand.",
+  "Down from the hill people take up shovels and logs to defend the cities their families call home.",
+  "At the sight of the banner people rushed up in armor. They tore their clothes too as a pledge to stay true to God."
+ ],
+ "e5q1": [
+  "One low bank",
+  "You carry earth along the wall. The bank looks high from here. What about outside the gate?",
+  "Which of the three places needs work first? How will you tell?",
+  "Compare heights from outside",
+  "Walk along the top",
+  "You step back. Roofs show clearly above one stretch of the bank.",
+  "Soil gives way beneath your feet. The solid-looking bank hides a hollow.",
+  "Outside again you see a sturdy bank where rooftops once showed.",
+  "A watchtower rises where you packed the earth. The ground holds firm under the guard.",
+  "In another city young men line up. They mean to help their parents keep the promise they made when they buried their swords.",
+  "The attackers halted. The banks rose like hills and made their stones and arrows useless."
+ ],
+ "e5q2": [
+  "A voice at the far end",
+  "Young warriors recall their mothers’ words. The shield beside yours begins to shake.",
+  "There is a moment before the first arrow. What will you do?",
+  "Overlap the shields",
+  "Call each other by name",
+  "The edges meet. You feel your neighbor’s trembling through your grip.",
+  "Names ring down the line. A strong voice answers from the far end.",
+  "After battle you lift the overlapping shields. Your neighbor is hurt but breathing.",
+  "You call the names again. One voice is missing. You run over and find a wounded warrior with a beating pulse.",
+  "Other families await news. The record turns back to the captives in the city of Gid.",
+  "With sixty more warriors all 2060 were wounded. Two hundred fell from loss of blood. Not one died."
+ ],
+ "e5q3": [
+  "A silent night",
+  "The guards in Gid sleep. Beyond the wall captive families huddle together.",
+  "How will you signal before the torch comes back?",
+  "Point to the shadows",
+  "Tap a shoulder ahead",
+  "The nearest person nods and crouches so the child behind can see.",
+  "A light tap passes from shoulder to shoulder. The last group rises without a sound.",
+  "Even the smallest child runs from the shadows into waiting arms. All the guards live to see morning.",
+  "Outside the city someone taps your shoulder. It is the family at the very end of the line.",
+  "Years later an event at the judgment seat in Zarahemla shakes the whole people.",
+  "Moroni could have harmed the sleeping guards. He spared them and posted his army around the city."
+ ],
+ "e6q0": [
+  "The judgment seat",
+  "Rumor blames the five found lying by the judgment seat for the chief judge’s death.",
+  "A crowd closes around the five. How will you find out the truth?",
+  "Retrace their route",
+  "Hear the five out",
+  "You stand where Nephi cried out. You cannot even see the judgment seat from here.",
+  "The five admit that at first they doubted Nephi themselves.",
+  "Before the five even started running Nephi already knew what had happened to the chief judge.",
+  "Those five doubters now stand as witnesses to Nephi’s words.",
+  "A clue silences the rumor at the judgment seat. It is blood on the hem of Seantum’s robe.",
+  "The five in prison were the very ones sent to confirm the chief judge’s death. Their account matters."
+ ],
+ "e6q1": [
+  "Above the wall",
+  "You follow Samuel’s outstretched hand to the blue sky above the wall.",
+  "What sight will help you remember this prophecy five years from now?",
+  "Watch where the sun sets",
+  "Look for a new star’s place",
+  "The wall’s shadow touches your toes. You imagine a night as bright as day.",
+  "Not one star shows yet. You picture a gap between the stars you know.",
+  "The stones stop and the crowd scatters. At each sunset you know where to look.",
+  "Stars appear where arrows flew. From tonight you will watch the spaces between them.",
+  "Five years pass. The lives of those who believed Samuel now depend on one night.",
+  "As people came to seize him Samuel jumped from the wall. Back home he kept prophesying to his people."
+ ],
+ "e6q2": [
+  "The unlit lamp",
+  "Doors shut one by one. Those waiting for the sign watch the last rays of sun fade.",
+  "The sun is down but even the sand shines. How will you show the frightened people?",
+  "Open the door wide",
+  "Uncurl a trembling hand",
+  "Light spills over the threshold and reaches deep into the dark room.",
+  "Four nail marks stand out on a clenched palm. The lamp is still unlit.",
+  "The door stays open until sunrise. Those in hiding come out into the street.",
+  "The hand you held all night relaxes. It points to a new star in the sky.",
+  "Later the people begin to count the years anew from the very day the sign appeared.",
+  "Those who had set a day to kill the believers saw the bright night. Their plan fell apart."
+ ],
+ "e6q3": [
+  "Food for the return",
+  "Time to leave. Sheep crowd the pen and sacks of grain fill the yard.",
+  "Everyone will gather in one place. How will you prepare for the return?",
+  "Learn the sheep’s markings",
+  "Mend the grain sacks",
+  "Among the white sheep one lamb has a single black ear. So does its mother.",
+  "Grain trickles from the bottom of a sack. You stitch a patch over the hole.",
+  "You spot two black ears moving side by side on the way home. The lamb has grown.",
+  "Your sack is still heavy on the way home. There is grain left to sow again.",
+  "The people return and rebuild their ruined cities. Years later the ground shakes violently.",
+  "The robbers hoped to starve them out. The food everyone had gathered inside the city spoiled that plan."
+ ],
+ "e7q0": [
+  "A hand in the dark",
+  "You cannot see your own hand. Nearby you hear someone catch a breath.",
+  "How will you stay together until you hear another sound?",
+  "Offer your sleeve",
+  "Agree on a clap signal",
+  "You feel a tug at your wrist. When the sleeve pulls tight you will slow down.",
+  "You clap twice. After a pause two claps come back in the same rhythm.",
+  "Daylight reveals a crumpled cuff. Someone held on there for three days.",
+  "In the morning light someone claps twice. At last you meet the eyes behind that sound.",
+  "Later the people gather by the temple in Bountiful to speak of the voice they heard in the dark.",
+  "After the words from heaven even those mourning their families fell quiet. Silence covered the land for hours."
+ ],
+ "e7q1": [
+  "The third call",
+  "People gather outside the temple in Bountiful. Those at the back stand on tiptoe.",
+  "How will you help those far away join in?",
+  "Make a path in the crowd",
+  "Pass a signal to the back",
+  "Everyone takes a step aside. A narrow path opens to the middle of the courtyard.",
+  "You raise a hand. Hands rise like a wave and the last row begins to move.",
+  "You remember the path they took one by one. Even the last person stood before Him.",
+  "The very hands that carried your signal have now touched the wounds of the Lord.",
+  "As He prepares to leave the people look up at Him with tears in their eyes.",
+  "Twice the people heard the voice without understanding. The third time they listened toward heaven where it came from."
+ ],
+ "e7q2": [
+  "Steps back home",
+  "The short road to the temple courtyard seems long today. The group stops every few steps.",
+  "The gap between the first and last grows. How can you walk together?",
+  "Offer an older man your arm",
+  "Crouch beside a child",
+  "Two hands rest on your elbow. You stand together until he can take a step.",
+  "At the child’s height all you see are backs. Hand in hand you find a clear view.",
+  "On the way home your arm feels light. The old man climbs the hill ahead and turns to look back.",
+  "You crouch again. The child opens both arms wide to show how the Lord held the little ones.",
+  "Those who came home from the temple now visit each other every day.",
+  "Those who were healed wept at the Lord’s feet. Then He asked for the little children to be brought to Him."
+ ],
+ "e7q3": [
+  "A worn grain scoop",
+  "Grain is to be shared today. Stores vary and so does the number of mouths at each table.",
+  "How will you find out what each home needs before opening the storehouse?",
+  "Count bowls at the table",
+  "Measure the grain left",
+  "You count a traveler staying the night. That makes one more bowl than yesterday.",
+  "You hear a scoop scrape the bottom. Now you know who needs grain first.",
+  "Steam rises from the empty bowl you counted. The traveler shares the family meal.",
+  "Grain goes back and forth so often that the corners of the shared scoop wear round.",
+  "Years later costly clothes begin to divide people. The doors of the shared storehouses close.",
+  "The people stopped using the old names that divided them. They were all children of Christ."
+ ],
+ "e8q0": [
+  "A keeper aged ten",
+  "Mormon was only ten when Ammaron hid the records. It will be years before he can keep his promise.",
+  "What will you help young Mormon remember first?",
+  "Count years on your fingers",
+  "Draw the hill in the dirt",
+  "All ten fingers are up and there are still years to count. What will he see in that time?",
+  "You sketch Antum and the hill Shim. A brush of your hand rubs out one side.",
+  "What happened to the people in each year you counted now becomes the record Mormon will engrave.",
+  "The drawing is long gone. The names of Antum and the hill Shim remain.",
+  "War spreads across the land. Mormon knows it is time to move the records.",
+  "At eleven Mormon traveled with his father to Zarahemla. Buildings filled the land and people were as many as grains of sand."
+ ],
+ "e8q1": [
+  "What to keep",
+  "Records of many generations lie before Mormon. There is far too little room to copy them all.",
+  "As you look through what he will give his son Moroni where will you begin?",
+  "Read the small plates",
+  "Trace the keepers’ names",
+  "On the small plates you find Nephi’s prophecies from long ago. What came next?",
+  "At the end of the record of Nephi who left Jerusalem you find his younger brother Jacob’s name.",
+  "Mormon adds the small plates to his record. Their prophecies touched him deeply.",
+  "The finger that traced Nephi and Jacob now reaches a father and son. Mormon and Moroni.",
+  "Soon Mormon dies. In the lines his son writes next you can feel his grief.",
+  "Mormon found small plates covering years he had already described. He kept them without fully knowing why both accounts would matter."
+ ],
+ "e8q2": [
+  "His father’s hand",
+  "Torches draw near. Moroni needs shelter for himself and the plates his father gave him.",
+  "Could there be a resting place beyond the fallen tree? You peer into the dark.",
+  "Find a path out of the light",
+  "Follow the sound of water",
+  "Each time the light moves aside a shadow just big enough for one person forms behind a tree.",
+  "The wind drops but a murmur remains. Water runs between the stones beneath your feet.",
+  "The torches fade. In the shadows your fingers feel the depth of the letters his father carved.",
+  "You sit by the water and dry your hands. Under your fingertips his father’s words remain.",
+  "Moroni also preserves letters his father sent him while he was alive.",
+  "After shortening the story of Jared’s people Moroni thought his work was done. Still alive he chose to add a few more lines."
+ ],
+ "e8q3": [
+  "Beyond the last line",
+  "The hand engraving the plates stops. Who is Moroni addressing one last time?",
+  "Before you stand at the stone box recall one moment from this long journey.",
+  "Recall the first barge",
+  "Remember Mormon at ten",
+  "Even on a stormy sea the small stones at both ends of the barge lit up faces in the dark.",
+  "The child who seemed too young to keep a record grew up and gave these plates to his son.",
+  "One by one the rays of light vanish inside the stone box. You can still see that tiny light at sea.",
+  "The stone box closes. Someday a ten-year-old might open this record and meet Mormon.",
+  "The farewell Moroni sent into the distant future has finally reached you.",
+  "Moroni first asked those who receive this record to remember how merciful the Lord has been from long ago until today."
+ ],
+ "echo": {
+  "e0q1": [
+   "You sealed the gap between the planks. Now you miss that thread of sunlight. Can you keep the sea out and let the light in?",
+   "The door fits perfectly. A child knocks from inside. Why is it night already when the sun is still up?"
+  ],
+  "e0q2": [
+   "A bowl rolls with the waves. You wrap it in the cloth that held the stones. All eight folds are still there.",
+   "Even as the barge tilts two lights shine fore and aft. You turn to face the spots you marked on the ground."
+  ],
+  "e1q1": [
+   "This time you count the bends in reverse. Just past the place where the brothers waited you spot a familiar gate.",
+   "A cart rattles through the gate. Those wheels creaked just like that the night Zoram joined you."
+  ],
+  "e1q3": [
+   "You bend a branch as you did for the bow. One little bow fed the family. Now they need a ship to carry them all.",
+   "With the eye that picked a straight arrow shaft you search the woods. Straight trunks grow right down to the sea."
+  ],
+  "e2q0": [
+   "On launch day you searched for a channel. Now you follow a stream uphill in search of drinking water.",
+   "You clear a path as you did to roll logs for the ship. This time there will be a home at the end of it."
+  ],
+  "e2q2": [
+   "You remember the night you wrote Sherem’s first and last words side by side. A long night awaits Jacob’s son too.",
+   "You once opened the scriptures beside Jacob. In the woods his son Enos is also remembering his father’s words."
+  ],
+  "e3q0": [
+   "In Ether’s cave you cushioned the plates with your robe to keep them quiet. After all these years who will lift them now?",
+   "Remember the scrape of metal lost in the wind at the cave? Strange footsteps approach the land where that sound fell silent."
+  ],
+  "e3q2": [
+   "Many heard Abinadi’s answer at court. Today you enter the woods to find Alma who wrote it down.",
+   "Remember the young priest who looked up that day? Word has come that you can hear Alma in the woods by the spring."
+  ],
+  "e3q3": [
+   "Those who shared a load by the water have gone. Inside the city busy hands pack for their neighbors as well.",
+   "You remember the forest path that let even the last family catch up. Limhi’s people need a way out for everyone too."
+  ],
+  "e4q1": [
+   "The servant you helped up by the water stands before the king. At the king’s next question that trembling voice grows clear.",
+   "Back from the slope the servants finish telling the king about the flock. He looks at the empty doorway. Where is Ammon?"
+  ],
+  "e5q2": [
+   "The swords in that deep pit still lie buried. The young men in line today are the sons of those who buried them.",
+   "You once took that heavy bundle of swords. Today those parents wrap their empty hands around their sons’ shoulders."
+  ],
+  "e6q2": [
+   "For five years you have watched the sunset you saw from the wall. Today the sun touches the ridge and no one can look away.",
+   "You trace the stars you learned while seeking a new one. Today people look up before the first star even appears."
+  ],
+  "e7q1": [
+   "The hand that held your sleeve in the dark waves to you today. Someone has saved you a place in front of the temple.",
+   "Two claps ring out by the temple. For three days in the dark that signal helped you find each other."
+  ],
+  "e7q2": [
+   "The path you made through the crowd opens again. This time two people walk in holding someone up between them.",
+   "Those who passed your signal to the back raise their arms again. They need the crowd to make way for a stretcher."
+  ],
+  "e8q1": [
+   "The years you counted on your fingers at ten now turn like pages as you lift each plate. Some years need more than a whole plate.",
+   "One touch erased the hill Shim in the dirt. The plates from that hill still bear clear words written centuries ago."
+  ],
+  "e8q2": [
+   "The voices of people you read about on the small plates now travel with Moroni too.",
+   "You trace the names of the record keepers again. There is no name yet after Moroni’s."
+  ],
+  "e8q3": [
+   "In your mind you unfold the cloth you folded in eight. At each move of your finger two points of light come alive.",
+   "You marked two spots at the ends of a barge. Even after all these scenes you can close your eyes and see them both.",
+   "On both hands you counted the years ten-year-old Mormon had to wait. Now only his son’s last line remains.",
+   "You remember drawing the hill Shim in the dirt. Before you stands another hill where the record will be hidden."
+  ]
+ }
+}
