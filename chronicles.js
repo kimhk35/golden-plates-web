@@ -363,7 +363,39 @@ for(const event of ['pointercancel','lostpointercapture'])picture.addEventListen
 });
 window.addEventListener('blur',cancelSwipe);
 art.addEventListener('close',()=>{delete $('strip').dataset.era;cancelSwipe()});
+// The title card starts at 62 s. Its star is at 30% of the picture height.
+// Keep the question in the sky above it. The timed voice captions stay below the picture.
+const closingQuestions = {
+  ko: '오늘의 선택은 어떤 이야기로 남을까요?',
+  en: 'What story will your choices tell?',
+  es: '¿Qué historia contarán tus decisiones?',
+  fr: 'Quelle histoire raconteront vos choix ?',
+  de: 'Welche Geschichte erzählt deine Wahl?',
+  ja: '今日の選択はどんな物語になるでしょう？',
+  'zh-Hant': '你今天的選擇會寫下怎樣的故事？',
+  tl: 'Anong kuwento ang lilikhain ng pasiya mo?',
+  ru: 'Какую историю расскажет твой выбор?',
+  vi: 'Lựa chọn hôm nay sẽ viết nên câu chuyện nào?'
+};
+function syncQuestion(video, layer) {
+  const left = (Number.isFinite(video.duration) ? video.duration : 69.5) - video.currentTime;
+  const show = !video.ended && video.currentTime >= 63 && left <= 5.25 && left > 0;
+  if (show === layer.hidden) layer.hidden = !show;
+  if (!show) return;
+  const phase = Math.min(1, (5.25 - left) / .85, left / .8);
+  layer.style.setProperty('--reveal', String(phase));
+  layer.classList.toggle('running', !video.paused && !video.seeking);
+}
+
 const cinema=$('cinema'), film=$('film');
+const filmPrint=document.createElement('div'), question=document.createElement('div');
+filmPrint.className='intro-print';
+question.className='intro-question';
+question.hidden=true;
+question.setAttribute('aria-live','polite');
+question.append(document.createElement('span'));
+film.replaceWith(filmPrint);
+filmPrint.append(film,question);
 const viewer=cinema.querySelector('.viewer'), caption=$('filmCaption');
 const cc=$('filmCC'), expand=$('filmExpand');
 let activeTrack=null;
@@ -373,6 +405,7 @@ function captionText(cue){
 }
 function syncCaption(){
   if(!activeTrack)return;
+  syncQuestion(film,question);
   const track=activeTrack.track;
   // Hidden keeps the VTT clock active without painting over the picture.
   if(track.mode!=='hidden')track.mode='hidden';
@@ -387,9 +420,10 @@ function clearCaption(){
     activeTrack=null;
   }
   caption.textContent='';
+  question.hidden=true;
   delete caption.parentElement.dataset.reserve;
 }
-for(const event of ['seeked','loadedmetadata','timeupdate','play','pause','ended'])film.addEventListener(event,syncCaption);
+for(const event of ['seeking','seeked','loadedmetadata','durationchange','timeupdate','play','pause','ended'])film.addEventListener(event,syncCaption);
 film.textTracks.addEventListener('change',syncCaption);
 cc.onclick=()=>{
   cc.setAttribute('aria-pressed',String(cc.getAttribute('aria-pressed')!=='true'));
@@ -426,7 +460,8 @@ function openFilm(lang) {
   if(cinema.open&&film.getAttribute('src')===source)return;
   film.pause();
   clearCaption();
-  caption.lang=film.lang=lang;
+  caption.lang=film.lang=question.lang=lang;
+  question.firstElementChild.textContent=closingQuestions[lang]||closingQuestions.en;
   cc.setAttribute('aria-label',local('자막','Captions'));
   cc.title=cc.getAttribute('aria-label');
   expanded(cinema.classList.contains('expanded'));
