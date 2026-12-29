@@ -1,0 +1,395 @@
+{
+  "last": [
+    "Eine Stimme durchdrang das Dunkel wie der Schein auf den Gesichtern im Boot. Diesmal las ich die erste Zeile.",
+    "Ein leuchtender Stein zeigte mir das Gesicht gegenüber im Boot. Heute rückte ich zur Seite und wir saßen nebeneinander.",
+    "Was Mormon mit zehn Jahren hörte, erzählte ich einem Kind. Ein kleiner Finger zeigte auf die nächste Zeile.",
+    "Die einem Zehnjährigen anvertrauten Aufzeichnungen liegen auf unseren Knien. Die kleine Hand am Rand blättert zuerst um."
+  ],
+  "labels": {
+    "title": "Meine Platten",
+    "decide": "Was tust du jetzt?",
+    "fiction": "Deine Entscheidung",
+    "reminder": "Unterwegs",
+    "engrave": "Diese Erinnerung eingravieren",
+    "saved": "Eingravierte Erinnerung",
+    "hint": "Wähle eine Szene je Epoche. Du siehst sie in der nächsten Epoche und am Ende wieder.",
+    "last": "Erinnerungen aus neun Epochen",
+    "first": "Deine erste Wahl",
+    "second": "Dein nächster Schritt",
+    "read": "Aufzeichnungen öffnen",
+    "eras": "Epoche wählen",
+    "prev": "Vorige Epoche",
+    "next": "Nächste Epoche"
+  },
+  "closing": [
+    "Als die Wellen verstummten",
+    "Ein Gesicht in der Wildnis",
+    "Platz auf den kleinen Platten",
+    "Ein Versprechen am Wasser",
+    "Im Haus eines Fremden",
+    "Hände ohne Waffen",
+    "Warten auf das Morgenlicht",
+    "Nachbarn am zerstörten Weg",
+    "Wer die nächste Zeile liest"
+  ],
+  "e0q0": [
+    "Eine Wolke schluckt den Lichtstrahl. Berans Daumen muss nun auf dem Spalt bleiben.",
+    "Das Seil franst aus. Beran hält den Daumen auf die breite Seite des Rahmens.",
+    "Mit Kohle markieren",
+    "Einen Faden anknoten",
+    "Mit Kohle zeichne ich Berans Daumen nach. Auf dem Holz bleibt eine schwarze Mondsichel.",
+    "Ich knote dort eine Faser aus dem Seil fest. Beran findet den Knoten sogar mit geschlossenen Augen.",
+    "Die schwarze Sichel am Rumpf erinnert mich an Berans Daumen.",
+    "Im Dunkeln fanden meine Finger immer zuerst den winzigen Knoten."
+  ],
+  "e0q1": [
+    "Ein Stein rollt über das gefaltete Tuch. Ein Kind gegenüber streckt beide Hände aus.",
+    "Ein Stein rollt in die Kerbe am Bug. Ein Kind will auch einmal Steine tragen.",
+    "Die Hände aneinanderlegen",
+    "Steine paarweise legen",
+    "Unsere Hände bilden eine Brücke. Auf der kleinsten Hand ruht der Stein einen Augenblick.",
+    "Zu jedem meiner Steine legt das Kind einen zweiten. Die letzten beiden klacken gleichzeitig.",
+    "Ein Stein hat mitten auf einer winzigen Hand eine Pause gemacht.",
+    "Beim Klacken der beiden Steine trafen sich unsere Blicke."
+  ],
+  "e0q2": [
+    "Das doppelte Stampfen verstummt. Die Luke ist zu. In der Ecke singt jemand immer nur die erste Zeile.",
+    "Der Handschatten sinkt. Die Luke ist zu. Eine Stimme im Schatten stockt immer nach der ersten Zeile.",
+    "Die nächste Zeile summen",
+    "Auf einen leeren Krug klopfen",
+    "Beim letzten Ton kippt meine Stimme. Aus der Ecke kommt ein Lachen. Wir setzen etwas tiefer neu an.",
+    "Ich klopfe mit drei Fingern auf den Krug. Auf der anderen Seite antwortet ein Krug im gleichen Takt.",
+    "Meine Stimme kippte und wir fingen lachend noch einmal an.",
+    "In jener Nacht antworteten sich zwei leere Krüge zwischen den Wellen."
+  ],
+  "e0q3": [
+    "Unter den aufgefangenen Kieseln liegt ein dünner Stein. Ohne ihn kippen alle Platten.",
+    "Der Wind holt Atem. Ein dünner Stein unter den Platten rutscht langsam heraus.",
+    "Mit der Schulter abstützen",
+    "Einen flachen Kiesel einlegen",
+    "Ein kaltes Gewicht liegt auf meiner Schulter. Ether nimmt die erste Platte in beide Hände.",
+    "Ich schiebe den Kiesel neben den losen Stein. Die Platten wanken kurz. Ether atmet aus.",
+    "In der Höhle spürte meine Schulter zum ersten Mal das Gewicht weniger Zeilen.",
+    "Das lauteste Geräusch in der Höhle war Ethers Seufzer."
+  ],
+  "e1q0": [
+    "Das Dach des Speichers wirft Schatten auf die Gasse. Ein umgekippter Krug versperrt den Weg.",
+    "Das Knarren verstummt kurz. Ein leerer Krug rollt mitten in die stille Gasse.",
+    "Den Krug aufstellen",
+    "An der Mauer entlanggehen",
+    "Ich hebe den Krug an. Eine Eidechse schießt darunter hervor. Fast schreie ich auf.",
+    "Die Hand an der Mauer schiebe ich mich seitwärts voran. Erst hinter der Ecke hole ich wieder Luft.",
+    "In dieser Nacht erschrak eine kleine Eidechse in der Gasse noch mehr als ich.",
+    "Erst hinter der Ecke konnte ich endlich lange ausatmen."
+  ],
+  "e1q1": [
+    "Ein Kind zeichnet einen Kreis ans gemalte Feuer. Das ist der Mühlstein. Er muss zu Hause bleiben.",
+    "Ein Kind neben mir dreht in der Luft einen Mühlstein. Der echte ist zu groß für die Reise.",
+    "Den Stein zum Spaß mitdrehen",
+    "Unser erstes Brot zeichnen",
+    "Wir wechseln uns ab und stoßen mit den Schultern zusammen. Das Kind lacht. Genau wie daheim!",
+    "Ich zeichne ein handgroßes Brot und teile es entzwei. Das Kind zieht noch einen Strich für sein Geschwisterchen.",
+    "Beim Drehen des unsichtbaren Mühlsteins stießen unsere Schultern zusammen.",
+    "Ein zusätzlicher Strich auf dem gezeichneten Brot ließ ein Stück für das kleine Geschwisterchen übrig."
+  ],
+  "e1q2": [
+    "Ich drehe mich mit dem Ast um. Sams Gewand hängt zwischen Felsen fest. Er trägt einen Armvoll Holz.",
+    "Ich hebe den Pfeilschaft auf. Sam bleibt stehen. Beim Ablegen des Holzes blieb sein Gewand am Fels hängen.",
+    "Den Stoff befreien",
+    "Die Last teilen",
+    "Ich löse den Stoff vorsichtig. Auf der Suche nach einem Riss zeigt mir Sam einen Dorn im Gewand.",
+    "Ich nehme die Hälfte. Sam dreht sich frei. Der Pfad ist zu schmal für uns beide nebeneinander.",
+    "Ein winziger Dorn hielt den Stoff fest. Er war kürzer als ein Fingernagel.",
+    "Mit geteiltem Holz gingen Sam und ich hintereinander über den schmalen Pfad."
+  ],
+  "e1q3": [
+    "Wasser sprudelt unter meinen Füßen aus dem Sand. Von beiden Seiten steigt die Flut.",
+    "Meerwasser sickert unter die Stämme. Schaum bedeckt den eben noch trockenen Sand.",
+    "Die Wasserlinie markieren",
+    "Von oben beobachten",
+    "Dreimal versetze ich den Stein. Kurz davor machen die Wellen schließlich kehrt.",
+    "Vom Hügel aus sehe ich zwei Wasserarme heranströmen. Im Nu wird der Sand zur Insel.",
+    "An der Flutlinie blieb der dreimal versetzte Stein stehen.",
+    "Vom Hügel aus sah ich einen Sandstreifen zur Insel werden."
+  ],
+  "e2q0": [
+    "Regen fällt auf den frisch verlegten Stein. Mitten auf dem Weg spiegelt sich der Himmel in einer Pfütze.",
+    "Regen rinnt über den geräumten Boden. Genau in der Radspur bildet sich eine Pfütze.",
+    "Seitlich eine Rinne ziehen",
+    "Kies feststampfen",
+    "Wasser rieselt durch die kleine Rinne. Am Ende der Senke winkt Mira. Das Wasser ist angekommen!",
+    "Mira und ich stampfen abwechselnd. Es spritzt immer weniger Schlamm. Zuletzt bleiben nur unsere Spuren.",
+    "Am Ende meiner mit dem Finger gezogenen Rinne winkte Mira.",
+    "Zwei Paar Fußspuren im Regen waren das erste Muster auf unserem Weg."
+  ],
+  "e2q1": [
+    "Mein Nachbar liest meinen Satz über Scherems Behauptung. Weiter hinten sieht man kein Wort.",
+    "Schatten fallen auf die offenen Schriften. Hinten sehen die Leute selbst auf Zehenspitzen nichts.",
+    "Nach hinten gehen",
+    "Die Zeilen mit dem Finger zeigen",
+    "Ich sehe nur Schultern. Vor mir tritt jemand zur Seite und gibt den Blick frei.",
+    "Jemand liest laut die Zeilen unter meinem Finger. Von hinten bittet eine Stimme um eine Wiederholung.",
+    "Ich sah nur Rücken. Dann trat jemand einen halben Schritt zur Seite.",
+    "Von hinten hörte ich die Bitte um eine Wiederholung der letzten Zeile."
+  ],
+  "e2q2": [
+    "Ich denke über das Wort Freude nach. Trockenes Laub raschelt unter meinen Füßen. Im Wald wird es dunkel.",
+    "Ich zähle die Menschen in der Ferne. Kaum noch erkenne ich die Blätter über den Spuren.",
+    "Mit geschlossenen Augen lauschen",
+    "Durch das Laub hinaufsehen",
+    "Zuerst höre ich meinen Atem. Er wird ruhiger. Jetzt höre ich sogar fernes Wasser rauschen.",
+    "Ein Stern leuchtet zwischen den Zweigen. Viel später schaue ich durch dieselbe Lücke. Er ist weitergezogen.",
+    "Hinter meinem Atem hörte ich im Wald das ferne Wasser rauschen.",
+    "In jener langen Nacht sah ich einen Stern zwischen zwei Zweigen vorbeiziehen."
+  ],
+  "e2q3": [
+    "Eine Bö fegt über den freien Weg. Das erste Blatt mit den Worten des Königs bleibt am Zeltseil hängen.",
+    "Die Vorleser warten. Der Wind reißt das erste Blatt mit. Kopfüber flattert es am Zeltseil.",
+    "Das Zeltseil lockern",
+    "Eine Stange mit Stoff umwickeln",
+    "Ich lockere den Knoten. Das Seil sinkt. Zwei Hände greifen aus dem Zelt und fangen das Blatt auf.",
+    "Mit der weichen Spitze hebe ich das Blatt an. Es bläht sich wie ein Segel und sinkt in meine Arme.",
+    "Ich lockerte das Seil und zwei Hände griffen aus dem Zelt nach dem Blatt.",
+    "Auf dem Feld blähten sich die Worte des Königs wie ein Segel in meinen Armen."
+  ],
+  "e3q0": [
+    "Regen fällt auf die Platte unter der Klinge. Wie merkst du dir die Fundstelle?",
+    "Schlamm füllt die Zeichen zwischen den Steinen. Wie hältst du die Fundstelle fest?",
+    "Die Mauer zeichnen",
+    "Die Schritte zählen",
+    "Du zeichnest noch einen schiefen Stein ein. Genau darunter entdeckt ein Gefährte eine weitere goldene Ecke.",
+    "Alle drei Schritte stößt dein Fuß an einen Stein. Unter der Mauer verläuft eine Treppe.",
+    "Der Regen verwischte die Zeichnung. Nur der schiefe Stein blieb deutlich.",
+    "Alle drei Schritte stieß mein Fuß auf eine alte Stufe."
+  ],
+  "e3q1": [
+    "Im stillen Palast hörst du draußen ein Flüstern. Jemand hat ein Wort verpasst.",
+    "Du trittst zurück und beobachtest den jungen Priester. Jemand zupft an deinem Ärmel. Was hat er gesagt?",
+    "An der Tür Platz machen",
+    "Das Gehörte durchgehen",
+    "Du rückst eine Handbreit zur Seite. Ein Gesicht erscheint. Alle halten bis zum Satzende den Atem an.",
+    "Für jeden Gedanken knickst du einen Finger ein. Beim fehlenden Wort halten beide Hände inne.",
+    "Eine Handbreit genügte und die Stimme drang bis vor die Tür.",
+    "An der Tür hatten wir beide denselben Finger eingeknickt."
+  ],
+  "e3q2": [
+    "Ihr geht nebeneinander. Ein Faden streift deinen Fuß. Vor euch löst sich die Sandale eines Kindes.",
+    "Ein Kind hält in der Wegbiegung an. Ein Dorn hat einen losen Faden seiner Sandale erwischt.",
+    "Ein neues Band flechten",
+    "Den Fuß in Stoff wickeln",
+    "Das Kind zieht den Faden mit den Zähnen straff. Mit dem neuen Band stampft es zweimal auf.",
+    "Du verknotest den Stoff über der Ferse. Nur ein Fuß raschelt leise.",
+    "Zwei kleine Schritte auf dem Waldweg prüften das neue Band.",
+    "Bei jedem zweiten Schritt raschelte der Stoff im Wald."
+  ],
+  "e3q3": [
+    "Zwei folgen deinem Zeichen und halten an der Ecke an. Aus ihrem Sack rieselt Korn.",
+    "Hinter den letzten beiden glänzen Körner. Die Naht des Sacks ist geplatzt.",
+    "Die offene Ecke zubinden",
+    "Den Sack umdrehen",
+    "Du bindest einen fingerdicken Knoten. Kein Korn fällt mehr. Beide gehen im Gleichschritt.",
+    "Aus dem Loch oben ragt nun eine Gerstenähre. Die beiden lächeln einander zu.",
+    "Ein winziger Knoten rettete in der langen Nacht einen ganzen Sack.",
+    "Selbst im Dunkeln schwankte eine Gerstenähre zwischen den beiden."
+  ],
+  "e4q0": [
+    "Ein Lamm blökt im Schilf. Der Diener kommt näher und es verstummt. Was hilft?",
+    "Jetzt verstehst du die Kreise des Mutterschafs. Hinter dem Schilf blökt es leise. Was hilft?",
+    "Das Schilf teilen",
+    "Alle zurückbitten",
+    "Du und der Diener haltet die Halme auseinander. Zwei schwarze Nasen schnuppern durch die Lücke.",
+    "Die Leute weichen zurück. Ihre Schatten verlassen das Wasser. Ein Schaf wagt sich ans Ufer.",
+    "Ich sehe noch die beiden schwarzen Nasen im Schilf vor mir.",
+    "Unsere Schatten wichen vom Wasser. Erst dann kam das Schaf ans Ufer."
+  ],
+  "e4q1": [
+    "Ein Kind ahmt den Blick des Königs nach und schaut hinaus. Hört die Großmutter das von so weit her?",
+    "Ein Kind schaut zum Himmel und winkt seiner Großmutter. So weit trägt die Geschichte nicht.",
+    "Mit dem Kind zu ihr gehen",
+    "Eine Gasse öffnen",
+    "Das Kind klettert auf ihren Schoß und erzählt. Sogar die Stimme des Königs trifft es gut.",
+    "Die Menge weicht auseinander. Die Großmutter streckt den Arm aus und das Kind führt sie zur Tür.",
+    "An jenem Tag klang die Stimme des Königs vom Schoß der Großmutter.",
+    "Durch die Gasse erreichte ein faltiger Arm das Kind."
+  ],
+  "e4q2": [
+    "Dein Nachbar hat die zweiundvierzig Tage abgezählt. Lärm übertönt Amuleks Antwort.",
+    "Jeder Zeuge gibt die Antwort anders wieder. Dein Nachbar fragt nach Amuleks genauen Worten.",
+    "Auf die nächsten Worte warten",
+    "Auf die Hand mit Silber zeigen",
+    "Ihr verstummt. Auch die erste Reihe wird still. Diesmal hört ihr Amulek bis zum letzten Wort.",
+    "Dein Nachbar stellt sich auf die Zehenspitzen. Das Silber liegt noch in der ausgestreckten Hand.",
+    "Wir schwiegen und hörten endlich einen ganzen Satz.",
+    "So viele Worte gingen hin und her. Das Silber blieb in derselben Hand."
+  ],
+  "e4q3": [
+    "Deine Hand findet altes Leder in der Erde. Der Riemen band die Schwerter zusammen. Wozu taugt er jetzt?",
+    "Jemand legt sein Schwert ab und reicht dir den langen Lederriemen vom Bündel.",
+    "Dem Krug einen Griff geben",
+    "Den Tragekorb flicken",
+    "Du legst den Riemen doppelt. Jetzt können zwei den Krug heben. Das erste Wasser fließt über erdige Hände.",
+    "Du flichtst den Riemen in den Boden. Der Mann hat sein Schwert abgelegt und schultert nun den vollen Korb.",
+    "Wir trugen zu zweit Wasser am alten Schwertriemen.",
+    "Das Leder gab die Schwerter frei und hielt nun die Erde."
+  ],
+  "e5q0": [
+    "Der Jubel verklingt. Ein Kind schreibt den letzten Buchstaben in den Sand. Der Wind verwischt die Striche.",
+    "Ein Kind hockt am Hang und schreibt die letzte Zeile ab. Der Wind trägt den letzten Buchstaben davon.",
+    "Mit den Händen abschirmen",
+    "Kieselsteine auslegen",
+    "Zwischen deinen Händen gelingt der letzte Strich. Das Kind malt den Buchstaben noch einmal in seine Hand.",
+    "Das Kind setzt einen weißen Stein ans Ende. Von oben sieht der Buchstabe so groß aus wie ein Fuß.",
+    "Noch vor dem nächsten Windstoß stand der Buchstabe auf der Kinderhand.",
+    "Ein großer Buchstabe mit weißem Schlussstein blieb am Hang."
+  ],
+  "e5q1": [
+    "Über dem Wall siehst du Dächer. Du schüttest Erde auf und die Hälfte jeder Schaufel rollt zurück.",
+    "Du füllst die Lücke. Trockene Erde rinnt unter deinen Füßen weg. Was hält sie fest?",
+    "Eine Stufe abstechen",
+    "Etwas Wasser einmischen",
+    "Du stichst eine kleine Stufe ab. Die Erde bleibt dort hängen und trägt die nächste Ladung.",
+    "Etwas Wasser färbt die Erde dunkel. Du drückst die Hand hinein. Jede Linie zeichnet sich ab.",
+    "Mit einer kleinen Stufe begann der Wall wieder zu wachsen.",
+    "Unter der Mauer blieben meine Handlinien noch eine Weile in der Erde."
+  ],
+  "e5q2": [
+    "Der Griff bebt stärker. Dein Nachbar klopft auf seinen Schild. Er denkt an seine Mutter.",
+    "Die letzte Antwort kommt zurück. Dein Nachbar klopft leise auf seinen Schild und spricht von seiner Mutter.",
+    "Den Takt mitklopfen",
+    "Nach den Klängen daheim fragen",
+    "Es ist der langsame Takt seiner Mutter beim Brotkneten. Ihr klopft gemeinsam. Seine Schultern entspannen sich.",
+    "Er spricht seinen Namen wie seine Mutter jeden Morgen. Beim zweiten Mal klingt seine Stimme klarer.",
+    "Im Schild klang der Takt zweier Hände beim Brotkneten.",
+    "Mitten in den Reihen steckte in einem Namen ein ganzer Morgen daheim."
+  ],
+  "e5q3": [
+    "Hinter der gebeugten Gestalt steht ein Kind auf einem Bein. Seine Sandale klemmt unten an der Mauer.",
+    "Alle stehen auf. Nur ein Kind tastet an der Mauer. Eine Sandale klemmt zwischen den Steinen.",
+    "In den Spalt greifen",
+    "Das Kind auf den Rücken nehmen",
+    "Das Kind drückt die befreite Sandale an sich. Es zieht auch die andere aus und folgt dir barfuß.",
+    "Kleine Arme umschlingen deinen Hals. Ein Finger zeigt über deine Schulter zur Familie.",
+    "Beide Sandalen an der Brust ging das Kind barfuß und lautlos.",
+    "In jener Nacht wies mir ein kleiner Finger über meiner Schulter den Weg."
+  ],
+  "e6q0": [
+    "An der Ecke ruft jemand von fünf rennenden Männern. Neben dir heißt es schon sie hätten den Richter getötet.",
+    "Die fünf Männer erzählen vom Grund für ihren Lauf. Hinten heißt es schon sie seien auf der Flucht gefasst worden.",
+    "Nach der Laufrichtung fragen",
+    "Den ersten Rufer suchen",
+    "Eine Frau zeigt mit der Schuhspitze auf den Richterstuhl. Genau dorthin sind sie gerannt.",
+    "Am Eingang der Gasse hebt ein Junge die Hand. Er sah fünf Männer laufen. Was dann geschah weiß er nicht.",
+    "Ich sehe noch die abgewetzte Schuhspitze vor mir. Sie zeigte zum Richterstuhl.",
+    "Der Junge sprach auch von den Grenzen seines Wissens. Seine Hand blieb lange oben."
+  ],
+  "e6q1": [
+    "Ein Kind am Schattenrand möchte sich messen lassen. Wird es in fünf Jahren an den Stein reichen?",
+    "Ein Kind schaut hoch und zeigt auf einen Stein weit oben in der Mauer. Bin ich in fünf Jahren so groß?",
+    "Eine Schnur auf Kopfhöhe knoten",
+    "Das Kind auf meine Füße stellen",
+    "Du knotest die Schnur über seinem Kopf. Das Kind hätte gern viel Schnur über dem Knoten zum Hineinwachsen.",
+    "Kleine Füße stellen sich auf deine. Von hier oben kann das Kind den Arm ausstrecken und an den Stein klopfen.",
+    "Das Kind wollte über dem Knoten Platz für fünf Jahre Wachstum lassen.",
+    "Zwei staubige Abdrücke auf meinen Füßen waren das Maß unserer gemeinsamen Größe."
+  ],
+  "e6q2": [
+    "Drinnen fragt eine leise Stimme nach der Nadel. Kann man jetzt ohne Lampe einen Faden einfädeln?",
+    "Großmutter hält eine Nadel neben die kalte Lampe. Siehst du zu dieser Nachtstunde das Nadelöhr?",
+    "Die Nadel ins Licht halten",
+    "Das Fadenende zusammendrehen",
+    "Ein winziger Himmel passt ins Öhr. Großmutter fädelt auf Anhieb ein und zieht den Faden lachend wieder heraus.",
+    "Du reichst ihr den gedrehten Faden. Sie flickt einen ausgefransten Ärmel. Mitten in der Nacht ist jeder Stich zu sehen.",
+    "Ich höre Großmutter noch lachen. Sie zog den Faden für einen neuen Versuch heraus.",
+    "Ganz ohne Lampe konnte ich die neuen Stiche am Ärmel zählen."
+  ],
+  "e6q3": [
+    "Die Schafe sind längst draußen und das Gatter knarrt noch. Ein Kind vor dir schaut sich immer wieder um.",
+    "Du schulterst den Sack. Das Gatter knarrt und ein Kind bleibt stehen. So klingt unser Zuhause!",
+    "Das Knarren nachahmen",
+    "Das Gatter gemeinsam schließen",
+    "Du pfeifst einmal hoch und einmal tief. Das Kind fügt am Ende das Klacken des Riegels hinzu.",
+    "Ihr hebt das Gatter an und schließt es sacht. Eine kleine Hand zeigt durch den Spalt den Trick mit dem Riegel innen.",
+    "Noch in der Ferne genügten zwei Pfiffe. Das Kind antwortete mit dem Klacken des Riegels.",
+    "Bei der Heimkehr war die Hand von damals längst zu groß für den schmalen Spalt."
+  ],
+  "e7q0": [
+    "Dein Ärmel spannt sich plötzlich. Vor euch poltert etwas zu Boden. Wo kannst du sicher auftreten?",
+    "Kurz vor dem dritten Zeichen rollt eine zerbrochene Schale vor deine Füße. Scherben liegen im Dunkeln.",
+    "Die Scherben mit dem Schuh wegschieben",
+    "An der Wand entlanggehen",
+    "Du schiebst den Schuh über den Boden und räumst einen Streifen frei. Nackte Zehen streifen deine Ferse.",
+    "Du tastest dich an der Wand entlang. Bei jeder Vertiefung rufst du die Zahl der übrigen Schritte nach hinten.",
+    "Wer mir folgte konnte ich nicht sehen. Die Wärme an meiner Ferse blieb mir in Erinnerung.",
+    "Die mit den Händen erlernten Konturen der Wand wurden im Dunkeln zu unserer Karte."
+  ],
+  "e7q1": [
+    "Ein Stock fällt mitten auf den Weg. Sein Besitzer bückt sich danach. Hinter ihm drängen schon die nächsten heran.",
+    "Die letzte Reihe setzt sich in Bewegung. Ein Stock rollt durch die Menge. Eine ausgestreckte Hand greift ins Leere.",
+    "Den Stock aufrecht zurückreichen",
+    "Neben dem Besitzer Platz schaffen",
+    "Du drehst den Griff nach oben. Die Finger schließen sich darum. Die Spitze klopft im Hof wieder im Takt der Schritte.",
+    "Du stellst dich quer und lenkst die Menschen vorbei. Der Besitzer hebt in Ruhe seinen Stock auf und richtet sich auf.",
+    "Zwischen all den Schritten höre ich noch den Takt des Stocks auf Stein.",
+    "Für einen Moment gab es im Hof Platz für einen Menschen in seiner ganzen Größe."
+  ],
+  "e7q2": [
+    "Ein Schuh landet vor Großvaters Fuß auf dem nächsten Stein. Weiter vorn hüpft ein Kind auf einem Bein.",
+    "Nun ist die Sicht frei. Ein anderes Kind hat einen Schuh verloren. Er ist bis zu Großvaters Füßen gerollt.",
+    "Den Schuh von Hand zu Hand reichen",
+    "Dem Kind den Weg freimachen",
+    "Der kleine Schuh segelt über die Köpfe. Das Kind fängt ihn auf und stampft zur Antwort mit beiden Füßen.",
+    "Die Reihen öffnen sich. Das Kind hüpft heran. Großvater dreht den Schuh mit der Fußspitze zum Kind.",
+    "So viele Hände ließen einen kleinen Schuh über unseren Köpfen schweben.",
+    "Ich sehe noch Großvaters Fuß vor mir. Er drehte den Schuh zum Kind."
+  ],
+  "e7q3": [
+    "Während du eine weitere Schale holst erlischt das Herdfeuer. Aus dem Nachbarhaus steigt Rauch auf.",
+    "Beim Korntragen erfährst du vom kalten Herd. Nebenan steht der Topf gerade erst auf dem Feuer.",
+    "Korn zu den Nachbarn bringen",
+    "Ein Stück Glut holen",
+    "Die Nachbarin hebt den Deckel ab. Mit dem zusätzlichen Korn reicht das Wasser an ihrem Messfinger ein Glied höher.",
+    "Du holst Glut im Boden eines zerbrochenen Krugs. Ihr legt trockenes Gras darauf und blast abwechselnd. Es brennt.",
+    "Eine Portion für einen Menschen mehr maß genau ein Fingerglied.",
+    "Der Rauch zweier Abendessen stieg aus demselben Stück Glut auf."
+  ],
+  "e8q0": [
+    "Noch vor dem Ende des Zählens kommt Wind auf. Wird sich ein Zehnjähriger morgen an diesen Tag erinnern?",
+    "Der Wind verwischt auch den halben Berg im Staub. Kannst du den Tag mit geschlossenen Augen zurückholen?",
+    "Dem ersten Geräusch nachspüren",
+    "Eine Farbe des Tages wählen",
+    "Zuerst das Klirren zweier Schalen am Morgen. Dann das Gesicht der Person mit beiden Schalen in einer Hand.",
+    "Du wählst das aprikosenfarbene Abendlicht auf der Wand. Im Licht erscheint auch die Gestalt an der Wand wieder.",
+    "Das Klirren der Schalen brachte mir ein Gesicht von einem fernen Morgen zurück.",
+    "Die Farbe auf der Wand hatte auch die Umrisse eines Menschen bewahrt."
+  ],
+  "e8q1": [
+    "Hinter der Prophezeiung verschwimmen die Zeichen im sinkenden Licht. Noch ist ein wenig Sonne da.",
+    "Unter Jakobs Namen zieht sich ein feiner Strich hin. Du beugst dich vor und dein Schatten verschluckt die Schrift.",
+    "Die Platte schräg halten",
+    "Die Augen vor dem Glanz schützen",
+    "Du hebst den Rand leicht an. Abendlicht sammelt sich in den Rillen. Eine Zeile schließt an die nächste an.",
+    "Du beschattest deine Augen. Ein haarfeiner Spalt trennt zwei Striche. Eben sahen sie noch wie ein Zeichen aus.",
+    "Ein leichtes Neigen der Platte verband zwei unterbrochene Zeilen.",
+    "Über der Suche nach einer winzigen Lücke in der Schrift sah ich die Sonne untergehen."
+  ],
+  "e8q2": [
+    "Im Schatten verfängt sich das Tuch um die Platten an einem Dorn. Ein Ruck könnte den trockenen Zweig brechen.",
+    "Beim Abstieg zum Wasser bleibt das Tuch an einem Dorn hängen. Ein Fuß steht noch auf einem Stein.",
+    "Faden für Faden befreien",
+    "Das Tuch am Zweig entlangschieben",
+    "Du hebst den Faden mit dem Fingernagel an. Ein loser Faden wickelt sich um deinen Finger und zittert im Wind.",
+    "Du schiebst das Tuch zur Spitze des Dorns und stützt den Zweig bis er lautlos an seinen Platz zurückkehrt.",
+    "Es war eine lange Nacht mit einem einzigen zitternden Faden um meinen Finger.",
+    "Meine Hand wartete bis auch das kleinste Blatt am Zweig stillstand."
+  ],
+  "e8q3": [
+    "Das Licht im Boot verblasst. Was gibst du einem Menschen beim ersten Hören dieser langen Geschichte mit?",
+    "Die Aufzeichnungen aus Kinderhänden liegen vor dir. Wie reichst du sie weiter?",
+    "Die erste Zeile vorlesen",
+    "Neben mir Platz machen",
+    "Du liest langsam. Nach dem letzten Wort holst du Luft. Neben dir liest eine Stimme die nächste Zeile.",
+    "Du schiebst die Aufzeichnungen vom Schoß zwischen euch. Du hältst ein Ende. Eine neue Hand nimmt das andere.",
+    "An meiner Atempause setzt eine andere Stimme die Geschichte fort.",
+    "Ich lasse los und die Platten kippen nicht. Jemand hält das andere Ende."
+  ]
+}

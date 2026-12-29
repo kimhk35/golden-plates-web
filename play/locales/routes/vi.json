@@ -1,0 +1,395 @@
+{
+  "last": [
+    "Một giọng nói xuyên qua bóng tối như ánh đá từng soi những gương mặt trên thuyền. Lần này tôi đọc dòng đầu tiên.",
+    "Viên đá sáng giúp tôi nhìn thấy người đối diện trên thuyền. Hôm nay tôi nhích sang để hai người ngồi cạnh nhau.",
+    "Câu chuyện Mặc Môn nghe năm mười tuổi đã đến với một em bé qua giọng tôi. Ngón tay nhỏ chỉ vào dòng tiếp theo.",
+    "Bản ghi chép được giao cho cậu bé mười tuổi nằm trên đầu gối chúng tôi. Bàn tay nhỏ giữ một mép giấy lật trang trước."
+  ],
+  "labels": {
+    "title": "Các bảng khắc của tôi",
+    "decide": "Bạn sẽ làm gì tiếp theo?",
+    "fiction": "Lựa chọn trong truyện",
+    "reminder": "Ký ức hành trình",
+    "engrave": "Khắc lại ký ức này",
+    "saved": "Ký ức đã khắc",
+    "hint": "Chọn một cảnh cho mỗi thời kỳ. Bạn sẽ gặp lại cảnh ấy ở thời kỳ sau và đoạn kết.",
+    "last": "Ký ức qua chín thời kỳ",
+    "first": "Lựa chọn đầu tiên",
+    "second": "Hành động tiếp theo",
+    "read": "Mở biên sử",
+    "eras": "Chọn thời kỳ",
+    "prev": "Thời kỳ trước",
+    "next": "Thời kỳ sau"
+  },
+  "closing": [
+    "Khi sóng lặng",
+    "Gương mặt trong vùng hoang dã",
+    "Chỗ trống trên các bảng khắc nhỏ",
+    "Lời hứa bên bờ nước",
+    "Trong nhà người lạ",
+    "Những bàn tay buông vũ khí",
+    "Đợi bình minh",
+    "Hàng xóm trên con đường đổ nát",
+    "Người đọc dòng tiếp theo"
+  ],
+  "e0q0": [
+    "Mây che mất tia sáng mảnh. Beran không dám nhấc ngón cái khỏi khe ván.",
+    "Đầu dây bắt đầu tưa. Beran giữ ngón cái trên phần rộng của khung cửa.",
+    "Đánh dấu bằng than",
+    "Buộc một sợi chỉ",
+    "Tôi lấy than vẽ theo ngón cái của Beran. Trên gỗ còn lại một vầng trăng lưỡi liềm đen.",
+    "Tôi rút một sợi từ dây thừng rồi buộc vào đó. Beran nhắm mắt vẫn tìm được nút thắt.",
+    "Vầng trăng đen bên mạn thuyền làm tôi nhớ đến ngón cái của Beran.",
+    "Trong bóng tối đầu ngón tay tôi luôn chạm nút thắt bé xíu ấy trước tiên."
+  ],
+  "e0q1": [
+    "Một viên đá lăn trên tấm vải gấp. Đứa bé đối diện đưa cả hai tay ra.",
+    "Viên đá lăn vào rãnh ở mũi thuyền. Đứa bé bên cạnh cũng muốn thử chuyển đá.",
+    "Nối hai bàn tay",
+    "Cùng xếp đá thành đôi",
+    "Những bàn tay nối thành chiếc cầu nhỏ. Viên đá dừng lại giây lát trên lòng bàn tay bé nhất.",
+    "Cứ mỗi viên tôi đặt xuống thì em lại đặt thêm một viên. Hai viên cuối chạm xuống cùng lúc.",
+    "Một viên đá từng nghỉ chân giữa lòng bàn tay nhỏ xíu.",
+    "Hai viên đá cùng kêu cạch. Tôi và em nhìn nhau."
+  ],
+  "e0q2": [
+    "Hai tiếng giậm chân vừa dứt thì nắp đóng lại. Trong góc có người cứ hát đi hát lại câu đầu.",
+    "Bóng bàn tay hạ xuống. Nắp đóng lại. Giọng hát trong bóng tối cứ ngừng sau câu đầu.",
+    "Ngân nga câu tiếp theo",
+    "Gõ nhịp vào vò nước rỗng",
+    "Tôi lạc giọng ở nốt cuối. Từ góc thuyền vang lên tiếng cười. Chúng tôi hát lại thấp hơn một chút.",
+    "Tôi gõ ba ngón tay lên vò. Một lát sau chiếc vò bên kia thuyền đáp lại đúng nhịp ấy.",
+    "Tôi lạc giọng nên cả nhóm vừa cười vừa hát lại từ đầu.",
+    "Đêm đó hai chiếc vò rỗng đáp lời nhau giữa tiếng sóng."
+  ],
+  "e0q3": [
+    "Dưới mấy viên sỏi vừa hứng được có một mảnh đá mỏng. Nếu nó tuột ra thì cả chồng bảng sẽ nghiêng.",
+    "Gió lặng đi một thoáng. Mảnh đá mỏng kê dưới các bảng đang trượt ra ngoài.",
+    "Dùng vai đỡ các bảng",
+    "Chèn một viên sỏi dẹt",
+    "Sức nặng lạnh buốt đè lên vai tôi. Ê The tranh thủ đón lấy bảng đầu bằng cả hai tay.",
+    "Tôi đẩy viên sỏi vào cạnh mảnh đá. Các bảng chao một lần. Ê The thở phào.",
+    "Trong hang ấy lần đầu vai tôi cảm nhận được sức nặng của mấy dòng chữ.",
+    "Âm thanh lớn nhất trong hang là tiếng Ê The thở ra."
+  ],
+  "e1q0": [
+    "Bóng mái nhà kho trùm lên con hẻm. Một cái vò đổ bên tường chắn lối đi.",
+    "Tiếng cót két chợt ngừng. Một chiếc vò rỗng lăn ra giữa con hẻm im ắng.",
+    "Dựng vò lên",
+    "Đi sát tường",
+    "Tôi vừa dựng vò thì một con thằn lằn bên dưới phóng ra. Suýt nữa tôi hét lên.",
+    "Tôi vịn tường đi ngang từng bước. Qua khúc rẽ mới biết mình đã nín thở từ nãy.",
+    "Đêm ấy trong hẻm có con thằn lằn còn giật mình hơn cả tôi.",
+    "Tôi nhớ hơi thở dài cuối cùng cũng thoát ra sau khúc rẽ ấy."
+  ],
+  "e1q1": [
+    "Một đứa bé vẽ vòng tròn cạnh đống lửa trong tranh. Đó là chiếc cối đá phải để lại nhà.",
+    "Đứa bé ngồi bên làm động tác xoay cối. Chiếc cối đá ở nhà to quá không mang theo được.",
+    "Cùng giả vờ xoay cối",
+    "Vẽ chiếc bánh đầu tiên",
+    "Chúng tôi thay phiên xoay đến khi vai chạm nhau. Em cười bảo ở nhà vẫn thường như thế.",
+    "Tôi vẽ chiếc bánh bằng bàn tay rồi chia đôi. Em thêm một nét nữa để dành phần cho em nhỏ.",
+    "Vai chúng tôi chạm nhau khi cùng xoay chiếc cối vô hình.",
+    "Một nét vẽ thêm trên chiếc bánh đã dành ra một phần cho đứa em nhỏ."
+  ],
+  "e1q2": [
+    "Tôi cầm cành cây quay lại. Vạt áo của Sam bị kẹt giữa hai tảng đá. Hai tay anh đầy củi.",
+    "Tôi vừa nhấc thân tên thì Sam dừng chân. Vạt áo anh mắc vào đá lúc anh định đặt củi xuống.",
+    "Gỡ vạt áo",
+    "Chia nhau bó củi",
+    "Tôi kéo nhẹ cho vạt áo tuột ra. Đang tìm chỗ rách thì Sam cho tôi xem chiếc gai mắc trên áo.",
+    "Tôi đỡ nửa bó củi. Sam xoay người gỡ áo. Đường mòn hẹp quá không đủ cho hai người đi song song.",
+    "Thứ níu chặt vạt áo chỉ là chiếc gai ngắn hơn móng tay.",
+    "Sau khi chia củi tôi và Sam nối bước nhau trên con đường hẹp."
+  ],
+  "e1q3": [
+    "Nước trào lên dưới chân trên dải cát vừa lộ ra. Thủy triều đã dâng từ hai phía.",
+    "Nước biển thấm dưới các khúc gỗ. Bọt trắng phủ lên chỗ cát vừa khô ráo.",
+    "Đặt đá đánh dấu mép nước",
+    "Lên cao nhìn dòng nước",
+    "Tôi phải dời hòn đá ba lần. Sóng vừa gần chạm tới chỗ cuối thì đã rút đi.",
+    "Từ đồi cao tôi thấy nước tràn theo hai lối. Chỉ trong chớp mắt bãi cát biến thành đảo nhỏ.",
+    "Hòn đá tôi dời ba lần vẫn ở ngay chỗ sóng dừng lại.",
+    "Từ trên đồi tôi đã thấy bãi cát biến thành hòn đảo."
+  ],
+  "e2q0": [
+    "Mưa rơi trên hòn đá vừa lát. Một vũng nước giữa đường in bóng bầu trời.",
+    "Nước mưa chảy trên chỗ vừa dọn bụi cây. Một vũng nước đọng ngay lối bánh xe đi qua.",
+    "Khơi rãnh bên đường",
+    "Giậm chặt lớp sỏi",
+    "Nước róc rách chảy dọc con rãnh nhỏ. Mira vẫy tay từ cuối khe. Nước tới nơi rồi!",
+    "Tôi và Mira thay phiên giậm chân. Bùn bắn lên mỗi lúc một ít. Cuối cùng chỉ còn lại dấu chân.",
+    "Mira vẫy tay ở cuối rãnh nhỏ tôi vạch bằng ngón tay.",
+    "Hai đôi dấu chân dưới mưa thành hoa văn đầu tiên của con đường."
+  ],
+  "e2q1": [
+    "Người bên cạnh đọc lời Sê Rem tôi tóm gọn trong một dòng. Người phía sau không thấy chữ nào.",
+    "Bao nhiêu cái bóng chồng lên trang thánh thư. Người đứng sau kiễng chân cũng không thấy chữ.",
+    "Lùi ra phía sau",
+    "Dò từng dòng bằng ngón tay",
+    "Trước mắt tôi chỉ toàn vai người. Có người phía trước nhích sang bên. Tôi lại nhìn thấy rồi.",
+    "Tôi chỉ từng dòng và có người bên cạnh đọc lên. Từ phía sau vang lên lời xin đọc lại một dòng.",
+    "Tôi chỉ thấy lưng người cho đến khi có ai đó nhích sang nửa bước.",
+    "Tôi vẫn nghe giọng ai phía sau xin đọc lại một dòng."
+  ],
+  "e2q2": [
+    "Tôi nghĩ mãi về hai chữ niềm vui. Lá khô xào xạc dưới chân. Rừng bắt đầu tối.",
+    "Tôi đếm những người ở xa. Giờ tôi gần như không thấy lá phủ trên dấu chân nữa.",
+    "Nhắm mắt lắng nghe",
+    "Nhìn trời qua kẽ lá",
+    "Thoạt tiên tôi chỉ nghe hơi thở của mình. Khi nhịp thở đều lại tôi nghe cả tiếng nước chảy ở xa.",
+    "Một ngôi sao sáng giữa hai cành cây. Mãi sau tôi nhìn lại qua kẽ ấy thì sao đã lệch sang bên.",
+    "Qua tiếng thở của mình trong rừng tôi nghe thấy tiếng nước chảy xa xa.",
+    "Đêm ấy tôi ở lại đủ lâu để một vì sao đi qua kẽ cành."
+  ],
+  "e2q3": [
+    "Một cơn gió thổi dọc lối vừa mở. Tờ đầu ghi lời vua mắc vào dây lều.",
+    "Những người đọc đang chờ thì gió cuốn tờ đầu đi. Tờ giấy lật ngược bay phấp phới trên dây lều.",
+    "Nới dây lều",
+    "Quấn vải quanh cây sào",
+    "Tôi nới nhẹ nút thắt. Dây chùng xuống. Hai bàn tay từ trong lều đưa ra đón tờ giấy.",
+    "Tôi dùng đầu sào bọc vải khẽ nâng lên. Tờ giấy căng như cánh buồm rồi đáp vào lòng tôi.",
+    "Vừa nới dây tôi đã thấy hai bàn tay từ trong lều đưa ra đón tờ giấy.",
+    "Giữa đồng lời vua căng như cánh buồm rồi đáp vào lòng tôi."
+  ],
+  "e3q0": [
+    "Mưa rơi trên tấm khắc dưới lưỡi gươm. Làm sao ghi nhớ vị trí này?",
+    "Nước bùn lấp chữ trong kẽ đá. Làm sao đánh dấu chỗ tìm thấy tấm khắc?",
+    "Vẽ bức tường đổ",
+    "Đếm bước chân",
+    "Bạn vẽ thêm một hòn đá nghiêng. Ngay dưới hòn đá ấy có người tìm thấy một góc vàng nữa.",
+    "Cứ ba bước chân bạn lại vấp đá. Dưới chân tường đổ có cả một dãy bậc thang.",
+    "Mưa làm nhòe hình vẽ. Chỉ hòn đá nghiêng còn hiện rõ.",
+    "Giữa phế tích ấy cứ ba bước chân tôi lại chạm một bậc đá xưa."
+  ],
+  "e3q1": [
+    "Cung điện lặng đi. Có tiếng thì thầm ngoài cửa. Một người phía sau nghe sót vài lời.",
+    "Bạn lùi lại để nhìn vị thầy tư tế trẻ. Có người kéo tay áo bạn. Họ nghe sót lời vừa rồi.",
+    "Nhường chỗ ở cửa",
+    "Nhắc lại từng ý",
+    "Bạn nhích sang một gang tay. Một gương mặt ló vào. Ai cũng nín thở cho đến hết câu tiếp theo.",
+    "Bạn lần lượt gập một ngón tay theo từng ý. Đến chỗ nghe sót thì cả hai bàn tay cùng dừng lại.",
+    "Chỉ một gang tay cũng đủ để người ngoài cửa nghe được giọng nói ấy.",
+    "Hôm ấy bên ngưỡng cửa hai chúng tôi cùng gập một ngón tay."
+  ],
+  "e3q2": [
+    "Hai người đi cạnh nhau. Một sợi chỉ vướng vào chân bạn. Quai dép của đứa bé phía trước đang tuột.",
+    "Một đứa bé dừng ở khúc quanh. Sợi chỉ tuột khỏi quai dép mắc vào bụi gai.",
+    "Bện lại dây dép",
+    "Quấn vải quanh chân",
+    "Đứa bé cắn đầu sợi chỉ và kéo căng. Buộc dây mới xong em giậm chân hai lần để thử.",
+    "Bạn thắt nút vải ngay trên gót chân. Chỉ một bên chân phát ra tiếng sột soạt.",
+    "Đường rừng vang hai tiếng chân nhỏ xíu thử dây dép mới.",
+    "Đi giữa rừng cứ cách một bước lại nghe vải sột soạt."
+  ],
+  "e3q3": [
+    "Hai người theo hiệu của bạn dừng ở góc tường. Hạt ngũ cốc rơi từng hạt từ chiếc bao.",
+    "Sau hai người cuối đoàn có những hạt lúa lấp lánh. Đường khâu dưới đáy bao đã bục.",
+    "Buộc góc bao bị rách",
+    "Vác ngược bao lên",
+    "Bạn thắt một nút nhỏ bằng ngón tay út. Không còn hạt nào rơi nữa. Hai người lại sánh bước.",
+    "Một bông lúa mạch ló ra từ lỗ thủng giờ nằm ở trên. Hai người nhìn nhau mỉm cười.",
+    "Một nút thắt bé xíu đã giữ trọn cả bao lúa trong đêm dài.",
+    "Giữa bóng tối một bông lúa mạch vẫn đung đưa giữa hai người."
+  ],
+  "e4q0": [
+    "Cừu con kêu trong đám sậy. Người đầy tớ vừa đến gần thì nó im bặt. Làm sao đây?",
+    "Giờ thì bạn hiểu vì sao cừu mẹ cứ đi vòng quanh. Sau đám sậy có tiếng kêu yếu ớt. Giúp thế nào?",
+    "Vạch sậy sang hai bên",
+    "Mời mọi người lùi lại",
+    "Bạn và người đầy tớ giữ các thân sậy. Qua khe hở có hai chiếc mũi đen chun lại ngửi nhau.",
+    "Mọi người lùi lại. Bóng họ rời mặt nước. Một con cừu rón rén bước xuống bờ.",
+    "Tôi nhớ hai chiếc mũi đen nhận ra nhau qua kẽ sậy.",
+    "Chỉ khi bóng chúng tôi rời mặt nước con cừu mới dám xuống bờ."
+  ],
+  "e4q1": [
+    "Đứa bé bắt chước nét mặt nhà vua rồi nhìn ra ngoài. Bà đứng xa thế có nghe được không?",
+    "Đứa bé ngước nhìn trời rồi vẫy tay với bà ở đằng xa. Tiếng kể không vang tới đó.",
+    "Cùng em đến chỗ bà",
+    "Mở lối giữa đám đông",
+    "Em trèo lên lòng bà và bắt đầu kể chuyện. Giọng nhà vua cũng được em bắt chước rất giống.",
+    "Mọi người dạt ra. Bà đưa tay về phía em. Em đỡ cánh tay bà và đưa bà đến cửa.",
+    "Hôm ấy giọng nhà vua vang lên từ lòng bà.",
+    "Giữa đám đông vừa mở lối có một cánh tay nhăn nheo vươn tới đứa bé."
+  ],
+  "e4q2": [
+    "Người bên cạnh vừa đếm xong bốn mươi hai ngày. Tiếng ồn lấn át lời đáp của A Mu Léc.",
+    "Mỗi nhân chứng thuật lại câu trả lời một kiểu. Người bên cạnh hỏi A Mu Léc thật sự đã nói gì.",
+    "Đợi nghe câu tiếp theo",
+    "Chỉ bàn tay đang chìa bạc",
+    "Hai người im tiếng. Hàng đầu cũng lặng đi. Lần này các bạn nghe được A Mu Léc nói trọn câu.",
+    "Người bên cạnh kiễng chân tìm bạc. Bạc vẫn nằm trên chính bàn tay đã chìa ra lúc đầu.",
+    "Khi cả hai im lặng chúng tôi mới nghe trọn được một câu.",
+    "Bao lời qua lại mà bạc vẫn ở trong bàn tay ban đầu."
+  ],
+  "e4q3": [
+    "Tay bạn chạm vào dải da cũ trong đất. Nó từng buộc cả bó gươm. Giờ dùng vào việc gì?",
+    "Người vừa đặt gươm xuống đưa bạn dải da buộc gươm. Dải da dài buông thõng từ bàn tay.",
+    "Làm quai cho vò nước",
+    "Vá giỏ đựng đất",
+    "Bạn gập đôi dải da. Giờ hai người có thể cùng nâng vò nước. Dòng nước đầu tiên rửa những bàn tay lấm bùn.",
+    "Bạn đan dải da qua đáy giỏ rách. Người vừa buông gươm nhấc cả giỏ đầy đất lên vai.",
+    "Hai chúng tôi xách nước bằng dải da từng buộc gươm.",
+    "Dải da vừa tháo khỏi những thanh gươm giờ đã đỡ được cả giỏ đất."
+  ],
+  "e5q0": [
+    "Tiếng reo vừa dứt thì một đứa bé tập viết chữ cuối trên cát. Gió cứ xóa từng nét.",
+    "Đọc xong dòng cuối em bé ngồi xổm trên sườn đồi. Gió cuốn mất chữ cuối em vừa chép trên cát.",
+    "Lấy tay chắn gió",
+    "Xếp chữ bằng sỏi",
+    "Nét cuối hoàn thành giữa hai bàn tay bạn. Đứa bé viết lại chữ ấy vào lòng bàn tay mình.",
+    "Em đặt một viên đá trắng vào cuối nét. Từ trên dốc nhìn xuống chữ ấy to bằng bàn chân.",
+    "Đứa bé đã chép chữ vào lòng bàn tay trước khi gió xóa mất.",
+    "Trên sườn đồi còn một chữ lớn kết thúc bằng viên đá trắng."
+  ],
+  "e5q1": [
+    "Bạn đắp thêm đất ở chỗ còn nhìn thấy mái nhà. Mỗi xẻng đất lại có một nửa lăn xuống dốc.",
+    "Đất khô cứ trôi dưới chân khi bạn lấp chỗ rỗng. Làm sao giữ đất lại?",
+    "Xắn một bậc trên dốc",
+    "Trộn thêm chút nước",
+    "Bạn dùng xẻng xắn một bậc thấp. Đất trượt xuống rồi đọng ở đó làm nền cho xẻng kế tiếp.",
+    "Nước rưới lên làm đất sẫm màu. Bạn ấn mạnh tay xuống. Từng đường chỉ tay hiện rõ trên đất.",
+    "Từ một bậc nhỏ do lưỡi xẻng tạo ra bờ đất lại cao dần.",
+    "Đất ẩm dưới chân tường còn giữ đường chỉ tay tôi một lúc lâu."
+  ],
+  "e5q2": [
+    "Tay cầm rung mạnh hơn. Người cạnh bạn gõ nhẹ mặt khiên. Anh đang nhớ mẹ.",
+    "Tiếng đáp từ cuối hàng vọng lại. Người cạnh bạn khẽ gõ khiên và bắt đầu kể chuyện mẹ.",
+    "Gõ cùng nhịp",
+    "Hỏi về tiếng anh nghe ở nhà",
+    "Đó là nhịp chậm rãi khi mẹ anh nhào bột làm bánh. Hai người cùng gõ phía trong khiên. Vai anh thả lỏng.",
+    "Anh gọi tên mình bằng giọng mẹ mỗi sáng. Lần thứ hai tiếng anh rõ hơn.",
+    "Mặt trong tấm khiên vang nhịp tay người mẹ nhào bột làm bánh.",
+    "Giữa hàng quân một cái tên mang theo cả buổi sáng ở nhà."
+  ],
+  "e5q3": [
+    "Sau lưng người vừa cúi xuống có đứa bé đứng một chân. Chiếc dép tuột ra mắc vào đá dưới tường.",
+    "Mọi người đã đứng dậy. Một đứa bé còn mò mẫm dưới chân tường. Dép em mắc kẹt giữa hai hòn đá.",
+    "Luồn tay vào kẽ đá",
+    "Cõng em bé lên lưng",
+    "Bạn kéo được dép ra. Em ôm chặt chiếc dép rồi tháo cả chiếc còn lại và đi chân trần theo bạn.",
+    "Hai cánh tay nhỏ ôm lấy cổ bạn. Một ngón tay vươn qua vai chỉ về phía gia đình em.",
+    "Đứa bé ôm cả hai chiếc dép đi chân trần không một tiếng động.",
+    "Đêm ấy một ngón tay bé xíu vươn qua vai tôi chỉ đường."
+  ],
+  "e6q0": [
+    "Ở góc đường có tiếng hô năm người đang chạy. Ngay bên cạnh đã có người nói cả năm giết trưởng phán quan.",
+    "Năm người đang kể vì sao họ chạy. Phía sau đã có lời đồn họ bị bắt khi chạy trốn.",
+    "Hỏi họ chạy về đâu",
+    "Tìm người hô đầu tiên",
+    "Một phụ nữ chỉ mũi giày về ghế xét xử. Cả năm đã chạy thẳng về phía ấy.",
+    "Một cậu bé giơ tay ở đầu ngõ. Cậu thấy năm người chạy qua. Chuyện sau đó cậu không biết.",
+    "Tôi vẫn thấy mũi giày mòn của người phụ nữ chỉ về ghế xét xử.",
+    "Cậu bé dám nói mình không biết cứ giơ tay thật cao mãi."
+  ],
+  "e6q1": [
+    "Một em nhỏ đứng ở mép bóng râm nhờ bạn đo chiều cao. Năm năm nữa em có với tới viên đá kia không?",
+    "Một em nhỏ ngước nhìn trời rồi chỉ viên đá trên cao của bức tường. Năm năm nữa em cao đến đó được không?",
+    "Thắt nút dây ngang đầu em",
+    "Cho em đứng lên chân mình",
+    "Bạn thắt nút ngay trên đỉnh đầu em. Em xin để thừa thật nhiều dây bên trên cho em còn lớn.",
+    "Hai bàn chân bé xíu đặt lên chân bạn. Chỉ cao thêm chút ấy thôi mà em đã vươn tay gõ nhẹ lên đá.",
+    "Em xin chừa trên nút dây một đoạn đủ cho năm năm lớn lên.",
+    "Hai dấu đất trên mu bàn chân tôi là thước đo chiều cao của cả hai hôm ấy."
+  ],
+  "e6q2": [
+    "Trong nhà vang lên một giọng nhỏ. Giờ có thể xỏ kim mà không cần thắp đèn rồi sao?",
+    "Bà giơ cây kim cạnh ngọn đèn chưa thắp. Đêm khuya thế này liệu có thấy lỗ kim không?",
+    "Soi lỗ kim ra ánh sáng",
+    "Se đầu sợi chỉ",
+    "Cả một khoảng trời nhỏ lọt vào lỗ kim. Bà xỏ được ngay lần đầu rồi bật cười rút chỉ ra lần nữa.",
+    "Bạn đưa sợi chỉ đã se. Bà xỏ kim rồi vá cổ tay áo sờn. Giữa đêm vẫn thấy rõ từng mũi kim.",
+    "Tôi vẫn nghe tiếng bà cười khi rút chỉ ra để thử thêm lần nữa.",
+    "Tôi đếm được từng mũi vá mới trên tay áo mà không cần thắp đèn."
+  ],
+  "e6q3": [
+    "Đàn chiên đã ra hết mà cổng chuồng vẫn kêu cót két. Em bé đi trước cứ ngoái nhìn mỗi lần nghe tiếng ấy.",
+    "Bạn vác bao lên vai thì cổng chuồng kêu cót két. Một em nhỏ dừng lại. Đó là tiếng nhà mình!",
+    "Bắt chước tiếng cổng",
+    "Cùng em đóng cổng",
+    "Bạn huýt sáo một tiếng cao rồi một tiếng trầm. Em thêm tiếng lách cách của then cửa vào cuối.",
+    "Hai người cùng nhấc cổng lên rồi khép nhẹ. Em luồn tay qua khe để chỉ cách cài then từ bên trong.",
+    "Dù đi xa chỉ cần tôi huýt hai tiếng là em đáp lại bằng tiếng then cửa nhà mình.",
+    "Bàn tay ngày nào vừa lọt qua khe cửa đã lớn hẳn khi về nhà."
+  ],
+  "e7q0": [
+    "Tay áo bạn bỗng căng ra. Phía trước có tiếng đồ vật lăn loảng xoảng. Đặt chân ở đâu bây giờ?",
+    "Bạn sắp ra hiệu lần thứ ba thì một chiếc bát vỡ lăn tới chân. Mảnh vỡ văng ra trong bóng tối.",
+    "Dùng giày gạt mảnh vỡ",
+    "Đi vòng men theo tường",
+    "Bạn rê giày sát đất quét một lối hẹp. Mấy ngón chân trần phía sau khẽ chạm gót giày bạn.",
+    "Bạn lần tay theo tường. Mỗi lần chạm chỗ lõm bạn báo cho người sau biết còn mấy bước nữa.",
+    "Tôi không thấy người đi sau. Tôi chỉ nhớ hơi ấm chạm vào gót chân.",
+    "Những chỗ lồi lõm lòng bàn tay ghi nhớ đã thành bản đồ trong đêm tối."
+  ],
+  "e7q1": [
+    "Một cây gậy ngã giữa lối vừa mở. Chủ gậy vừa cúi xuống thì phía sau đã có thêm người bước tới.",
+    "Hàng cuối vừa nhúc nhích thì một cây gậy lăn ra khỏi đám đông. Bàn tay vươn ra còn thiếu một chút.",
+    "Dựng gậy lên trao lại",
+    "Nhường chỗ bên chủ gậy",
+    "Bạn xoay tay cầm lên trên. Những ngón tay nắm chặt lấy gậy. Đầu gậy lại gõ nhịp theo bước chân trên sân.",
+    "Bạn nghiêng vai hướng dòng người đi vòng qua. Chủ gậy thong thả nhặt gậy rồi đứng thẳng lưng.",
+    "Giữa bao tiếng chân tôi vẫn nhớ nhịp đầu gậy gõ trên đá.",
+    "Trong chốc lát giữa dòng người có vừa đủ khoảng sân cho một người đứng thẳng lưng."
+  ],
+  "e7q2": [
+    "Một chiếc giày rơi lên tảng đá ông sắp bước tới. Phía trước có em nhỏ đang nhảy lò cò.",
+    "Khi tầm mắt thoáng hơn bạn thấy một em khác mất một chiếc giày. Giày đã lăn tới chân ông.",
+    "Chuyền giày từ tay này sang tay kia",
+    "Dọn đường cho em",
+    "Chiếc giày bé xíu lướt trên đầu mọi người. Em nhận lấy giày rồi giậm cả hai chân thật to.",
+    "Hai hàng người tách ra. Em nhảy lò cò tới và ông dùng mũi chân xoay giày về phía em.",
+    "Bao nhiêu bàn tay đã đưa một chiếc giày bé xíu lướt trên đầu chúng tôi.",
+    "Tôi nhớ mũi chân ông khẽ xoay chiếc giày về phía em nhỏ."
+  ],
+  "e7q3": [
+    "Trong lúc bạn lấy thêm một cái bát thì lửa bếp tắt. Khói đang bay lên từ nhà bên cạnh.",
+    "Đang mang thóc thì bạn nghe tin bếp đã nguội. Nhà bên cạnh vừa đặt nồi lên lửa.",
+    "Đem thóc sang nhà bên",
+    "Xin một hòn than hồng",
+    "Bác hàng xóm mở vung. Khi thêm gạo vào nồi thì nước ngập thêm một đốt ngón tay bác dùng để đong.",
+    "Bạn xin than hồng đựng trong đáy vò vỡ. Hai người đặt cỏ khô lên rồi thay nhau thổi. Lửa bén ngay.",
+    "Thêm một suất ăn chỉ bằng một đốt ngón tay đong nước.",
+    "Khói hai bữa cơm chiều của hai nhà cùng bắt nguồn từ một hòn than."
+  ],
+  "e8q0": [
+    "Chưa đếm xong thì gió nổi lên. Liệu cậu bé mười tuổi có còn nhớ hôm nay khi ngày mai đến?",
+    "Gió xóa mờ cả nửa ngọn núi còn lại trên đất. Nhắm mắt lại bạn có thể nhớ hết ngày hôm nay không?",
+    "Tìm âm thanh đầu ngày",
+    "Chọn một màu trong ngày",
+    "Trước hết là tiếng hai cái bát chạm nhau lúc sáng. Rồi hiện lên khuôn mặt người cầm cả hai bát trong một tay.",
+    "Bạn chọn màu mơ trên tường lúc chiều xuống. Lần theo ánh sáng ấy bạn còn nhớ cả người đứng tựa vào tường.",
+    "Tiếng bát chạm nhau đưa về một khuôn mặt của buổi sáng xa xưa.",
+    "Màu nắng đọng trên tường hôm ấy còn giữ cả bóng dáng một người."
+  ],
+  "e8q1": [
+    "Bạn sắp đọc dòng sau lời tiên tri thì nắng xế làm các chữ nhòe vào nhau. Vẫn còn một chút ánh sáng.",
+    "Dưới tên Gia Cốp có một nét mảnh kéo dài. Bạn cúi xuống và bóng bạn che khuất cả dòng chữ.",
+    "Nghiêng tấm bảng",
+    "Lấy tay che ánh chói",
+    "Bạn nhấc nhẹ mép bảng. Nắng chiều đọng trong từng rãnh khắc. Cuối dòng này nối với đầu dòng kế tiếp.",
+    "Bạn khum tay trên mắt. Giữa hai nét tưởng là một chữ hiện ra một khe mảnh như sợi tóc.",
+    "Chỉ cần nghiêng tấm bảng một chút là hai dòng đứt đoạn nối lại.",
+    "Tôi mải tìm một kẽ hở bé xíu giữa nét chữ đến tận khi mặt trời xế bóng."
+  ],
+  "e8q2": [
+    "Khi bạn nép vào bóng râm thì gai mắc vào vải bọc các bảng. Kéo mạnh có thể làm gãy cành khô.",
+    "Đang xuống mép nước thì vải bọc mắc vào gai. Một chân vẫn còn trên đá.",
+    "Gỡ từng sợi chỉ",
+    "Đẩy vải dọc theo cành",
+    "Bạn lấy móng tay nâng sợi chỉ lên. Một sợi vừa gỡ được quấn vào ngón tay và run nhẹ trong gió.",
+    "Bạn đẩy vải dần tới đầu gai. Tay vẫn đỡ cành cây cho đến khi nó lặng lẽ về vị trí cũ.",
+    "Đêm dài biết bao với một sợi chỉ run run quấn quanh ngón tay.",
+    "Bàn tay đỡ cành đợi đến khi cả chiếc lá nhỏ nhất cũng ngừng rung."
+  ],
+  "e8q3": [
+    "Ánh sáng trong thuyền mờ dần. Bạn sẽ trao gì cho người lần đầu nghe câu chuyện dài này?",
+    "Trước mặt bạn là biên sử khởi đầu từ tay một cậu bé mười tuổi. Bạn sẽ trao lại cho người sau thế nào?",
+    "Đọc to dòng đầu",
+    "Nhường một chỗ bên cạnh",
+    "Bạn đọc chậm rãi. Khi bạn dừng lấy hơi sau chữ cuối thì một giọng bên cạnh cất lên đọc dòng tiếp theo.",
+    "Bạn chuyển biên sử từ trên đùi ra giữa hai người. Bạn giữ một đầu. Một bàn tay mới đỡ lấy đầu kia.",
+    "Nơi tôi dừng lấy hơi có một giọng khác kể tiếp câu chuyện.",
+    "Tôi buông tay mà biên sử không nghiêng. Đã có người giữ đầu bên kia."
+  ]
+}

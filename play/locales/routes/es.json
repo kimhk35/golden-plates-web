@@ -1,0 +1,395 @@
+{
+  "last": [
+    "Una voz cruzó la oscuridad como la luz que iluminaba los rostros en el barco. Esta vez leí la primera línea.",
+    "Una piedra luminosa me mostró quién estaba enfrente en el barco. Hoy me hice a un lado para sentarnos juntos.",
+    "Mi voz llevó a un niño la historia que Mormón escuchó a los diez años. Su dedo señaló la línea siguiente.",
+    "El registro confiado a un niño de diez años descansa en nuestras rodillas. La mano pequeña que sostiene un extremo pasa la página primero."
+  ],
+  "labels": {
+    "title": "Mis planchas",
+    "decide": "¿Qué harás ahora?",
+    "fiction": "Decisión del relato",
+    "reminder": "En tu camino",
+    "engrave": "Grabar este recuerdo",
+    "saved": "Recuerdo grabado",
+    "hint": "Elige una escena de cada época. Volverá en la siguiente y al final.",
+    "last": "Recuerdos de nueve épocas",
+    "first": "Primera decisión",
+    "second": "Siguiente paso",
+    "read": "Abrir el registro",
+    "eras": "Elegir época",
+    "prev": "Época anterior",
+    "next": "Época siguiente"
+  },
+  "closing": [
+    "Cuando callaron las olas",
+    "Un rostro en el desierto",
+    "Espacio en las planchas menores",
+    "Una promesa junto al agua",
+    "En casa de un extraño",
+    "Manos que dejaron las armas",
+    "A la espera del alba",
+    "Vecinos en un camino roto",
+    "Quien lee la línea siguiente"
+  ],
+  "e0q0": [
+    "Una nube tapa el rayo de luz. Beran no se atreve a quitar el pulgar de la rendija.",
+    "La cuerda empieza a deshilacharse. Beran mantiene el pulgar sobre la parte ancha del marco.",
+    "Marcar con carbón",
+    "Atar una hebra",
+    "Dibujo con carbón el contorno del pulgar de Beran. En la madera queda una media luna negra.",
+    "Ato una hebra de la cuerda en ese punto. Beran encuentra el nudo hasta con los ojos cerrados.",
+    "Aquella media luna negra del casco me recuerda el pulgar de Beran.",
+    "En la oscuridad mis dedos siempre encontraban primero aquel nudito."
+  ],
+  "e0q1": [
+    "Una piedra rueda por la tela doblada. Un niño al otro lado alarga las manos.",
+    "Una piedra cae en la muesca de la proa. Un niño también quiere mover las piedras.",
+    "Juntar las palmas",
+    "Colocarlas en pareja",
+    "Nuestras manos forman un puente. La piedra descansa un instante en la palma más pequeña.",
+    "Por cada piedra que pongo el niño pone otra. Las dos últimas suenan a la vez.",
+    "Una piedra se detuvo a descansar en medio de una palma diminuta.",
+    "Al oír juntas las dos piedras el niño y yo cruzamos una mirada."
+  ],
+  "e0q2": [
+    "Cesan los dos golpes de pies. Se cierra la tapa. Alguien en un rincón repite solo el primer verso.",
+    "Baja la sombra de la mano. Se cierra la tapa. Quien canta a oscuras siempre se detiene en el primer verso.",
+    "Tararear el verso siguiente",
+    "Marcar el ritmo en un cántaro",
+    "Se me quiebra la voz en la última nota. Se oye una risa en el rincón. Empezamos de nuevo un tono más bajo.",
+    "Toco el cántaro vacío con tres dedos. Otro cántaro al otro lado responde con el mismo ritmo.",
+    "Recuerdo que se me quebró la voz y volvimos a cantar entre risas.",
+    "Aquella noche dos cántaros vacíos se contestaban entre las olas."
+  ],
+  "e0q3": [
+    "Debajo de los guijarros hay una piedra fina. Si se sale se inclinarán todas las planchas.",
+    "El viento da una tregua. La piedra fina que sostiene las planchas se está deslizando.",
+    "Apoyarlas en mi hombro",
+    "Calzarlas con una piedra plana",
+    "Un peso frío se posa en mi hombro. Éter toma la primera plancha con ambas manos.",
+    "Deslizo una piedra junto a la que se mueve. Las planchas oscilan una vez y Éter suelta el aire.",
+    "En la cueva sentí por primera vez en el hombro el peso de unas líneas.",
+    "El sonido más fuerte de la cueva fue el suspiro de Éter."
+  ],
+  "e1q0": [
+    "El techo del almacén deja el callejón en sombra. Una vasija volcada corta el paso.",
+    "Por un instante cesa el chirrido. Una vasija vacía rueda hasta el centro del callejón silencioso.",
+    "Enderezar la vasija",
+    "Avanzar junto al muro",
+    "Al levantar la vasija sale disparada una lagartija. Por poco grito.",
+    "Avanzo de lado con una mano en el muro. Solo al doblar la esquina noto que contenía el aliento.",
+    "Aquella noche una lagartija del callejón se asustó aún más que yo.",
+    "Recuerdo el largo suspiro que por fin solté al doblar la esquina."
+  ],
+  "e1q1": [
+    "Un niño dibuja un círculo junto al fuego del dibujo. Es la piedra de molino que debe dejar en casa.",
+    "Un niño a mi lado finge girar una piedra de molino. La de casa es demasiado grande para llevarla.",
+    "Imitar juntos el giro",
+    "Dibujar el primer pan",
+    "Nos turnamos hasta chocar los hombros. El niño se ríe. En casa siempre pasaba lo mismo.",
+    "Dibujo un pan del tamaño de mi mano y lo divido en dos. El niño añade una raya para su hermanito.",
+    "Nos chocamos los hombros al girar una piedra de molino invisible.",
+    "Una raya más en el dibujo del pan dejó una porción para el pequeño."
+  ],
+  "e1q2": [
+    "Me vuelvo con la rama. La túnica de Sam se ha enganchado entre dos rocas. Lleva los brazos llenos de leña.",
+    "Al levantar el astil veo que Sam se detiene. Al intentar bajar la leña se le enganchó la túnica en las rocas.",
+    "Soltar la tela",
+    "Repartir la carga",
+    "Suelto la tela con cuidado. Al buscar un desgarrón Sam me enseña una espina prendida en la túnica.",
+    "Tomo la mitad de la leña. Sam gira y se libera. El sendero es demasiado estrecho para ir a la par.",
+    "Una espina más corta que una uña no quería soltar la tela.",
+    "Tras repartir la leña Sam y yo anduvimos en fila por el sendero estrecho."
+  ],
+  "e1q3": [
+    "Brota agua bajo mis pies en la franja de arena. La marea ya llega por ambos lados.",
+    "El agua del mar se filtra bajo los troncos. La espuma cubre la arena que antes estaba seca.",
+    "Marcar la orilla con una piedra",
+    "Mirar desde lo alto",
+    "Cambio la piedra de sitio tres veces. Justo antes de alcanzarla las olas retroceden.",
+    "Desde la colina veo dos entradas de agua. En un momento la arena se convierte en isla.",
+    "Donde se detuvieron las olas quedó la piedra que moví tres veces.",
+    "Desde la colina vi una franja de arena convertirse en isla."
+  ],
+  "e2q0": [
+    "Llueve sobre la piedra recién puesta. El cielo se refleja en un charco en medio del camino.",
+    "El agua corre por el terreno despejado. Se forma un charco por donde pasarán las ruedas.",
+    "Abrir un surco lateral",
+    "Apisonar grava",
+    "Un hilo de agua corre por el surco. Mira saluda desde el final de la hondonada. ¡Ha llegado el agua!",
+    "Mira y yo pisamos por turnos. Cada vez salta menos barro hasta que solo quedan nuestras huellas.",
+    "Mira me saludaba al final de un canalillo que tracé con el dedo.",
+    "Dos pares de huellas bajo la lluvia fueron el primer dibujo del camino."
+  ],
+  "e2q1": [
+    "Mi vecino lee la frase que resume lo que afirma Sherem. Detrás no ven ni una palabra.",
+    "Las sombras se amontonan sobre los escritos. Los de atrás ni de puntillas ven las letras.",
+    "Pasar al fondo",
+    "Seguir las líneas con el dedo",
+    "Solo veo hombros. La persona de delante se aparta un poco y vuelvo a ver.",
+    "Alguien lee en voz alta mientras señalo las líneas. Una voz al fondo pide que repita una.",
+    "Recuerdo que solo veía espaldas hasta que alguien dio medio paso a un lado.",
+    "Sigo oyendo aquella voz al fondo que pedía escuchar una línea otra vez."
+  ],
+  "e2q2": [
+    "Pienso en la palabra gozo. Crujen hojas secas bajo mis pies mientras oscurece en el bosque.",
+    "Mientras cuento a quienes viven lejos apenas distingo ya las hojas que tapan las huellas.",
+    "Cerrar los ojos y escuchar",
+    "Mirar el cielo entre las hojas",
+    "Primero oigo mi respiración. Cuando se calma oigo hasta el agua que corre a lo lejos.",
+    "Brilla una estrella entre las ramas. Mucho después miro por el mismo hueco. La estrella se ha movido.",
+    "Más allá de mi respiración oí correr agua en la distancia.",
+    "Aquella noche me quedé hasta ver pasar una estrella entre dos ramas."
+  ],
+  "e2q3": [
+    "Una ráfaga recorre el paso abierto. La primera hoja con las palabras del rey se engancha en una cuerda.",
+    "Los lectores esperan. El viento se lleva la primera hoja que aletea al revés en la cuerda de una tienda.",
+    "Aflojar la cuerda de la tienda",
+    "Envolver un palo largo en tela",
+    "Aflojo un poco el nudo. Al bajar la cuerda dos manos salen de la tienda y recogen la hoja.",
+    "Levanto la hoja con la punta acolchada. Se hincha como una vela y cae en mis brazos.",
+    "Al aflojar la cuerda vi salir dos manos de la tienda a recoger la hoja.",
+    "En el campo las palabras del rey se hincharon como una vela y cayeron en mis brazos."
+  ],
+  "e3q0": [
+    "Cae lluvia sobre la plancha bajo la espada. ¿Cómo recordarás el lugar?",
+    "El barro cubre las letras entre las piedras. ¿Cómo señalarás el sitio?",
+    "Dibujar el muro caído",
+    "Contar los pasos",
+    "Añades al dibujo una piedra inclinada. Justo debajo un compañero descubre otra esquina dorada.",
+    "Cada tres pasos tropiezas con una piedra. Bajo el muro en ruinas hay una escalera.",
+    "La lluvia borró el dibujo salvo aquella piedra inclinada.",
+    "Cada tres pasos en las ruinas mi pie daba con un peldaño antiguo."
+  ],
+  "e3q1": [
+    "En el silencio del palacio oyes un susurro afuera. Alguien se perdió una palabra.",
+    "Retrocedes para ver al joven sacerdote. Alguien tira de tu manga. No oyó las últimas palabras.",
+    "Hacer sitio en la puerta",
+    "Repasar lo que se dijo",
+    "Te apartas un palmo. Asoma una cara. Nadie respira hasta que acaba la frase siguiente.",
+    "Doblas un dedo por cada idea en orden. Las dos manos se detienen en la palabra que falta.",
+    "Bastó un palmo para que la voz llegara hasta la puerta.",
+    "En el umbral los dos teníamos doblado el mismo dedo."
+  ],
+  "e3q2": [
+    "Al caminar juntos notas un hilo en el pie. Se deshace la sandalia de un niño.",
+    "Un niño se detiene en la curva. Una espina ha enganchado un hilo de su sandalia.",
+    "Trenzar un cordón",
+    "Envolver el pie en tela",
+    "El niño tensa el hilo con los dientes. Con el nuevo cordón atado da dos pisotones de prueba.",
+    "Anudas la tela sobre el talón. Solo un pie hace un leve crujido.",
+    "Dos pisadas sonaron en el sendero al probar el nuevo cordón.",
+    "A cada dos pasos sonaba el roce de la tela en el bosque."
+  ],
+  "e3q3": [
+    "Dos personas siguen tu señal y paran al doblar la esquina. Su saco pierde grano.",
+    "Tras los últimos dos caminantes brillan granos. Se ha abierto la costura del saco.",
+    "Anudar la esquina rota",
+    "Dar la vuelta al saco",
+    "Haces un nudo del tamaño de un meñique. Ya no cae grano y los dos acompasan el paso.",
+    "Por el agujero que ahora queda arriba asoma una espiga de cebada. Ambos sonríen.",
+    "Un nudo diminuto salvó un saco entero aquella noche tan larga.",
+    "En la oscuridad una espiga se mecía entre los dos."
+  ],
+  "e4q0": [
+    "Un cordero bala entre los juncos. En cuanto el siervo se acerca se calla. ¿Qué haces?",
+    "Ya sabes por qué da vueltas la oveja. Se oye un balido débil tras los juncos. ¿Qué haces?",
+    "Separar los juncos",
+    "Pedir que retrocedan",
+    "El siervo y tú apartáis los tallos. Dos hocicos negros se olfatean por el hueco.",
+    "Al retirarse la gente sus sombras dejan el agua. Una oveja se atreve a bajar a la orilla.",
+    "Recuerdo dos hocicos negros que se reconocieron entre los juncos.",
+    "La oveja solo bajó cuando nuestras sombras dejaron el agua."
+  ],
+  "e4q1": [
+    "Un niño imita el gesto del rey y mira afuera. ¿Oirá la abuela desde tan lejos?",
+    "Un niño mira al cielo y saluda a su abuela. La historia no llega tan lejos.",
+    "Ir con el niño hasta ella",
+    "Abrir paso entre la gente",
+    "El niño se sienta en el regazo de su abuela y empieza el relato. Hasta imita bien la voz del rey.",
+    "La gente se aparta. La abuela extiende el brazo y el niño la guía hasta la puerta.",
+    "Aquel día la voz del rey salió del regazo de la abuela.",
+    "Al abrirse paso un brazo arrugado llegó hasta el niño."
+  ],
+  "e4q2": [
+    "Tu vecino deja de contar los cuarenta y dos días. El ruido ahoga la respuesta de Amulek.",
+    "Cada testigo cuenta la respuesta a su manera. Tu vecino pregunta qué dijo Amulek en realidad.",
+    "Esperar a que siga",
+    "Señalar la mano con la plata",
+    "Dejáis de hablar y la primera fila también calla. Esta vez oís a Amulek hasta el final.",
+    "Tu vecino se pone de puntillas. La plata sigue en la mano que la ofreció.",
+    "Cuando callamos pudimos oír por fin una frase entera.",
+    "Entre tantas palabras la plata siguió en la misma mano."
+  ],
+  "e4q3": [
+    "Encuentras en la tierra una tira de cuero viejo. Ataba las espadas. ¿Para qué servirá ahora?",
+    "Quien acaba de soltar la espada te tiende la larga tira de cuero que sujetaba las hojas.",
+    "Poner un asa al cántaro",
+    "Reparar la cesta de tierra",
+    "Doblas la tira. Ya podéis llevar el cántaro entre dos. El primer chorro lava unas manos llenas de barro.",
+    "Entrelazas la tira en el fondo roto. Quien dejó la espada se echa al hombro una cesta llena de tierra.",
+    "Entre dos llevamos agua con la tira que antes ataba espadas.",
+    "El cuero que soltó las espadas ahora sostenía la tierra."
+  ],
+  "e5q0": [
+    "Tras las voces un niño intenta escribir la última letra en la arena. El viento borra cada trazo.",
+    "Un niño se agacha a copiar el último renglón en la cuesta. El viento se lleva la última letra.",
+    "Cubrirla con las manos",
+    "Formarla con piedritas",
+    "El último trazo cabe entre tus manos. El niño copia la letra en la palma de su mano.",
+    "El niño remata el trazo con una piedra blanca. Desde arriba la letra parece tan grande como un pie.",
+    "Antes de que el viento la borrara el niño copió la letra en su palma.",
+    "En la cuesta quedó una gran letra acabada en piedra blanca."
+  ],
+  "e5q1": [
+    "Echas tierra donde se ven los tejados. La mitad de cada palada rueda cuesta abajo.",
+    "Al rellenar el hueco la tierra seca se escurre bajo tus pies. ¿Cómo la sujetas?",
+    "Cortar un escalón",
+    "Humedecer la tierra",
+    "Abres un pequeño escalón con la pala. La tierra se queda allí y sirve de base a la próxima palada.",
+    "Unas gotas oscurecen la tierra. Al apretar dejas en ella cada línea de tu palma.",
+    "El terraplén volvió a crecer a partir de un solo escalón.",
+    "Por un rato la tierra húmeda guardó las líneas de mi mano."
+  ],
+  "e5q2": [
+    "El escudo tiembla más. Tu compañero tamborilea en él. Piensa en su madre.",
+    "Con la última respuesta tu compañero da suaves golpes al escudo. Va a hablar de su madre.",
+    "Seguir el ritmo",
+    "Preguntar qué oía en casa",
+    "Es el lento compás de su madre al amasar pan. Al tocar los dos se le relajan los hombros.",
+    "Dice su nombre como lo llamaba su madre cada mañana. La segunda vez le sale más claro.",
+    "Dentro del escudo se oía el ritmo de unas manos amasando pan.",
+    "En plena formación un nombre guardaba toda una mañana en casa."
+  ],
+  "e5q3": [
+    "Un niño se sostiene en un pie detrás de quien se agacha. Su sandalia está atrapada junto al muro.",
+    "Todos se levantan salvo un niño que palpa el muro. Una sandalia se ha trabado entre dos piedras.",
+    "Meter la mano en la grieta",
+    "Llevar al niño a la espalda",
+    "El niño abraza la sandalia liberada. Se quita la otra y te sigue descalzo.",
+    "Unos bracitos te rodean el cuello. Un dedo señala por encima de tu hombro dónde está su familia.",
+    "Con las dos sandalias contra el pecho sus pies no hacían ruido.",
+    "Un dedito sobre mi hombro me indicó el camino aquella noche."
+  ],
+  "e6q0": [
+    "En la esquina alguien grita que cinco hombres corrían. Al lado ya dicen que mataron al juez.",
+    "Mientras los cinco explican por qué corrieron se oye otra historia. Dicen que los atraparon al huir.",
+    "Preguntar hacia dónde corrían",
+    "Buscar al primero que gritó",
+    "Una mujer señala con la punta del pie. Corrían directamente hacia el asiento del juez.",
+    "Un muchacho alza la mano a la entrada del callejón. Vio correr a cinco hombres. No sabe qué pasó después.",
+    "Aún veo la punta gastada del zapato que señalaba hacia el asiento del juez.",
+    "El muchacho que admitió lo que ignoraba mantuvo la mano en alto un buen rato."
+  ],
+  "e6q1": [
+    "Un niño al borde de la sombra quiere que lo midas. ¿Alcanzará esa piedra en cinco años?",
+    "Un niño alza la vista y señala una piedra en lo alto del muro. ¿Creceré tanto en cinco años?",
+    "Anudar un cordel a su altura",
+    "Dejar que se suba a mis pies",
+    "Haces un nudo a la altura de su cabeza. El niño pide que dejes mucho cordel por encima para crecer.",
+    "Dos pies pequeños se posan sobre los tuyos. Desde allí el niño estira la mano y da un golpecito a la piedra.",
+    "El niño quería que sobraran cinco años de cordel por encima del nudo.",
+    "Dos huellas de polvo sobre mis pies fueron la medida de nuestra altura juntos."
+  ],
+  "e6q2": [
+    "Una vocecita llega desde dentro. ¿Ya se puede enhebrar una aguja sin encender la lámpara?",
+    "La abuela levanta una aguja junto a la lámpara apagada. ¿Se verá el ojo de la aguja a estas horas?",
+    "Mirar la aguja al trasluz",
+    "Torcer la punta del hilo",
+    "Un trocito de cielo cabe en el ojo. La abuela enhebra a la primera y saca el hilo de nuevo entre risas.",
+    "Le das el hilo bien torcido. La abuela remienda un puño deshilachado. En plena noche se ve cada puntada.",
+    "Todavía oigo reír a la abuela al sacar el hilo para volver a intentarlo.",
+    "Pude contar las puntadas nuevas del puño sin encender la lámpara."
+  ],
+  "e6q3": [
+    "Las ovejas ya han salido y la puerta del corral sigue crujiendo. Un niño que va delante se vuelve una y otra vez.",
+    "Al cargar el saco oyes crujir la puerta del corral. Un niño se detiene. ¡Así suena nuestra casa!",
+    "Imitar el crujido",
+    "Cerrar la puerta juntos",
+    "Silbas una nota aguda y otra grave. El niño añade al final el clic del pestillo.",
+    "Alzáis la puerta y la cerráis despacio. El niño mete la mano por la rendija para mostrar cómo se echa el pestillo por dentro.",
+    "Incluso lejos de casa bastaban dos silbidos para que el niño imitara nuestro pestillo.",
+    "Cuánto había crecido al volver a casa aquella mano que apenas cabía por la rendija."
+  ],
+  "e7q0": [
+    "Tu manga se tensa de golpe. Algo cae con estrépito delante de ti. ¿Dónde pisar?",
+    "Antes de la tercera señal un cuenco roto rueda hasta tus pies. Los trozos se esparcen en la oscuridad.",
+    "Apartar los trozos con el pie",
+    "Rodear el sitio junto al muro",
+    "Sin levantar el pie despejas una franja del suelo. Unos dedos descalzos rozan tu talón por detrás.",
+    "Avanzas palpando el muro. En cada hueco avisas a quienes te siguen de cuántos pasos faltan.",
+    "No vi quién venía detrás. Recuerdo el calor de un pie descalzo en mi talón.",
+    "Los relieves del muro que aprendimos al tacto fueron nuestro mapa en la oscuridad."
+  ],
+  "e7q1": [
+    "Un bastón cae en medio del paso. Su dueño se inclina a recogerlo mientras se acerca más gente.",
+    "Al moverse la última fila un bastón rueda entre la gente. Una mano se estira sin alcanzarlo.",
+    "Devolver el bastón de pie",
+    "Hacer sitio junto al dueño",
+    "Le ofreces la empuñadura hacia arriba. La mano se cierra con firmeza y la punta vuelve a marcar el paso en el patio.",
+    "Te giras de lado y desvías la fila. El dueño recoge el bastón sin prisa y se endereza del todo.",
+    "Entre tantos pasos recuerdo el ritmo de la punta de un bastón en la piedra.",
+    "Por un momento quedó justo el espacio necesario para que alguien se enderezara."
+  ],
+  "e7q2": [
+    "Un zapato cae en la piedra que va a pisar el abuelo. Más adelante un niño salta a la pata coja.",
+    "Con la vista despejada descubres a otro niño sin un zapato. Ha rodado hasta los pies del abuelo.",
+    "Pasarlo de mano en mano",
+    "Abrir paso al niño",
+    "El zapatito navega sobre las cabezas. El niño lo recibe y golpea el suelo con ambos pies para que todos lo oigan.",
+    "Las dos filas se abren. El niño se acerca a saltos y el abuelo gira el zapato con la punta del pie.",
+    "Tantas manos mantuvieron un zapatito a flote sobre nuestras cabezas.",
+    "Recuerdo al abuelo girando la punta del zapato hacia el niño con el pie."
+  ],
+  "e7q3": [
+    "Mientras buscas otro cuenco se apaga el fuego de la cocina. Sale humo de la casa de al lado.",
+    "Al llevar el grano te avisan de que el fogón está frío. En la casa de al lado acaban de poner la olla.",
+    "Llevar grano a la casa vecina",
+    "Traer una brasa",
+    "La vecina destapa la olla. Al añadir más grano el agua le llega un nudillo más arriba en el dedo con que mide.",
+    "Traes una brasa en el fondo de una vasija rota. Añadís hierba seca y sopláis por turnos hasta que prende.",
+    "La ración de una persona más medía un nudillo en un dedo.",
+    "El humo de la cena de dos casas distintas nació de la misma brasa."
+  ],
+  "e8q0": [
+    "Se levanta viento antes de terminar la cuenta. ¿Recordará mañana un niño de diez años lo que ha pasado hoy?",
+    "El viento borra la media montaña que queda en la tierra. ¿Puedes revivir el día con los ojos cerrados?",
+    "Recordar el primer sonido",
+    "Elegir un color del día",
+    "Vuelve el tintineo de dos cuencos al amanecer. Después la cara de quien traía los dos en una sola mano.",
+    "Eliges el color de albaricoque del muro al atardecer. Siguiendo la luz recuerdas quién se apoyaba allí.",
+    "El tintineo de los cuencos me devolvió una cara de una mañana lejana.",
+    "El color que quedó en aquel muro guardaba también la figura de una persona."
+  ],
+  "e8q1": [
+    "Al leer la línea que sigue a la profecía las letras se juntan bajo el sol poniente. Queda un poco de luz.",
+    "Un trazo fino se prolonga bajo el nombre de Jacob. Te inclinas y tu sombra se traga las letras.",
+    "Inclinar la plancha",
+    "Tapar el reflejo con la mano",
+    "Alzas un poco el borde y la luz llena los surcos. El final de una línea se une al comienzo de la siguiente.",
+    "Te cubres los ojos del sol. Entre dos trazos que parecían una sola letra ves un espacio del grosor de un pelo.",
+    "Bastó inclinar apenas la plancha para unir dos líneas separadas.",
+    "Vi ponerse el sol por distinguir un espacio diminuto en la escritura."
+  ],
+  "e8q2": [
+    "Al entrar en la sombra una espina engancha la tela de las planchas. Un tirón podría quebrar la rama seca.",
+    "Al bajar al agua se engancha la tela en una espina. Un pie sigue apoyado en una piedra.",
+    "Soltar los hilos uno a uno",
+    "Deslizar la tela por la rama",
+    "Levantas el hilo con la uña. Una hebra suelta se enrosca en tu dedo y tiembla con la brisa.",
+    "Deslizas la tela hasta la punta de la espina. Sostienes la rama hasta que vuelve a su sitio en silencio.",
+    "Fue una larga noche con una sola hebra temblando en mi dedo.",
+    "Mi mano esperó hasta que ni la hoja más pequeña de la rama se movía."
+  ],
+  "e8q3": [
+    "Se atenúa la luz de la barca. ¿Qué le ofrecerás a quien escuche por primera vez esta larga historia?",
+    "El registro que empezó en manos de un niño está ante ti. ¿Cómo se lo entregarás a la siguiente persona?",
+    "Leer la primera línea en voz alta",
+    "Hacer sitio a mi lado",
+    "Lees despacio. Al detenerte a respirar tras la última palabra una voz a tu lado lee la línea siguiente.",
+    "Mueves el registro de tu regazo al espacio entre ambos. Sostienes un extremo y una mano nueva toma el otro.",
+    "Donde me detuve a respirar otra voz retoma la historia.",
+    "Suelto el registro y no se inclina. Alguien sostiene el otro extremo."
+  ]
+}

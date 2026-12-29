@@ -12,7 +12,7 @@
 <meta name="theme-color" content="#07101b">
 <link rel="preload" href="img/hero.webp" as="image" fetchpriority="high">
 <link rel="stylesheet" href="chronicles.css?v=tally1">
-<script src="chronicles.js?v=film10" type="module"></script>
+<script src="chronicles.js?v=languages11" type="module"></script>
 <script src="tally.js" type="module"></script>
 </head>
 <body>
@@ -31,13 +31,13 @@
   <nav class="nav"><a id="journalLink" href="#adventures">모험 수첩</a><a href="#gallery" data-t="gallery">시대별 그림</a><a href="#about" data-t="about">게임 소개</a><a href="#download" data-t="get">앱 받기</a></nav>
   <label class="lang"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3.5 3 3.5 16 0 19M12 2.5c-3.5 3-3.5 16 0 19"/></svg><select id="siteLang" aria-label="언어 / Language"><option value="ko" lang="ko">한국어</option><option value="en" lang="en">English</option><option value="es" lang="es">Español</option><option value="fr" lang="fr">Français</option><option value="de" lang="de">Deutsch</option><option value="ja" lang="ja">日本語</option><option value="zh-Hant" lang="zh-Hant">繁體中文</option><option value="tl" lang="tl">Tagalog</option><option value="ru" lang="ru">Русский</option><option value="vi" lang="vi">Tiếng Việt</option></select></label>
   <table class="tally" id="tally" hidden>
-   <tr><td></td><th scope="col" data-ko="TODAY" data-en="TODAY">TODAY</th><th scope="col" data-ko="TOTAL" data-en="TOTAL">TOTAL</th></tr>
+   <tr><td></td><th scope="col" data-ko="오늘" data-en="TODAY">TODAY</th><th scope="col" data-ko="누적" data-en="TOTAL">TOTAL</th></tr>
    <tr><th scope="row"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.5"/><path d="M3.5 21c.6-5 4-7 8.5-7s7.9 2 8.5 7"/></svg><span data-ko="방문자" data-en="Visitors">방문자</span></th><td data-count="visit-today"><b aria-hidden="true">0</b><i></i></td><td data-count="visit-total"><b aria-hidden="true">0</b><i></i></td></tr>
    <tr><th scope="row"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 20h16"/></svg><span data-ko="다운로드" data-en="Downloads">다운로드</span></th><td data-count="download-today"><b aria-hidden="true">0</b><i></i></td><td data-count="download-total"><b aria-hidden="true">0</b><i></i></td></tr>
   </table>
  </div>
  <div class="in wrap">
-  <div class="kicker" data-t="kicker">CHRONICLES OF THE GOLDEN PLATES</div>
+  <div class="kicker" data-t="kicker">몰몬경 이야기 여행</div>
   <h1 data-t="title">금판의 연대기</h1>
   <p data-t="tagline">한 사람의 선택이 천 년의 기록을 엽니다.<br>나만의 캐릭터로 몰몬경의 아홉 시대를 탐험하세요.</p>
   <div class="actions">
@@ -140,7 +140,7 @@
     <p class="lead" data-t="p.about">컴퓨터와 휴대폰에서 바로 시작하세요. 처음에 연령대를 고르면 글과 문제가 그 나이에 맞게 바뀝니다.</p>
     <p class="lead" data-t="p.langs"><b>10개 언어로 할 수 있어요</b><br>한국어 · English · Español · Français · Deutsch · 日本語 · 繁體中文 · Tagalog · Русский · Tiếng Việt</p>
     <div class="feat">
-      <div data-t="f1"><b>아홉 시대의 36개 임무</b>야렛인의 항해부터 모로나이가 금판을 묻기까지 한 시대에 네 가지 임무를 풀어요.</div>
+      <div data-t="f1"><b>아홉 시대의 36개 임무</b>임무마다 두 번 선택해요. 한 시대에서 가장 기억하고 싶은 장면을 나의 금판에 새겨 다음 시대로 가져가세요.</div>
       <div data-t="f2"><b>48명과 나누는 대화</b>니파이와 암몬을 비롯한 3D 인물의 표정과 손짓을 보며 다음 행동을 골라 보세요.</div>
       <div data-t="f3"><b>역사 장면 27개</b>임무를 마치면 그 시대의 이야기가 펼쳐져요.<br><a href="play/#ending">마지막 장 영상 보기 ↗</a></div>
       <div data-t="f4"><b>둘이 함께</b>한 화면에서 둘이 겨루거나 힘을 모아 임무를 함께 풀 수 있어요.</div>
@@ -159,9 +159,9 @@
   </section>
   <section id="guide">
     <h2 data-t="h.manual">사용설명서</h2>
-    <p class="lead" data-t="p.manual">처음 하는 분도 쉽게 따라 할 수 있도록 화면 사진과 번호로 설명했어요(10장). <a href="manual/ko.html">설명서 보기</a> / <a href="manual/manual-ko.pdf" download>PDF 받기</a> / <a href="manual/en.html">English guide</a> / <a href="manual/manual-en.pdf" download>English PDF</a></p>
+    <p class="lead" data-t="p.manual">처음 하는 분도 쉽게 따라 할 수 있도록 화면 사진과 번호로 설명했어요(10장). <a href="manual/ko.html">설명서 보기</a> / <a href="manual/manual-ko.pdf" download>PDF 받기</a> / <a href="manual/en.html">영어판</a> / <a href="manual/manual-en.pdf" download>영어 PDF</a></p>
     <h2 data-t="h.guide">선생님과 부모님 안내서</h2>
-    <p class="lead" data-t="p.guide">시대별 줄거리와 핵심 말씀을 한 쪽에 담았습니다. 이야기 질문과 15분 수업 예시도 인쇄할 수 있어요. <a href="guide-ko.html">한국어 안내서</a> / <a href="guide-en.html">English guide</a></p>
+    <p class="lead" data-t="p.guide">시대별 줄거리와 핵심 말씀을 한 쪽에 담았습니다. 이야기 질문과 15분 수업 예시도 인쇄할 수 있어요. <a href="guide-ko.html">한국어 안내서</a> / <a href="guide-en.html">영어판</a></p>
   </section>
 
   <section>
@@ -185,7 +185,7 @@
 <footer data-t="footer">
   이 게임은 예수 그리스도 후기 성도 교회의 공식 제작물이 아닌 개인 창작물입니다. 경전 인용은 교회 공식 한국어 경전(churchofjesuschrist.org)을 따랐습니다. 그림은 AI로 그린 창작 그림이며 예수 그리스도와 하나님 아버지는 빛으로만 나타냅니다.
 </footer>
-<p style="text-align:center;margin:0 0 28px"><a href="privacy.html">개인정보처리방침 / Privacy Policy</a></p>
+<p style="text-align:center;margin:0 0 28px"><a id="policy" href="privacy.html">개인정보처리방침</a></p>
 
 <dialog id="cinema" aria-labelledby="filmTitle">
  <div class="viewer">
@@ -259,7 +259,7 @@ const EN = {
   'h.about': 'Step into the Book of Mormon',
   'p.langs': '<b>Play in 10 languages</b><br>한국어 · English · Español · Français · Deutsch · 日本語 · 繁體中文 · Tagalog · Русский · Tiếng Việt',
   'p.about': 'Play right away in your computer or phone browser — nothing to install. Choose Child, Youth or Adult at the start, and the text and questions fit that age.',
-  f1: '<b>Nine eras, 36 missions</b>From the voyage of the Jaredites to Moroni hiding up the plates — four missions in every era.',
+  f1: '<b>Nine eras, 36 missions</b>Make two choices in each mission. Save one memory from each era in My plates and carry it into the next.',
   f2: '<b>Meet 48 characters</b>Read the expressions and gestures of 3D characters like Nephi and Ammon as you choose what to do.',
   f3: '<b>27 history scenes</b>Finish a mission to uncover its story.<br><a href="play/#ending">Watch the epilogue ↗</a>',
   f4: '<b>Play together</b>Two players on one screen can hold a friendly contest or team up on a mission.',
@@ -268,9 +268,9 @@ const EN = {
   'h.scene': 'Living history scenes',
   'p.scene': 'Four high-quality paintings move slowly while a deep narrator voice and scripture verses carry the scene. Watch them again anytime in your Collection.',
   'h.manual': 'User guide',
-  'p.manual': 'A step-by-step guide with screenshots and numbered markers (10 chapters). <a href="manual/en.html">Read the guide</a> / <a href="manual/manual-en.pdf" download>Download PDF</a> / <a href="manual/ko.html">한국어 설명서</a>',
+  'p.manual': 'A step-by-step guide with screenshots and numbered markers (10 chapters). <a href="manual/en.html">Read the guide</a> / <a href="manual/manual-en.pdf" download>Download PDF</a> / <a href="manual/ko.html">Korean user guide</a>',
   'h.guide': 'Guide for teachers and parents',
-  'p.guide': 'A one-page lesson guide for each era — story, key verse, discussion questions and a 15-minute plan — to read or print. <a href="guide-en.html">English guide</a> / <a href="guide-ko.html">한국어 안내서</a>',
+  'p.guide': 'A one-page lesson guide for each era — story, key verse, discussion questions and a 15-minute plan — to read or print. <a href="guide-en.html">English guide</a> / <a href="guide-ko.html">Korean teaching guide</a>',
   'h.apps': 'Get the app',
   apps: 'The apps contain the whole game and the user guide, and work without the internet. Free, with no ads or sign-in. ',
   'dl.win': 'Installer / about 261MB', 'dl.mac1': 'Apple silicon (M1+) / about 265MB', 'dl.mac2': 'Intel Mac / about 265MB', 'dl.apk': 'APK / about 206MB',
@@ -283,22 +283,39 @@ const KO = {};
 document.querySelectorAll('[data-t]').forEach((el) => { KO[el.dataset.t] = el.innerHTML; });
 const LANGS = ["ko","en","es","fr","de","ja","zh-Hant","tl","ru","vi"];
 const loaded = { ko: { page: KO }, en: { page: EN } };
-let wanted = '';
-async function setLang(l) {
-  wanted = l;
+const englishPdf = {"ko": ["사용설명서 PDF", "영어 / 32쪽"], "en": ["User guide PDF", "English / 32 pages"], "fr": ["Manuel PDF", "Anglais / 32 pages"], "es": ["Manual en PDF", "Inglés / 32 páginas"], "de": ["Handbuch als PDF", "Englisch / 32 Seiten"], "ja": ["ガイド PDF", "英語 / 32ページ"], "zh-Hant": ["使用說明 PDF", "英文 / 32頁"], "tl": ["Gabay sa PDF", "Ingles / 32 pahina"], "ru": ["Руководство в PDF", "На английском / 32 страницы"], "vi": ["Hướng dẫn dạng PDF", "Tiếng Anh / 32 trang"]};
+const languageNames = {"ko": "언어", "en": "Language", "es": "Idioma", "fr": "Langue", "de": "Sprache", "ja": "言語", "zh-Hant": "語言", "tl": "Wika", "ru": "Язык", "vi": "Ngôn ngữ"};
+const privacyNames = {"ko": "개인정보처리방침", "en": "Privacy Policy", "es": "Política de privacidad", "fr": "Politique de confidentialité", "de": "Datenschutzerklärung", "ja": "プライバシーポリシー", "zh-Hant": "隱私權政策", "tl": "Patakaran sa Pagkapribado", "ru": "Политика конфиденциальности", "vi": "Chính sách quyền riêng tư"};
+let revision = 0;
+async function setLang(l, selected = false) {
+  const request = ++revision;
+  const requested = l;
   if (!loaded[l]) {
-    try { const r = await fetch('i18n/' + l + '.json'); if (!r.ok) throw 0; loaded[l] = await r.json(); } catch { l = 'en'; }
+    try { const r = await fetch('i18n/' + l + '.json?v=11'); if (!r.ok) throw 0; loaded[l] = await r.json(); } catch { l = 'en'; }
   }
-  if (wanted !== l && l !== 'en') return; // 그사이 다른 언어를 골랐다
+  if (request !== revision) return; // 그사이 다른 언어를 골랐다
   const T = loaded[l].page;
   window.GP_SITE = loaded[l];
   document.querySelectorAll('[data-t]').forEach((el) => { const v = T[el.dataset.t] ?? EN[el.dataset.t]; if (v != null) el.innerHTML = v; });
   document.documentElement.lang = l;
-  const $ = (id) => document.getElementById(id), tail = l === 'en' ? '-en' : '', q = l === 'ko' || l === 'en' ? '' : '?lang=' + l;
+  const $ = id => document.getElementById(id);
+  const q = '?lang=' + l + (selected && requested === l ? '&select=1' : '');
+  // Use the same language for the journal cards and the main story.
+  window.gpPlayQuery = q;
+  $('siteLang').setAttribute('aria-label', languageNames[l]);
+  $('policy').textContent = privacyNames[l];
+  $('policy').href = 'privacy.html?lang=' + l;
+  const ending = document.querySelector('[data-t="f3"] a');
+  if (ending) ending.href = 'play/' + q + '#ending';
+  document.querySelectorAll('meta[name="description"],meta[property="og:description"]').forEach(
+    el => { el.content = document.querySelector('[data-t="tagline"]').innerText.replace(/\s+/g, ' '); });
+  document.querySelector('meta[property="og:title"]').content = T.title;
+  $('enPdf').querySelector('b').textContent = englishPdf[l][0];
+  $('enPdf').querySelector('small').textContent = englishPdf[l][1];
   $('manual').href = 'manual/' + l + '.html';
   $('ownPdf').href = 'manual/manual-' + l + '.pdf'; $('ownPdf').hidden = l === 'en';
-  for (const [id, to] of [['worldBanner', 'map'], ['worldLaunch', 'world'], ['shipLaunch', 'ship'], ['lampLaunch', 'lantern']]) $(id).href = 'play/' + q + '#' + to + tail;
-  document.querySelectorAll('[data-play]').forEach((a) => { a.href = 'play/?lang=' + l; });
+  for (const [id, to] of [['worldBanner', 'map'], ['worldLaunch', 'world'], ['shipLaunch', 'ship'], ['lampLaunch', 'lantern']]) $(id).href = 'play/' + q + '#' + to;
+  document.querySelectorAll('[data-play]').forEach((a) => { a.href = 'play/' + q; });
   document.dispatchEvent(new Event('languagechange'));
   document.title = l === 'ko' ? '금판의 연대기' : (T.title ?? EN.title);
   $('siteLang').value = l;
@@ -316,9 +333,9 @@ function guess() {
 let saved = null;
 try { saved = localStorage.getItem('gp-site-lang'); } catch {}
 const asked = new URLSearchParams(location.search).get('lang');
-setLang([asked, saved].find((l) => LANGS.includes(l)) || guess());
+setLang([asked, saved].find((l) => LANGS.includes(l)) || guess(), LANGS.includes(asked));
 document.getElementById('siteLang').addEventListener('change', (e) => {
-  setLang(e.target.value);
+  setLang(e.target.value, true);
   try { localStorage.setItem('gp-site-lang', e.target.value); } catch {}
 });
 </script>

@@ -1,0 +1,395 @@
+{
+  "last": [
+    "A voice crossed the dark like the glow that once lit the faces in the boat. This time I read the first line.",
+    "A glowing stone let me see the person across the boat. Today I moved over so we could sit side by side.",
+    "The story Mormon heard at ten reached a child through my voice. A small finger traced the next line.",
+    "The record entrusted to a boy of ten lies across our knees. A small hand holding one edge turns the page first."
+  ],
+  "labels": {
+    "title": "My plates",
+    "decide": "What will you do next?",
+    "fiction": "Story choice",
+    "reminder": "From your journey",
+    "engrave": "Engrave this memory",
+    "saved": "Engraved on your plates",
+    "hint": "Keep one scene per era. It returns in the next era and the finale.",
+    "last": "Memories across nine eras",
+    "first": "Your first choice",
+    "second": "Your next move",
+    "read": "Open the record",
+    "eras": "Select an era",
+    "prev": "Previous era",
+    "next": "Next era"
+  },
+  "closing": [
+    "When the waves fell silent",
+    "A face in the wilderness",
+    "Space on the small plates",
+    "A promise by the water",
+    "In a stranger’s home",
+    "Hands that laid down arms",
+    "Waiting for dawn",
+    "Neighbors on a broken road",
+    "Who reads the next line"
+  ],
+  "e0q0": [
+    "A cloud swallows the thin ray. Beran dares not lift a thumb from the gap.",
+    "The rope starts to fray. Beran holds a thumb on the wide side of the frame.",
+    "Mark it with charcoal",
+    "Tie a thread there",
+    "I trace Beran’s thumb in charcoal. A black crescent stays on the wood.",
+    "I tie a strand of rope there. Beran finds the knot even with eyes closed.",
+    "That black crescent on the hull still reminds me of Beran’s thumb.",
+    "In the dark my fingers always found that tiny knot first."
+  ],
+  "e0q1": [
+    "A stone rolls over the folded cloth. A child opposite reaches out with both hands.",
+    "A stone rolls into the groove at the bow. A child wants a turn moving the stones.",
+    "Join our palms",
+    "Work in pairs",
+    "Our hands form a little bridge. The stone rests a moment on the smallest palm.",
+    "The child sets down a stone for each of mine. The last two click together.",
+    "One stone stopped to rest in the middle of a tiny palm.",
+    "When two stones clicked together the child and I exchanged a glance."
+  ],
+  "e0q2": [
+    "The double stamp stops. The hatch shuts. In a corner someone keeps singing just the first line.",
+    "The shadow of the hand falls. The hatch shuts. A singer in the shadows keeps stopping at the first line.",
+    "Hum the next line",
+    "Tap an empty water jar",
+    "My voice cracks on the last note. A laugh comes from the corner. We start again a little lower.",
+    "I tap the jar with three fingers. Another jar across the boat echoes the rhythm.",
+    "I remember a song we started over laughing because my voice cracked.",
+    "That night two empty jars answered each other between the waves."
+  ],
+  "e0q3": [
+    "A sliver of stone lies under the pebbles I caught. If it slips out all the plates will tip.",
+    "The wind pauses. A sliver of stone that props up the plates is sliding out.",
+    "Brace them with my shoulder",
+    "Wedge in a flat pebble",
+    "A cold weight settles on my shoulder. Ether takes the first plate in both hands.",
+    "I slide a pebble beside the loose stone. The plates wobble once. Ether lets out a breath.",
+    "In that cave my shoulder first felt the weight of a few lines of writing.",
+    "The loudest sound in the cave was Ether breathing out."
+  ],
+  "e1q0": [
+    "The warehouse roof casts a shadow over the alley. An overturned jar blocks the way.",
+    "The creaking stops for a moment. An empty jar rolls into the silent alley.",
+    "Stand the jar upright",
+    "Edge along the wall",
+    "A lizard darts out from under the jar as I lift it. I nearly cry out.",
+    "I slip sideways with a hand on the wall. Only around the corner do I realize I was holding my breath.",
+    "That night a little lizard in the alley had an even bigger scare than I did.",
+    "I remember the long breath I could finally let out around the corner."
+  ],
+  "e1q1": [
+    "A child draws a circle by our sketched fire. It is the millstone the family must leave behind.",
+    "A child beside me pretends to turn a millstone. The real one is too big to take.",
+    "Mime turning it together",
+    "Draw our first loaf",
+    "We take turns until our shoulders bump. The child grins. That always happened at home.",
+    "I draw a loaf the size of my palm and divide it in two. The child adds a line for a younger sibling.",
+    "Our shoulders bumped as we turned an invisible millstone.",
+    "One extra line in a drawing of bread made room for the little one."
+  ],
+  "e1q2": [
+    "I turn with the branch. Sam’s robe has caught between two rocks. His arms are full of wood.",
+    "As I lift the arrow shaft Sam stops. His robe snagged in the rocks as he tried to set down his wood.",
+    "Free the cloth",
+    "Share the load",
+    "I ease the cloth loose. Looking for a tear Sam shows me a thorn clinging to his robe.",
+    "I take half the wood. Sam turns and pulls free. The trail is too narrow to walk side by side.",
+    "What would not let go of the cloth was a thorn shorter than a fingernail.",
+    "After we shared the wood Sam and I walked single file along the narrow trail."
+  ],
+  "e1q3": [
+    "Water wells up underfoot on the strip of sand. The tide is already coming in from both sides.",
+    "Seawater seeps under the logs. Foam covers sand that was dry a moment ago.",
+    "Mark the waterline with a stone",
+    "Watch from higher ground",
+    "I move the stone three times. Just before the water reaches it the waves retreat.",
+    "From the hill I see water rushing in along two channels. In a moment the sand becomes an island.",
+    "Where the waves stopped stood the stone I had moved three times.",
+    "From the hill I watched a patch of sand turn into an island."
+  ],
+  "e2q0": [
+    "Rain falls on the stone I just laid. A pool in the middle of the path reflects the sky.",
+    "Rain runs over the cleared ground. A puddle forms in the path of the wheels.",
+    "Cut a side channel",
+    "Tamp down gravel",
+    "A trickle runs down my little channel. Mira waves from the end of the gully. The water made it!",
+    "Mira and I take turns stamping. The splashes grow smaller until only our footprints remain.",
+    "Mira waved from the end of a tiny channel I carved with my finger.",
+    "Two pairs of footprints in the rain made the first pattern on our road."
+  ],
+  "e2q1": [
+    "My neighbor studies the one line I wrote about Sherem’s claim. Those behind cannot see a word.",
+    "Shadows crowd the open writings. People at the back stand on tiptoe but still cannot see.",
+    "Move to the back",
+    "Follow the lines with a finger",
+    "All I see are shoulders. The person in front steps aside and I can see again.",
+    "Someone nearby reads aloud as I point. A voice from the back asks to hear the line again.",
+    "I remember seeing only backs until someone took half a step aside.",
+    "I still hear a voice in the back asking to hear one line once more."
+  ],
+  "e2q2": [
+    "I linger on the word joy. Dry leaves rustle underfoot as the forest grows dark.",
+    "As I count the people far away I can barely see the leaves covering the tracks anymore.",
+    "Close my eyes and listen",
+    "Look up through the leaves",
+    "First I hear my own breathing. As it steadies I can even hear water running far away.",
+    "A star shines between the branches. Much later I look through the same gap. The star has moved on.",
+    "Beyond my own breathing I heard water running far away in the forest.",
+    "I stayed long enough that night for a star to pass between two branches."
+  ],
+  "e2q3": [
+    "A gust sweeps the path we cleared. The first sheet of the king’s words catches on a tent rope.",
+    "The readers wait as the wind snatches the first sheet. It flaps upside down on a tent rope.",
+    "Loosen the tent rope",
+    "Wrap cloth around a long pole",
+    "I loosen the knot a little. As the rope sags two hands reach out of the tent to catch the sheet.",
+    "I lift it gently with the padded tip. The sheet fills like a sail and settles into my arms.",
+    "As I eased the rope two hands reached out of the tent to catch the sheet.",
+    "Out in the field the king’s words billowed like a sail and fell into my arms."
+  ],
+  "e3q0": [
+    "Rain taps the plate under the blade. How will you mark where it lay?",
+    "Muddy water fills the letters between the stones. How will you mark the spot?",
+    "Sketch the fallen wall",
+    "Count your steps",
+    "You add a tilted stone to the sketch. A companion finds another gold corner right beneath it.",
+    "Your toe catches on stone every third step. Stairs run under the ruined wall.",
+    "Rain blurred the sketch. Only the tilted stone stayed clear.",
+    "Every third step in the ruins brought my toes to an ancient stair."
+  ],
+  "e3q1": [
+    "In the hush someone outside whispers. They missed a word.",
+    "You step back to watch the young priest. Someone tugs your sleeve. They missed a word.",
+    "Make room at the door",
+    "Go over what you heard",
+    "You shift a handspan. A face leans in through the door. No one breathes until the next sentence ends.",
+    "You fold a finger for each part in order. Both hands stop at the missing words.",
+    "A handspan was enough to let that voice reach the doorway.",
+    "We both held the same finger bent in the doorway that day."
+  ],
+  "e3q2": [
+    "Walking side by side you feel a thread catch your foot. A child's sandal is coming undone.",
+    "A child stops on the winding path. A thorn has caught a loose thread from a sandal.",
+    "Twist a new lace",
+    "Wrap the foot in cloth",
+    "The child grips the end between small teeth. With the new lace tied the child stamps twice.",
+    "You knot the cloth above the heel. Only one foot makes a little rustling sound.",
+    "Two small stamps rang along the path to test a new lace.",
+    "Every other step in the woods made a soft rustle of cloth."
+  ],
+  "e3q3": [
+    "Two people follow your signal around the corner. Grain trickles from their sack.",
+    "Grain glints behind the last two walkers. The seam of their sack has split.",
+    "Knot the torn corner",
+    "Turn the sack over",
+    "You tie a knot the size of a little finger. Once the leak stops the two fall into step.",
+    "An ear of barley peeks from the hole now on top. The two exchange a smile.",
+    "A little knot saved a whole sack on that long night.",
+    "Even in the dark an ear of barley swayed between them."
+  ],
+  "e4q0": [
+    "A lamb bleats among the reeds. It falls silent as the servant approaches. What might help?",
+    "Now you know why the ewe circles. A faint bleat comes from beyond the reeds. How can you help?",
+    "Part the reeds",
+    "Ask everyone to step back",
+    "You and the servant hold the stalks apart. Two black noses twitch at each other through the gap.",
+    "As the people retreat their shadows leave the water. A sheep ventures down to the bank.",
+    "I still see two black noses meeting through the reeds.",
+    "Only when our shadows left the water did the sheep come down."
+  ],
+  "e4q1": [
+    "A child copying the king's face looks outside. Can Grandmother hear from so far away?",
+    "A child looks up at the sky and waves to Grandmother. The story cannot reach her there.",
+    "Go to her with the child",
+    "Open a path in the crowd",
+    "The child climbs onto her lap and begins the story. Even the king's voice sounds quite convincing.",
+    "The crowd parts. Grandmother reaches out and the child guides her by the arm to the doorway.",
+    "That day the king's voice came from Grandmother's lap.",
+    "When a path opened a wrinkled arm reached the child."
+  ],
+  "e4q2": [
+    "Your neighbor stops counting the forty-two days. Noise drowns out Amulek's answer.",
+    "Witnesses repeat different versions of the answer. Your neighbor asks what Amulek really said.",
+    "Listen for his next words",
+    "Point to the hand with the silver",
+    "You stop talking. The front row quiets too. Now you can hear Amulek to the end.",
+    "Your neighbor stands on tiptoe. The silver still rests in the hand that offered it.",
+    "When we fell silent we finally heard a sentence to the end.",
+    "So many words changed hands. The silver stayed where it was."
+  ],
+  "e4q3": [
+    "Your hand brushes old leather in the dirt. It is the strap that bound the swords. What can it do now?",
+    "Someone sets down a sword and holds out a long leather strap that bound the blades.",
+    "Give the water jar a handle",
+    "Mend the earth basket",
+    "You double the strap. Two people can now lift the jar together. The first water runs over muddy hands.",
+    "You weave the strap across the split base. The one who laid down a sword shoulders a basketful of earth.",
+    "Two of us carried water by the strap that once bound swords.",
+    "The leather that released the swords now held up the earth."
+  ],
+  "e5q0": [
+    "As the cheers fade a child tries to trace the last letter in sand. Wind keeps erasing it.",
+    "A child crouches on the slope to copy the last line. Wind sweeps the last letter away.",
+    "Shield it with your hands",
+    "Form the letter with pebbles",
+    "The last stroke fits between your hands. The child traces the letter again on a small palm.",
+    "The child ends the stroke with a white stone. From up the slope the letter looks as big as a foot.",
+    "Before the wind could erase it the child copied the letter onto a palm.",
+    "A great letter ending in white stone stayed on the hillside."
+  ],
+  "e5q1": [
+    "You add earth where roofs show above the bank. Half of every shovelful rolls back down.",
+    "Dry soil spills underfoot as you fill the hollow. How can you keep it there?",
+    "Cut a ledge in the slope",
+    "Mix a little water into the soil",
+    "You cut a shallow ledge. Falling soil catches there and makes a bed for the next load.",
+    "Sprinkles of water darken the earth. One firm press leaves every line of your palm in it.",
+    "The bank began to grow again from a ledge cut with one spade.",
+    "For a while the wet earth below the wall kept the lines of my palm."
+  ],
+  "e5q2": [
+    "The grip shakes harder. Your neighbor taps his shield. He is thinking of his mother.",
+    "As the last reply comes back your neighbor taps his shield softly. He starts to speak of his mother.",
+    "Tap along with him",
+    "Ask what he heard at home",
+    "It is the slow beat of his mother kneading dough. As you tap together his shoulders ease.",
+    "He says his name as his mother called it every morning. His voice grows clearer the second time.",
+    "Inside the shield we heard the beat of hands making bread.",
+    "In the middle of the ranks one name held a whole morning at home."
+  ],
+  "e5q3": [
+    "A child balances on one foot behind the crouching figure. A sandal is wedged under the wall.",
+    "Everyone rises except a child feeling around the wall. A sandal is caught between stones.",
+    "Reach between the stones",
+    "Carry the child on your back",
+    "The child hugs the freed sandal with both hands. Off comes its mate and bare feet follow you.",
+    "Small arms circle your neck. A finger points over your shoulder toward the child's family.",
+    "A child holding both sandals close made no sound on bare feet.",
+    "A little finger over my shoulder showed the way that night."
+  ],
+  "e6q0": [
+    "At the corner someone shouts that five men ran. A voice beside you already says they killed the judge.",
+    "As the five explain why they ran toward the court another tale goes round. They were caught running away.",
+    "Ask which way they ran",
+    "Find the first voice",
+    "A woman points with her toe. They ran straight toward the judgment seat. She saw their backs as they passed.",
+    "A boy raises his hand at the mouth of the alley. He saw five men running. What came after that he cannot say.",
+    "I can still see the worn tip of the shoe that pointed toward the judgment seat.",
+    "The boy who admitted what he did not know kept his hand up for a long time."
+  ],
+  "e6q1": [
+    "A child at the edge of the shadow wants to measure up. Will that stone be within reach in five years?",
+    "A child looking up at the sky points to a stone high in the wall. Can I grow that tall in five years?",
+    "Knot a cord at this height",
+    "Let the child stand on my feet",
+    "You knot the cord above the child's head. Leave plenty above the knot for me to grow into!",
+    "Small feet settle on yours. From this little height a hand reaches out and taps the stone.",
+    "The child wanted five years of growing room above the knot.",
+    "Two dusty prints on my feet were our measure of how tall we stood together."
+  ],
+  "e6q2": [
+    "A small voice comes from inside. Is it bright enough to thread a needle without a lamp now?",
+    "Grandmother holds a needle beside the cold lamp. Can you see its eye at this hour of night?",
+    "Hold the needle to the light",
+    "Twist the loose ends together",
+    "A tiny sky fits inside the eye. Grandmother threads it on her first try and laughs as she pulls the thread out again.",
+    "You hand her the twisted thread. She mends a frayed cuff. Every stitch shows in the night.",
+    "I still hear Grandmother laughing as she pulled the thread out for another try.",
+    "I could count the new stitches in the cuff without lighting the lamp."
+  ],
+  "e6q3": [
+    "The gate creaks long after the sheep have passed. A child up ahead keeps looking back at the sound.",
+    "As you shoulder the sack the gate creaks. A child stops. That's the sound of our house!",
+    "Imitate the creak",
+    "Shut the gate together",
+    "You whistle one high note and one low. The child adds the click of the latch at the end.",
+    "You lift the gate together and ease it shut. A small hand slips through the gap to show how to latch it from inside.",
+    "Even far from home two whistles brought the child's answering click of our latch.",
+    "The hand that barely fit through the gate had grown so much by the time we came home."
+  ],
+  "e7q0": [
+    "Your sleeve pulls tight. Something clatters near your feet. Where can you safely step?",
+    "Just before your third signal a broken bowl rolls at your feet. Shards scatter in the dark.",
+    "Brush the pieces aside with a shoe",
+    "Go around along the wall",
+    "Sliding your shoe along the ground you clear a strip. Bare toes behind you gently touch your heel.",
+    "You feel along the wall. At every hollow you call back how many steps remain.",
+    "I never saw who followed me. I remember the warmth against my heel.",
+    "The curves of a wall learned by touch became our map in the dark."
+  ],
+  "e7q1": [
+    "A walking stick falls across the open path. Its owner bends to reach it as more people approach.",
+    "The back row moves. A stick rolls out of the crowd just beyond the reach of an outstretched hand.",
+    "Hand it back upright",
+    "Make room beside its owner",
+    "You turn the handle up. Fingers close around it. Once again the tip beats time with footsteps in the court.",
+    "You turn sideways to part the stream of people. The owner slowly picks up the stick and stands tall.",
+    "Among all those footsteps I remember the beat of a stick on stone.",
+    "For a moment there was just enough courtyard for one person to stand tall."
+  ],
+  "e7q2": [
+    "A shoe lands on the stone Grandfather is about to step on. A child hops on one foot up ahead.",
+    "With a clear view you spot another child missing a shoe. It has rolled to Grandfather's feet.",
+    "Pass it from hand to hand",
+    "Clear a path for the child",
+    "The small shoe sails overhead. The child who catches it stamps both feet for all to hear.",
+    "The two rows open. As the child hops over Grandfather turns the shoe around with his toe.",
+    "So many hands kept one little shoe afloat above our heads.",
+    "I remember Grandfather turning the little shoe toward the child with his toe."
+  ],
+  "e7q3": [
+    "As you fetch another bowl the cooking fire goes out. Smoke rises from the house next door.",
+    "Word comes as you carry the grain. The hearth is cold. Next door they've just put a pot on the fire.",
+    "Take grain next door",
+    "Bring back a live coal",
+    "The neighbor lifts the lid. With more grain in the pot the water rises another knuckle up her measuring finger.",
+    "You carry a coal back in the base of a broken jar. You add dry grass and take turns blowing until it catches.",
+    "A meal for one more person measured one knuckle on a finger.",
+    "Smoke from two evening meals rose from a single coal."
+  ],
+  "e8q0": [
+    "Wind rises before the count is done. Will a ten-year-old still remember today when morning comes?",
+    "Wind brushes away the half mountain left in the dust. Can you bring today back with your eyes shut?",
+    "Recall the first sound of the day",
+    "Choose a color from today",
+    "First comes the clink of two bowls at dawn. Then comes the face of the person who carried them both in one hand.",
+    "You choose the apricot glow on the wall at dusk. Following the light you remember who leaned there.",
+    "The clink of bowls brought back a face from a morning long ago.",
+    "The color that lingered on that wall held the shape of a person too."
+  ],
+  "e8q1": [
+    "At the line after the prophecy the letters blur together in the sinking sun. A little light remains.",
+    "A thin stroke trails below Jacob's name. When you lean in your shadow swallows the letters.",
+    "Tilt the plate",
+    "Shield my eyes from the glare",
+    "Lift the edge a little and evening light pools in the grooves. The end of one line meets the start of the next.",
+    "With a hand above your eyes you see a hairline gap between two strokes you thought were one letter.",
+    "A tiny tilt of the plate joined two broken lines.",
+    "I watched the sun sink just to see one fine space in the writing."
+  ],
+  "e8q2": [
+    "In the shade a thorn snags the cloth around the plates. A tug could snap the dry branch.",
+    "A thorn catches the wrapping on the way down to the water. One foot still balances on a stone.",
+    "Free one thread at a time",
+    "Slide the cloth along the twig",
+    "You lift the thread with a fingernail. One loose strand winds around your finger and trembles in the breeze.",
+    "You ease the cloth to the tip of the thorn. You cradle the twig until it settles back in silence.",
+    "It was a long night with a single thread trembling around my finger.",
+    "My hand waited until even the smallest leaf on the branch lay still."
+  ],
+  "e8q3": [
+    "The light in the boat fades. What will you offer the first person to hear this long story?",
+    "The record that began in a child's hands lies before you. How will you pass it on?",
+    "Read the first line aloud",
+    "Make a seat beside me",
+    "You read slowly. As you pause for breath at the last word a voice beside you reads the next line.",
+    "You move the record from your lap to the space between you. You hold one end. A new hand takes the other.",
+    "Where I paused for breath another voice takes up the story.",
+    "I let go and the record stays level. Someone is holding the other end."
+  ]
+}

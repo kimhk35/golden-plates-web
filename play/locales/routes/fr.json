@@ -1,0 +1,395 @@
+{
+  "last": [
+    "Une voix a traversé la nuit comme la lueur qui éclairait les visages à bord. Cette fois j’ai lu la première ligne.",
+    "Une pierre lumineuse m’a montré la personne en face de moi dans le bateau. Aujourd’hui je lui ai fait une place à mes côtés.",
+    "Ma voix a porté à un enfant l’histoire que Mormon écoutait à dix ans. Son doigt a suivi la ligne suivante.",
+    "Le récit confié à un garçon de dix ans repose sur nos genoux. La petite main qui en tient un bord tourne la page en premier."
+  ],
+  "labels": {
+    "title": "Mes plaques",
+    "decide": "Et maintenant ?",
+    "fiction": "Choix du récit",
+    "reminder": "En chemin",
+    "engrave": "Graver ce souvenir",
+    "saved": "Souvenir gravé",
+    "hint": "Choisis une scène par époque. Elle reviendra à l’époque suivante et à la fin.",
+    "last": "Souvenirs de neuf époques",
+    "first": "Premier choix",
+    "second": "Geste suivant",
+    "read": "Ouvrir le récit",
+    "eras": "Choisir une époque",
+    "prev": "Époque précédente",
+    "next": "Époque suivante"
+  },
+  "closing": [
+    "Quand les vagues se turent",
+    "Un visage dans le désert",
+    "Une place sur les petites plaques",
+    "Une promesse près de l’eau",
+    "Chez un inconnu",
+    "Les mains qui ont déposé les armes",
+    "En attendant l’aube",
+    "Voisins sur un chemin brisé",
+    "Qui lit la ligne suivante"
+  ],
+  "e0q0": [
+    "Un nuage avale le mince rayon. Beran n’ose plus lever le pouce de la fente.",
+    "La corde s’effiloche. Beran garde le pouce sur le côté large du cadre.",
+    "Tracer au charbon",
+    "Nouer un fil",
+    "Je suis le contour du pouce de Beran au charbon. Un croissant noir reste sur le bois.",
+    "Je noue là un fil de la corde. Beran retrouve le nœud même les yeux fermés.",
+    "Ce croissant noir sur la coque me rappelle le pouce de Beran.",
+    "Dans le noir mes doigts trouvaient toujours ce petit nœud en premier."
+  ],
+  "e0q1": [
+    "Une pierre roule sur la toile pliée. En face un enfant tend les mains.",
+    "Une pierre roule dans le creux à la proue. Un enfant aussi aimerait déplacer les pierres.",
+    "Joindre nos paumes",
+    "Former des paires",
+    "Nos mains font un pont. La pierre se repose un instant sur la plus petite paume.",
+    "À chaque pierre que je pose l’enfant en ajoute une. Les deux dernières claquent ensemble.",
+    "Une pierre a fait halte au creux d’une toute petite main.",
+    "Au bruit des deux pierres nos regards se sont croisés."
+  ],
+  "e0q2": [
+    "Les deux coups de pied cessent. La trappe se ferme. Dans un coin quelqu’un répète le premier vers.",
+    "L’ombre de la main retombe. La trappe se ferme. Dans l’ombre une voix bute toujours sur le premier vers.",
+    "Fredonner la suite",
+    "Battre la mesure sur une jarre",
+    "Ma voix déraille sur la dernière note. Un rire fuse du coin. On reprend un ton plus bas.",
+    "Je tapote la jarre vide de trois doigts. Une autre jarre me répond sur le même rythme.",
+    "Ma voix avait déraillé. Nous avions repris le chant en riant.",
+    "Cette nuit-là deux jarres vides se répondaient entre les vagues."
+  ],
+  "e0q3": [
+    "Sous les cailloux recueillis il y a une fine pierre. Si elle glisse toutes les plaques basculeront.",
+    "Le vent tombe un instant. La fine pierre qui soutient les plaques commence à glisser.",
+    "Les soutenir de l’épaule",
+    "Glisser un galet plat",
+    "Un poids froid se pose sur mon épaule. Éther saisit la première plaque des deux mains.",
+    "Je cale un galet près de la pierre. Les plaques vacillent un instant. Éther reprend son souffle.",
+    "Dans la grotte mon épaule a découvert le poids de quelques lignes.",
+    "Dans la grotte le plus grand bruit fut le soupir d’Éther."
+  ],
+  "e1q0": [
+    "Le toit de l’entrepôt plonge la ruelle dans l’ombre. Une jarre renversée barre le passage.",
+    "Le grincement cesse un instant. Une jarre vide roule au milieu de la ruelle silencieuse.",
+    "Redresser la jarre",
+    "Longer le mur",
+    "Un lézard file de dessous la jarre quand je la relève. Je manque de crier.",
+    "J’avance de côté la main au mur. Au tournant seulement je réalise que je retenais mon souffle.",
+    "Cette nuit-là un lézard de la ruelle a eu encore plus peur que moi.",
+    "Je me souviens du long soupir enfin lâché au tournant de la ruelle."
+  ],
+  "e1q1": [
+    "Un enfant dessine un cercle près du feu sur le dessin. C’est la meule à laisser à la maison.",
+    "À côté de moi un enfant mime le geste de tourner une meule. La vraie est trop grosse pour le voyage.",
+    "Tourner avec lui pour de faux",
+    "Dessiner notre premier pain",
+    "On tourne chacun à notre tour et nos épaules se cognent. L’enfant rit. Comme à la maison !",
+    "Je dessine un petit pain grand comme ma paume et le coupe en deux. L’enfant ajoute un trait pour son petit frère.",
+    "Nos épaules se sont cognées en tournant une meule invisible.",
+    "Un trait de plus sur le dessin du pain a réservé une part au petit."
+  ],
+  "e1q2": [
+    "Je me retourne avec la branche. La tunique de Sam est prise entre les rochers. Il a les bras pleins de bois.",
+    "Je ramasse la tige de flèche. Sam s’arrête. Sa tunique a accroché la roche en posant le bois.",
+    "Dégager le tissu",
+    "Partager le fardeau",
+    "Je tire tout doucement. En cherchant une déchirure Sam me montre une épine accrochée au tissu.",
+    "Je prends la moitié du bois. Sam se tourne et se libère. Le sentier est trop étroit pour marcher de front.",
+    "Une épine plus courte qu’un ongle refusait de lâcher le tissu.",
+    "Après le partage du bois Sam et moi avons marché à la file."
+  ],
+  "e1q3": [
+    "L’eau jaillit sous mes pieds sur la bande de sable. La marée monte déjà des deux côtés.",
+    "La mer se glisse sous les rondins. L’écume couvre le sable encore sec il y a un instant.",
+    "Marquer la limite d’une pierre",
+    "Observer depuis les hauteurs",
+    "Je déplace la pierre trois fois. Les vagues reculent juste avant de l’atteindre.",
+    "Du haut de la colline je vois l’eau entrer par deux passages. En un instant le sable devient une île.",
+    "La pierre déplacée trois fois est restée là où les vagues se sont arrêtées.",
+    "De la colline j’ai vu une bande de sable se changer en île."
+  ],
+  "e2q0": [
+    "Il pleut sur la pierre que je viens de poser. Le ciel se reflète dans une flaque au milieu du chemin.",
+    "La pluie ruisselle sur le sol dégagé. Une flaque se forme sur le passage des roues.",
+    "Creuser une rigole sur le côté",
+    "Tasser du gravier",
+    "L’eau file dans la rigole. Au bout du vallon Mira me fait signe. L’eau est arrivée !",
+    "Mira et moi tapons du pied à tour de rôle. Les éclaboussures diminuent. Il ne reste que nos empreintes.",
+    "Mira me faisait signe au bout d’une rigole creusée du doigt.",
+    "Deux paires de traces de pas sous la pluie ont dessiné notre premier chemin."
+  ],
+  "e2q1": [
+    "Mon voisin lit la phrase qui résume la thèse de Shérem. Derrière on ne voit pas un mot.",
+    "Les ombres se superposent sur les écrits. Même sur la pointe des pieds les derniers ne voient rien.",
+    "Passer à l’arrière",
+    "Suivre les lignes du doigt",
+    "Je ne vois que des épaules. La personne devant moi s’écarte et la vue se dégage.",
+    "Quelqu’un lit à haute voix à mesure que je montre les lignes. Du fond on demande de relire une phrase.",
+    "Je ne voyais que des dos avant que quelqu’un s’écarte d’un demi-pas.",
+    "J’entends encore cette voix au fond qui demandait à réentendre une ligne."
+  ],
+  "e2q2": [
+    "Je m’attarde sur le mot joie. Des feuilles sèches crissent sous mes pieds. La forêt s’assombrit.",
+    "Je compte ceux qui vivent loin. Je distingue à peine les feuilles sur les traces.",
+    "Fermer les yeux et écouter",
+    "Regarder entre les feuilles",
+    "J’entends d’abord mon souffle. Quand il s’apaise j’entends même l’eau qui court au loin.",
+    "Une étoile brille entre les branches. Bien plus tard je regarde par le même trou. Elle a bougé.",
+    "Au-delà de mon souffle j’ai entendu l’eau couler au loin.",
+    "Cette nuit-là j’ai eu le temps de voir une étoile passer entre deux branches."
+  ],
+  "e2q3": [
+    "Une rafale balaie le passage dégagé. Le premier feuillet des paroles du roi s’accroche à une corde de tente.",
+    "Les lecteurs attendent. Le vent emporte le premier feuillet. Il flotte à l’envers sur une corde de tente.",
+    "Détendre la corde",
+    "Envelopper une perche de tissu",
+    "Je défais un peu le nœud. La corde s’abaisse. Deux mains sortent de la tente pour saisir le feuillet.",
+    "Je soulève le feuillet avec le bout rembourré. Il se gonfle comme une voile et retombe dans mes bras.",
+    "J’ai détendu la corde et deux mains sont sorties de la tente pour saisir le feuillet.",
+    "Dans le pré les paroles du roi ont gonflé comme une voile avant de tomber dans mes bras."
+  ],
+  "e3q0": [
+    "La pluie tombe sur la plaque sous la lame. Comment garder la trace de cet endroit ?",
+    "La boue recouvre les lettres entre les pierres. Comment marquer cet endroit ?",
+    "Dessiner le mur écroulé",
+    "Compter les pas",
+    "Tu ajoutes une pierre penchée au dessin. Juste dessous un compagnon trouve un autre coin doré.",
+    "Tous les trois pas ton pied bute sur une pierre. Un escalier longe le pied du mur en ruine.",
+    "La pluie a brouillé le dessin. Seule la pierre penchée est restée nette.",
+    "Tous les trois pas mon pied rencontrait une marche ancienne."
+  ],
+  "e3q1": [
+    "Dans le silence du palais on chuchote dehors. Quelqu’un a manqué un mot.",
+    "Tu recules pour voir le jeune prêtre. On tire ta manche. Quelqu’un a manqué les derniers mots.",
+    "Faire place à la porte",
+    "Reprendre les paroles",
+    "Tu te décales d’un empan. Un visage apparaît. Tous retiennent leur souffle jusqu’au bout de la phrase.",
+    "Tu replies un doigt pour chaque idée dans l’ordre. Vos mains s’arrêtent ensemble au mot qui manque.",
+    "Il a suffi d’un empan pour que la voix parvienne à la porte.",
+    "Sur le seuil nous avions tous les deux le même doigt replié."
+  ],
+  "e3q2": [
+    "En marchant côte à côte tu sens un fil à ton pied. La sandale d’un enfant se défait devant toi.",
+    "Un enfant s’arrête au tournant du sentier. Une épine retient un fil de sa sandale.",
+    "Tresser un lacet",
+    "Envelopper le pied de tissu",
+    "L’enfant tend le fil entre ses dents. Une fois le lacet noué il tape deux fois du pied pour l’essayer.",
+    "Tu noues le tissu au-dessus du talon. Un léger froissement accompagne un seul des deux pieds.",
+    "Deux petits coups ont résonné sur le chemin pour essayer le lacet.",
+    "Un pas sur deux faisait bruire le tissu dans les bois."
+  ],
+  "e3q3": [
+    "Deux personnes suivent ton signe et s’arrêtent au coin. Du grain coule de leur sac.",
+    "Des grains brillent derrière les deux derniers marcheurs. La couture du sac a cédé.",
+    "Nouer le coin déchiré",
+    "Retourner le sac",
+    "Tu fais un nœud grand comme un petit doigt. Le grain ne tombe plus et les deux reprennent le même pas.",
+    "Un épi d’orge pointe par le trou désormais en haut. Les deux échangent un sourire.",
+    "Un tout petit nœud a sauvé un sac entier cette longue nuit.",
+    "Même dans le noir un épi d’orge oscillait entre les deux."
+  ],
+  "e4q0": [
+    "Un agneau bêle dans les roseaux. Il se tait à l’approche du serviteur. Que faire ?",
+    "Voilà pourquoi la brebis tourne en rond. Un faible bêlement vient de derrière les roseaux. Que faire ?",
+    "Écarter les roseaux",
+    "Faire reculer le groupe",
+    "Le serviteur et toi tenez les tiges écartées. Deux petits museaux noirs se flairent dans l’ouverture.",
+    "Les gens reculent et leurs ombres quittent l’eau. Une brebis ose descendre jusqu’au bord.",
+    "Je revois deux museaux noirs se reconnaître dans les roseaux.",
+    "La brebis a attendu que nos ombres quittent l’eau pour descendre."
+  ],
+  "e4q1": [
+    "Un enfant imite la mine du roi puis regarde dehors. Sa grand-mère entend-elle de si loin ?",
+    "Un enfant lève les yeux au ciel et salue sa grand-mère. Le récit ne porte pas si loin.",
+    "Aller la voir avec l’enfant",
+    "Ouvrir un passage",
+    "L’enfant grimpe sur ses genoux et commence le récit. Même la voix du roi est bien imitée.",
+    "La foule s’écarte. La grand-mère tend un bras que l’enfant prend pour la guider à la porte.",
+    "Ce jour-là la voix du roi venait des genoux de grand-mère.",
+    "Un passage s’est ouvert et un bras ridé a rejoint l’enfant."
+  ],
+  "e4q2": [
+    "Ton voisin finit de compter les quarante-deux jours. Le bruit couvre la réponse d’Amulek.",
+    "Chaque témoin répète une réponse différente. Ton voisin demande ce qu’Amulek a vraiment dit.",
+    "Attendre la suite",
+    "Montrer la main avec l’argent",
+    "Vous vous taisez. Le premier rang aussi. Cette fois la voix d’Amulek porte jusqu’au dernier mot.",
+    "Ton voisin se hisse sur la pointe des pieds. L’argent est encore dans la main qui l’a offert.",
+    "Dans notre silence nous avons enfin entendu une phrase entière.",
+    "Tant de paroles ont circulé. L’argent est resté dans la même main."
+  ],
+  "e4q3": [
+    "Dans la terre ta main touche une vieille lanière de cuir. Elle liait les épées. À quoi servira-t-elle ?",
+    "La personne qui vient de poser son épée te tend la longue lanière qui retenait les lames.",
+    "Faire une anse à la jarre",
+    "Réparer le panier de terre",
+    "Tu doubles la lanière. On peut soulever la jarre à deux. La première eau coule sur des mains boueuses.",
+    "Tu tresses le cuir dans le fond fendu. La personne qui a posé son épée charge le panier plein sur son épaule.",
+    "Nous portions l’eau à deux avec la lanière des épées.",
+    "Le cuir qui avait libéré les lames retenait maintenant la terre."
+  ],
+  "e5q0": [
+    "Les cris cessent. Un enfant essaie de tracer la dernière lettre dans le sable. Le vent efface ses traits.",
+    "Un enfant s’accroupit sur la pente pour copier la dernière ligne. Le vent emporte la dernière lettre.",
+    "Faire écran avec les mains",
+    "Poser des cailloux",
+    "Le dernier trait tient entre tes mains. L’enfant retrace la lettre dans sa paume.",
+    "L’enfant finit le trait par une pierre blanche. Vue d’en haut la lettre est grande comme un pied.",
+    "Avant le retour du vent l’enfant a copié la lettre dans sa paume.",
+    "Sur la pente une grande lettre finissait par une pierre blanche."
+  ],
+  "e5q1": [
+    "Tu ajoutes de la terre là où les toits dépassent. La moitié de chaque pelletée redescend.",
+    "En comblant le creux tu vois la terre sèche filer sous tes pieds. Comment la retenir ?",
+    "Tailler un petit replat",
+    "Mouiller un peu la terre",
+    "Tu tailles un replat à la pelle. La terre qui glisse s’y arrête et sert de base à la pelletée suivante.",
+    "Un peu d’eau assombrit la terre. Tu appuies fort et chaque ligne de ta main s’y imprime.",
+    "Le talus a recommencé à monter à partir d’un seul coup de pelle.",
+    "Sous la muraille la terre humide a gardé les lignes de ma main."
+  ],
+  "e5q2": [
+    "La poignée tremble davantage. Ton voisin tapote son bouclier. Il pense à sa mère.",
+    "À la dernière réponse ton voisin tapote son bouclier. Il va te parler de sa mère.",
+    "Suivre son rythme",
+    "Évoquer les voix de chez lui",
+    "C’est le rythme lent de sa mère qui pétrissait le pain. Quand vous tapez ensemble ses épaules se détendent.",
+    "Il dit son nom comme sa mère l’appelait chaque matin. Sa voix s’éclaircit la deuxième fois.",
+    "Le bouclier résonnait au rythme de mains qui pétrissaient du pain.",
+    "Au milieu des rangs un nom contenait tout un matin à la maison."
+  ],
+  "e5q3": [
+    "Un enfant se tient sur un pied derrière la silhouette penchée. Sa sandale est coincée au pied du mur.",
+    "Tous se lèvent sauf un enfant qui tâtonne au bas du mur. Sa sandale est prise entre deux pierres.",
+    "Glisser la main dans la fente",
+    "Porter l’enfant sur le dos",
+    "L’enfant serre la sandale libérée contre lui. Il retire l’autre et te suit pieds nus.",
+    "De petits bras entourent ton cou. Un doigt par-dessus ton épaule indique où est la famille.",
+    "Les deux sandales contre lui l’enfant marchait pieds nus sans bruit.",
+    "Cette nuit-là un petit doigt par-dessus mon épaule m’a guidé."
+  ],
+  "e6q0": [
+    "Au coin de la rue on crie que cinq hommes couraient. À côté de toi on dit déjà qu’ils ont tué le juge.",
+    "Les cinq expliquent pourquoi ils ont couru. Derrière eux on raconte qu’ils ont été pris en pleine fuite.",
+    "Demander dans quel sens ils couraient",
+    "Retrouver la première voix",
+    "Une femme indique la direction du bout du pied. Ils couraient droit vers le siège du juge.",
+    "Un garçon lève la main à l’entrée de la ruelle. Il a vu courir cinq hommes. Il ignore ce qui a suivi.",
+    "Je revois le bout usé de la chaussure qui montrait le siège du juge.",
+    "Le garçon qui a su dire ce qu’il ignorait a gardé la main levée longtemps."
+  ],
+  "e6q1": [
+    "Un enfant au bord de l’ombre veut mesurer sa taille. Pourra-t-il toucher cette pierre dans cinq ans ?",
+    "Un enfant lève les yeux et montre une pierre tout en haut du mur. Est-ce que je serai si grand dans cinq ans ?",
+    "Nouer un fil à sa hauteur",
+    "Le laisser monter sur mes pieds",
+    "Tu fais un nœud juste au-dessus de sa tête. L’enfant réclame une bonne longueur de fil au-dessus pour grandir.",
+    "Deux petits pieds se posent sur les tiens. De là une main se tend et tapote la pierre.",
+    "L’enfant voulait cinq années de fil au-dessus du nœud pour grandir.",
+    "Deux empreintes de poussière sur mes pieds donnaient notre taille à tous les deux."
+  ],
+  "e6q2": [
+    "Une petite voix s’élève dans la pièce. Peut-on déjà enfiler une aiguille sans allumer la lampe ?",
+    "Grand-mère tient une aiguille près de la lampe éteinte. Peut-on voir le chas à cette heure de la nuit ?",
+    "Lever l’aiguille vers la lumière",
+    "Tordre le bout du fil",
+    "Un coin de ciel tient dans le chas. Grand-mère passe le fil du premier coup et le retire en riant.",
+    "Tu lui tends le fil torsadé. Elle raccommode une manche effilochée. En pleine nuit on voit chaque point.",
+    "J’entends encore le rire de grand-mère quand elle retirait le fil pour recommencer.",
+    "J’ai pu compter les points neufs de la manche sans allumer la lampe."
+  ],
+  "e6q3": [
+    "Les moutons sont sortis et la barrière grince encore. Devant toi un enfant se retourne à chaque grincement.",
+    "Tu charges le sac sur ton dos. La barrière grince. Un enfant s’arrête. C’est le bruit de chez nous !",
+    "Imiter le grincement",
+    "Fermer la barrière à deux",
+    "Tu siffles une note aiguë puis une grave. L’enfant ajoute le petit clic du loquet à la fin.",
+    "Vous soulevez la barrière pour la fermer doucement. Une petite main se glisse dans la fente pour montrer comment fermer de l’intérieur.",
+    "Même loin de chez nous il suffisait de deux notes pour que l’enfant imite le loquet.",
+    "Au retour la main qui passait tout juste dans la fente avait bien grandi."
+  ],
+  "e7q0": [
+    "Ta manche se tend brusquement. Quelque chose dégringole à tes pieds. Où poser le pied ?",
+    "Avant ton troisième signal un bol cassé roule à tes pieds. Des éclats se dispersent dans le noir.",
+    "Écarter les éclats du pied",
+    "Faire le tour en longeant le mur",
+    "Tu balaies le sol sans lever le pied pour dégager un passage. Des orteils nus effleurent ton talon.",
+    "Tu avances à tâtons le long du mur. À chaque creux tu annonces derrière toi le nombre de pas qui restent.",
+    "Je n’ai pas vu qui me suivait. Je me rappelle la chaleur contre mon talon.",
+    "Les reliefs du mur appris du bout des doigts ont été notre carte dans le noir."
+  ],
+  "e7q1": [
+    "Un bâton tombe au milieu du passage. Son propriétaire se penche pour le saisir tandis que d’autres approchent.",
+    "Le dernier rang s’ébranle. Un bâton roule entre les gens tout juste hors de portée d’une main tendue.",
+    "Rendre le bâton debout",
+    "Faire de la place à ses côtés",
+    "Tu présentes la poignée vers le haut. Les doigts se referment et le bâton reprend le rythme des pas dans la cour.",
+    "Tu te mets de profil pour dévier la file. Le propriétaire ramasse son bâton sans hâte et se redresse de toute sa taille.",
+    "Parmi tous ces pas je me souviens du rythme du bâton sur la pierre.",
+    "Un instant il y a eu juste assez de place dans la cour pour se redresser."
+  ],
+  "e7q2": [
+    "Une chaussure tombe sur la pierre où Grand-père va poser le pied. Un enfant avance à cloche-pied devant vous.",
+    "La vue se dégage. Un autre enfant a perdu une chaussure. Elle a roulé jusqu’aux pieds de Grand-père.",
+    "La passer de main en main",
+    "Faire place à l’enfant",
+    "La petite chaussure vogue au-dessus des têtes. L’enfant la reçoit et tape des deux pieds pour se faire entendre.",
+    "Les deux rangs s’écartent. L’enfant arrive à cloche-pied et Grand-père tourne la chaussure du bout du pied.",
+    "Tant de mains ont porté cette petite chaussure au-dessus de nos têtes.",
+    "Je revois Grand-père tourner la chaussure vers l’enfant du bout du pied."
+  ],
+  "e7q3": [
+    "Le temps d’aller chercher un bol de plus et le feu s’éteint. De la fumée monte de la maison voisine.",
+    "En portant le grain tu apprends que le foyer est froid. À côté on vient de mettre la marmite sur le feu.",
+    "Porter du grain à côté",
+    "Rapporter une braise",
+    "La voisine soulève le couvercle. Avec plus de grain l’eau monte d’une phalange sur le doigt qui sert de mesure.",
+    "Tu rapportes une braise dans le fond d’une jarre cassée. Vous ajoutez de l’herbe sèche et soufflez à tour de rôle. Le feu prend.",
+    "La part d’une personne de plus se mesurait à une phalange.",
+    "La fumée de deux repas du soir montait d’une seule braise."
+  ],
+  "e8q0": [
+    "Le vent se lève avant la fin du compte. Un enfant de dix ans se souviendra-t-il demain de cette journée ?",
+    "Le vent efface la moitié de montagne encore visible sur le sol. Peux-tu revivre cette journée les yeux fermés ?",
+    "Retrouver le premier son du jour",
+    "Choisir une couleur du jour",
+    "Deux bols qui s’entrechoquent au matin. Puis revient le visage de la personne qui tenait les deux d’une seule main.",
+    "Tu choisis la lumière abricot sur le mur au couchant. En la suivant tu retrouves la personne qui s’y adossait.",
+    "Le tintement des bols m’a rendu un visage d’un matin lointain.",
+    "La couleur restée sur ce mur avait aussi gardé une silhouette."
+  ],
+  "e8q1": [
+    "À la ligne qui suit la prophétie les lettres se confondent au soleil couchant. Il reste un peu de lumière.",
+    "Un trait fin court sous le nom de Jacob. Tu te penches et ton ombre engloutit les lettres.",
+    "Incliner la plaque",
+    "Protéger mes yeux du reflet",
+    "Tu soulèves un bord. La lumière du soir emplit les sillons et la fin d’une ligne rejoint le début de la suivante.",
+    "La main en visière tu distingues un espace fin comme un cheveu entre deux traits qui semblaient former une seule lettre.",
+    "Il a suffi d’incliner à peine la plaque pour réunir deux lignes.",
+    "J’ai vu le soleil se coucher à force de chercher un mince espace dans l’écriture."
+  ],
+  "e8q2": [
+    "À l’ombre une épine accroche le tissu qui enveloppe les plaques. Un geste brusque briserait la branche sèche.",
+    "En descendant vers l’eau tu accroches le tissu à une épine. Un pied repose encore sur une pierre.",
+    "Libérer un fil à la fois",
+    "Faire glisser le tissu sur la branche",
+    "Tu soulèves le fil avec l’ongle. Un brin libéré s’enroule autour de ton doigt et frémit dans la brise.",
+    "Tu pousses le tissu jusqu’à la pointe de l’épine. Tu soutiens la branche pour qu’elle reprenne sa place sans bruit.",
+    "La nuit fut longue avec un seul fil qui tremblait autour de mon doigt.",
+    "Ma main a attendu que la plus petite feuille de la branche reste immobile."
+  ],
+  "e8q3": [
+    "La lumière dans la barque pâlit. Que donneras-tu à la personne qui entendra cette longue histoire pour la première fois ?",
+    "Les annales qui ont commencé entre les mains d’un enfant sont devant toi. Comment les transmettre ?",
+    "Lire la première ligne à voix haute",
+    "Faire une place à côté de moi",
+    "Tu lis lentement. Au dernier mot tu reprends ton souffle. Une voix à côté de toi lit la ligne suivante.",
+    "Tu glisses les annales de tes genoux entre vous deux. Tu tiens un bout. Une autre main soutient l’autre.",
+    "Là où je reprends mon souffle une autre voix poursuit le récit.",
+    "Je lâche les annales et elles ne basculent pas. Quelqu’un tient l’autre bout."
+  ]
+}

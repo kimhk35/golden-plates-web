@@ -224,6 +224,8 @@ function label(el, ko, english) {
 }
 function update() {
   document.querySelectorAll('.close').forEach(btn => label(btn,'닫기','Close'));
+  label($('filmCC'),'자막','Captions');
+  label($('filmExpand'),'전체 화면','Full screen');
   label($('back'),'앞 시대','Previous era');
   label($('forward'),'다음 시대','Next era');
   label($('prev'),'이전 그림','Previous painting');
@@ -1222,11 +1224,11 @@ function syncJournal(){
   $('journalLink').textContent=$('journalTitle').textContent=$('journalQuick').textContent=w[0];
   $('journalStatus').textContent=w[state?1:14];
   motionLabel();
-  const q=['ko','en'].includes(code)?'':'?lang='+encodeURIComponent(code);
+  const q=window.gpPlayQuery||'?lang='+encodeURIComponent(code);
   adventures.forEach((route,i)=>{
     const el=$(route+'Launch'),n=state?.scores[i]||0,max=[9,6,3][i];
     const complete=n===max,started=n>0||(i===2&&state?.found>0);
-    el.setAttribute('href','play/'+q+'#'+route+(code==='en'?'-en':''));
+    el.setAttribute('href','play/'+q+'#'+route);
     el.querySelector('h3').textContent=titles[i];
     el.dataset.score=String(n);
     let detail=w[7+i];
