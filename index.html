@@ -14,6 +14,17 @@
 <link rel="stylesheet" href="chronicles.css?v=story12">
 <script src="chronicles.js?v=story12" type="module"></script>
 <script src="tally.js" type="module"></script>
+<style>
+.hero .in p[data-t=tagline]{margin-bottom:17px}
+#launchTier{display:flex;width:fit-content;max-width:100%;overflow-wrap:anywhere;align-items:center;gap:5px;box-sizing:border-box;padding:5px;background:linear-gradient(125deg,#071722f0,#19384aea);border-radius:15px;border:1px solid #b39565b8;box-shadow:0 8px 22px #01111c38;margin:0 0 18px;line-height:1.25}
+#launchTier b{padding:0 11px;font-size:14px;color:#ffe1a4}
+#launchTier button{border:1px solid #8ba0aa42;border-radius:10px;background:#6e99ac16;font:inherit;line-height:1.2;font-size:15px;font-weight:750;color:#f3f8fc;min-width:56px;min-height:41px;padding:6px 15px;touch-action:manipulation;cursor:pointer}
+#launchTier button:hover{border-color:#d6dce7b8}
+#launchTier button:focus-visible{outline:3px solid #baffe9;outline-offset:2px}
+#launchTier button[aria-pressed=true]{color:#352308;background:linear-gradient(#fff0c4,#ebb966);border-color:#ffe6ae;box-shadow:0 3px 9px #0005}
+@media(max-width:830px){#launchTier{margin:0 auto 13px}#launchTier button{padding-inline:9px;flex:1}#launchTier b{padding-inline:6px}}
+@media(max-width:550px){#launchTier:not(:lang(ko)) b{display:none}#launchTier button{font-size:14px;min-width:0;max-width:29vw}#launchTier:lang(ko) button{min-width:55px}}
+</style>
 </head>
 <body>
 <svg hidden aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -40,6 +51,12 @@
   <div class="kicker" data-t="kicker">몰몬경 이야기 여행</div>
   <h1 data-t="title">금판의 연대기</h1>
   <p data-t="tagline">한 사람의 선택이 천 년의 기록을 엽니다.<br>나만의 캐릭터로 몰몬경의 아홉 시대를 탐험하세요.</p>
+  <div id="launchTier" role="group" aria-labelledby="launchTierLabel">
+   <b id="launchTierLabel">난이도</b>
+   <button type="button" data-level="easy" aria-pressed="false">하</button>
+   <button type="button" data-level="normal" aria-pressed="true">중</button>
+   <button type="button" data-level="hard" aria-pressed="false">상</button>
+  </div>
   <div class="actions">
    <a class="btn" data-play href="play/"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3v18l16-9Z"/></svg><span data-t="play">게임 시작</span></a>
    <a class="btn" id="worldLaunch" href="play/#world"><svg aria-hidden="true"><use href="#compass"/></svg><span data-t="world">월드 탐험</span></a>
@@ -332,6 +349,37 @@ function guess() {
 }
 let saved = null;
 try { saved = localStorage.getItem('gp-site-lang'); } catch {}
+const tierNames={
+ ko:['난이도','하','중','상'],en:['Difficulty','Easy','Normal','Hard'],
+ ja:['難易度','初級','中級','上級'],'zh-Hant':['難度','簡單','普通','困難'],
+ es:['Dificultad','Fácil','Normal','Difícil'],fr:['Difficulté','Facile','Normal','Difficile'],
+ de:['Stufe','Leicht','Normal','Schwer'],tl:['Antas','Madali','Katamtaman','Mahirap'],
+ ru:['Уровень','Легко','Средне','Сложно'],vi:['Độ khó','Dễ','Vừa','Khó']
+};
+const picks=Array.from(document.querySelectorAll('#launchTier button'));
+let chosen=null;
+function refreshTiers(){
+ let d=chosen;
+ if(!d)try{d=JSON.parse(localStorage.getItem('gpc_save_v2'))?.settings?.difficulty}catch{}
+ if(!picks.some(b=>b.dataset.level===d))d='normal';
+ const names=tierNames[document.documentElement.lang]||tierNames.en;
+ document.getElementById('launchTierLabel').textContent=names[0];
+ picks.forEach((b,i)=>{
+   b.textContent=names[i+1];b.setAttribute('aria-pressed',String(d===b.dataset.level));
+ });
+ // Forward only explicit choices. Never overwrite progress from this page.
+ document.querySelectorAll('a[href]').forEach(a=>{
+   const url=new URL(a.href,location.href);
+   if(url.origin!==location.origin||url.pathname!==new URL('play/',location.href).pathname)return;
+   if(chosen)url.searchParams.set('level',chosen);else url.searchParams.delete('level');
+   a.href=url.href;
+ });
+}
+picks.forEach(b=>b.addEventListener('click',()=>{chosen=b.dataset.level;refreshTiers()}));
+document.addEventListener('languagechange',()=>queueMicrotask(refreshTiers));
+window.addEventListener('pageshow',e=>{if(e.persisted)chosen=null;refreshTiers()});
+window.addEventListener('storage',e=>{if(e.key==='gpc_save_v2'){chosen=null;refreshTiers()}});
+refreshTiers();
 const asked = new URLSearchParams(location.search).get('lang');
 setLang([asked, saved].find((l) => LANGS.includes(l)) || guess(), LANGS.includes(asked));
 document.getElementById('siteLang').addEventListener('change', (e) => {
