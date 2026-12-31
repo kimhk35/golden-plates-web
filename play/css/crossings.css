@@ -150,3 +150,8 @@ dialog.cr-book[open]{display:grid;grid-template-rows:auto minmax(0,1fr);position
   #screen-quest .cr-crest{width:32px}
   #screen-quest .cr-ship{width:47px}
 }
+/* English mission names can take three lines on compact handsets. */
+@media(max-width:900px){
+  .cr-book:lang(en) .cr-paint{min-height:240px}
+  .cr-book:lang(en) .cr-caption{bottom:max(24%,74px)}
+}
