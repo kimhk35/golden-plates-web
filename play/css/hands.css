@@ -1,0 +1,158 @@
+/* Spoken perspective within the story caption and the reader. */
+.hp-aside{border-inline-start:3px solid #82d4bf;padding:8px 13px;margin:7px 0 11px;background:#103e476b;border-radius:1px 10px 10px 1px;color:#e8fbf9;font:500 clamp(15px,1.13vw,20px)/1.5 var(--gp-sans);text-align:start;word-break:keep-all;overflow-wrap:anywhere}
+.hp-aside:not([hidden]){display:block}
+.hp-aside.speaking{background:#205551a1;border-color:#fce3a3}
+.hp-aside b,.cr-book .hp-aside b{color:#9febda;font:700 .91em/1.4 var(--gp-sans);margin-right:.7em;display:inline}
+#screen-quest .story-cap .hp-aside{grid-column:1/-1}
+.hp-run .cr-pick small.hp-kind{font-size:12px;white-space:nowrap;align-self:center;min-width:auto;color:#a3e5d5}
+.hp-run .cr-pick span{min-width:0}
+.hp-run .mt-switch{max-width:100%;white-space:normal;border-radius:13px}
+.hp-run .mt-switch small{white-space:nowrap}
+.hp-run .cr-sheet .mt-start{gap:7px 10px}
+.hp-run .cr-sheet .cr-options{gap:10px}
+.hp-run .cr-sheet .cr-pick{padding:13px 15px}
+.hp-run .cr-sheet .cr-prompt{line-height:1.53}
+/* A full screen theatre with a separate work surface. The only time-based
+   display is the signal itself. It can be replayed at any time. */
+dialog.hp-dialog[open]{
+ position:fixed;inset:0;display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);
+ grid-template-rows:auto minmax(0,1fr);margin:auto;border:1px solid #d2ad716b;border-radius:25px;
+ width:min(1190px,96vw);max-width:100%;height:min(825px,94dvh);max-height:100dvh;
+ box-shadow:0 28px 120px #000b,inset 0 0 0 4px #fff1;
+ color:#fff9e6;padding:0;overflow:auto;overscroll-behavior:contain;
+ background:radial-gradient(ellipse at 71% 37%,#1b4356,#102739 51%,#06101e 100%);
+ font:500 16px/1.5 var(--gp-sans);text-align:left;word-break:keep-all;overflow-wrap:anywhere
+}
+.hp-dialog::backdrop{background:#030913e8;backdrop-filter:blur(8px)}
+dialog.hp-dialog *{box-sizing:border-box}
+dialog.hp-dialog p{margin:0;color:inherit}
+.hp-dialog :is(.hp-head,.hp-voice,.hp-eyebrow,.hp-rank,.hp-origin,.hp-foot,.hp-controls,.hp-pads,.hp-trail){display:flex;align-items:center;gap:10px}
+.hp-dialog :is(.hp-head,.hp-voice){justify-content:space-between}
+.hp-dialog .hp-head{grid-column:1/-1;min-width:0;padding:12px 18px 12px 24px;background:linear-gradient(102deg,#142d40,#0d1b2b);border-bottom:1px solid #b39b674a}
+.hp-dialog .hp-rank{color:#d3e5e7;font-size:14px;gap:6px}
+.hp-dialog .hp-rank span{margin-right:5px}
+dialog.hp-dialog button{color:#f9f6ea;font:650 15px/1.28 var(--gp-sans);border:1px solid #bcd9de55;cursor:pointer;border-radius:12px;min-height:43px;min-width:43px;background:linear-gradient(#234255,#102737);padding:8px 14px;box-shadow:inset 0 1px #fffc,0 2px 5px #03142244;touch-action:manipulation;letter-spacing:0;white-space:normal}
+dialog.hp-dialog button:focus-visible{outline:3px solid #ffdf8d;outline-offset:3px}
+dialog.hp-dialog button:disabled{cursor:default}
+dialog.hp-dialog button:is([aria-pressed=true],[data-testid=hp-next],[data-testid=hp-watch]){background:linear-gradient(165deg,#ffeec2,#efba6b);color:#152331;border-color:#ffe4a3;box-shadow:0 3px 16px #fcd39121,inset 0 1px #fff9}
+.hp-dialog .hp-side{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:safe flex-end;min-width:0;overflow:auto;background:#102132}
+.hp-dialog .hp-image,.hp-dialog .hp-side:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:center}
+.hp-dialog .hp-side:after{content:'';z-index:-1;background:linear-gradient(0deg,#071726 2%,#071726fa 13%,#091927db 42%,#07172650 72%,transparent 100%)}
+.hp-dialog .hp-ink{padding:24px clamp(18px,2.6vw,44px) clamp(18px,4vh,50px);text-shadow:0 2px 6px #000b}
+.hp-dialog .hp-eyebrow{color:#f8dfa4;font-weight:660;font-size:14px;flex-wrap:wrap;gap:4px 14px}
+.hp-dialog .hp-eyebrow b{letter-spacing:.14em;font-variant-numeric:tabular-nums}
+.hp-dialog .hp-eyebrow small{color:#d6e6ee;font-size:12px}
+dialog.hp-dialog h2{font:760 clamp(26px,2.8vw,46px)/1.3 var(--gp-serif);letter-spacing:-.03em;color:#fff;margin:9px 0 28px;text-wrap:balance}
+.hp-dialog .hp-voice strong{color:#9df2da;font-size:clamp(16px,1.4vw,21px)}
+dialog.hp-dialog .hp-voice button{min-height:37px;background:#081423a8;font-size:13px;color:#d4ecef;border-radius:22px;padding:7px 13px;box-shadow:none}
+dialog.hp-dialog .hp-words{font:570 clamp(17px,1.45vw,24px)/1.6 var(--gp-serif);text-wrap:pretty;margin:8px 0 20px}
+.hp-dialog .hp-origin{font-size:15px;color:#e6efed;border-top:1px solid #d5eac545;padding-top:14px;gap:6px 13px;flex-wrap:wrap}
+.hp-dialog .hp-origin small{color:#97cec9}
+.hp-dialog .hp-origin b{color:#f5d096;margin-left:auto}
+.hp-dialog .hp-board{display:flex;flex-direction:column;align-items:stretch;justify-content:safe center;gap:clamp(6px,1.7vh,20px);min-width:0;padding:clamp(12px,2.8vh,34px) 6%;overflow:auto;text-align:center;background:radial-gradient(ellipse at 50% 50%,#54a2af16,transparent 67%)}
+.hp-dialog .hp-how{font-size:clamp(16px,1.32vw,21px);line-height:1.52;font-weight:650;text-wrap:balance;color:#fef6df}
+.hp-dialog .hp-canvas{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:0;flex:1}
+.hp-dialog .hp-trail,.hp-dialog .hp-pads,.hp-dialog .hp-controls,.hp-dialog .hp-foot{justify-content:center}
+.hp-dialog .hp-controls:empty{display:none}
+.hp-dialog .hp-foot button{min-width:100px}
+.hp-dialog .hp-foot [data-testid=hp-next]{width:min(345px,100%)}
+.hp-dialog .hp-status{color:#b2e9e1;min-height:1.5em;font:650 clamp(15px,1.15vw,18px)/1.45 var(--gp-sans);font-variant-numeric:tabular-nums}
+.hp-dialog .hp-grid{display:grid;position:relative;width:auto;height:100%;max-height:min(45vw,495px);max-width:90%;flex:none;aspect-ratio:1;grid-template-columns:repeat(var(--n),1fr);grid-template-rows:repeat(var(--n),1fr);gap:3px;border:2px solid #bf9b64;border-radius:5%;box-shadow:0 16px 32px #02081280,inset 0 0 0 3px #071320,0 0 0 4px #10232e,0 0 0 5px #916b4599;padding:8px;background:#544731}
+dialog.hp-dialog .hp-grid button{position:relative;width:100%;height:100%;padding:0;min-width:0;min-height:0;border-radius:13%;color:#799ca6;box-shadow:inset 1px 2px 0 #8097a47a,inset -1px -3px 0 #07111d80,0 2px 3px #0009;border:0;background:linear-gradient(142deg,#304d5a,#16313f 62%,#153041)}
+.hp-grid button svg{display:block;width:100%;height:100%}
+dialog.hp-dialog .hp-grid button.lit{background:linear-gradient(138deg,#447675,#1c4d4e);color:#ffdc87}
+.hp-grid .lit svg{filter:drop-shadow(0 0 4px #ffc85f70)}
+.hp-grid .lit .hp-jewel{fill:#fff7b8}
+.hp-dialog .hp-marker{position:absolute;inset:50% auto auto -25px;transform:translate(-50%,-50%);color:#ffe2a0;font-size:23px;text-shadow:0 0 12px #ffb2309e}
+.hp-dialog :is(.hp-grid[data-side="0"] .hp-out,.hp-grid[data-side="1"] .hp-in){left:calc(100% + 25px)}
+dialog.hp-dialog .hp-dial{display:block;max-height:100%;max-width:100%;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 12px 18px #0106119c)}
+.hp-dial .hp-piece{transform-origin:0 0;transition:transform .29s ease-out;cursor:pointer}
+.hp-dial g.hp-fit>path:last-child{fill:#97ffe3;stroke:#296d5a}
+.hp-dialog .hp-controls button.hp-fit{border-color:#a3f2d3;color:#b1ffe5;background:#20574d}
+.hp-dialog .hp-controls button span{font-size:1.2em;margin-right:5px}
+.hp-dialog .hp-controls [data-testid=hp-watch]{min-width:155px}
+.hp-dialog [data-testid=hp-watch]:disabled{opacity:.6}
+.hp-dialog .hp-pads{position:relative;width:100%;gap:clamp(5px,.9vw,17px);isolation:isolate}
+.hp-dialog .hp-pads:before{content:'';position:absolute;width:95%;height:2px;background:#d0ac67;z-index:-1;opacity:.55}
+dialog.hp-dialog .hp-pads button{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:1;max-width:110px;min-width:0;min-height:0;aspect-ratio: .78;padding:10px 0;gap:10%;border-radius:48% 48% 20% 20%;box-shadow:inset 0 0 0 4px #081521,0 6px 0 #061425,0 12px 24px #020b168a;border-color:#ad905f;background:radial-gradient(ellipse at center 28%,#3e6b78,#193340 62%,#122432);color:#fce1ae;font-size:20px;opacity:1}
+.hp-dialog .hp-pads svg{width:54%;max-height:52%}
+dialog.hp-dialog .hp-pads button.lit{background:radial-gradient(#fffbe1,#ffca6a);color:#2a362b;box-shadow:0 0 18px #ffda6c9f,0 0 40px #f5b4548a;transform:translateY(-5px);border-color:white}
+.hp-dialog .hp-trail{gap:9px;margin-bottom:10%}
+.hp-dialog .hp-trail i{display:grid;place-items:center;width:clamp(21px,3vw,35px);aspect-ratio:1;color:#ffebc5;border-radius:50%;border:1px solid #9eb9c6;box-shadow:inset 0 0 7px #041a23a8;background:#183545;font-size:16px;font-weight:700;font-style:normal}
+.hp-dialog .hp-trail .active{background:#ffdf9d;box-shadow:0 0 13px #ffdf9d}
+.hp-dialog .hp-trail .passed{background:#27594f;color:#edfffa;border-color:#b3fce9}
+dialog.hp-dialog button.hint{outline:3px solid #ffdf8f;outline-offset:-2px;z-index:1}
+.hp-dialog[data-won=true] .hp-canvas{filter:drop-shadow(0 0 13px #fce3a945)}
+.hp-dialog[data-won=true] .hp-status{color:#ffe8b3}
+@media (hover:hover){
+ dialog.hp-dialog button:enabled:hover{filter:brightness(1.2);border-color:#e6c784}
+ dialog.hp-dialog .hp-grid button:enabled:hover{outline:2px solid #ceeddd;outline-offset:-2px}
+}
+@media(max-width:730px) and (orientation:portrait){
+ dialog.hp-dialog[open]{display:flex;flex-direction:column;width:100%;height:100dvh;border:0;border-radius:0;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+ .hp-dialog .hp-head{padding:8px 4%;gap:6px;flex:none}
+ .hp-dialog .hp-rank{font-size:12px;gap:4px}
+ .hp-dialog .hp-rank span{display:none}
+ dialog.hp-dialog .hp-head button{font-size:13px;min-width:38px;min-height:39px;padding:7px 10px}
+ .hp-dialog .hp-side{overflow:visible;flex:none}
+ .hp-dialog .hp-side:after{background:linear-gradient(0deg,#081826 0%,#071726dd 50%,#07162288 100%)}
+ .hp-dialog .hp-ink{padding:13px 5%}
+ .hp-dialog .hp-eyebrow{font-size:12px}
+ dialog.hp-dialog .hp-ink h2{font-size:clamp(22px,6vw,29px);margin:5px 0 8px}
+ dialog.hp-dialog .hp-words{font-size:16px;line-height:1.48;margin:3px 0 10px}
+ .hp-dialog .hp-origin{font-size:13px;padding-top:8px}
+ dialog.hp-dialog .hp-board{flex:1;overflow:visible;gap:8px;padding:13px 5%;min-height:max-content}
+ .hp-dialog .hp-how{font-size:15px;line-height:1.4}
+ .hp-dialog .hp-canvas{flex:1 0 auto;min-height:0}
+ .hp-dialog .hp-grid{height:auto;width:min(89%,41dvh,420px);min-width:min(89%,243px);max-height:none}
+ .hp-dialog .hp-marker{font-size:18px;left:-20px}
+ .hp-dialog :is(.hp-grid[data-side="0"] .hp-out,.hp-grid[data-side="1"] .hp-in){left:calc(100% + 20px)}
+ .hp-dialog .hp-dial{max-height:min(34dvh,78vw);min-height:200px}
+ .hp-dialog .hp-trail{margin:12% 0}
+ .hp-dialog .hp-pads{margin-bottom:10%}
+ .hp-dialog .hp-controls{gap:8px}
+ .hp-dialog .hp-controls button{padding:7px 11px}
+ .hp-dialog .hp-status{font-size:14px}
+ .hp-dialog .hp-foot button{min-height:42px}
+ .hp-run .cr-sheet .cr-pick{font-size:15px;padding:11px}
+}
+@media(max-height:550px) and (orientation:landscape){
+ dialog.hp-dialog[open]{width:100%;height:100dvh;border-radius:0;grid-template-columns:41% 59%}
+ .hp-dialog .hp-head{padding:6px 14px}
+ dialog.hp-dialog .hp-head button,dialog.hp-dialog .hp-board button:not(.hp-pads button,.hp-grid button){font-size:13px;min-height:33px;padding:4px 10px}
+ .hp-dialog .hp-ink{padding:12px 16px}
+ dialog.hp-dialog h2{font-size:20px;margin:6px 0}
+ .hp-dialog .hp-eyebrow,.hp-dialog .hp-origin{font-size:12px;gap:4px 8px}
+ .hp-dialog .hp-origin{padding-top:6px}
+ .hp-dialog .hp-voice strong{font-size:14px}
+ dialog.hp-dialog .hp-words{font-size:14px;line-height:1.45;margin:5px 0 9px}
+ .hp-dialog .hp-board{gap:5px;padding:7px 4%}
+ .hp-dialog .hp-how,.hp-dialog .hp-status{font-size:13px;line-height:1.3}
+ .hp-dialog .hp-grid{max-height:none;padding:5px;gap:2px}
+ .hp-dialog .hp-pads{width:84%}
+ .hp-dialog .hp-pads button{max-width:68px}
+ .hp-dialog .hp-trail{margin-bottom:3%}
+}
+@media(prefers-reduced-motion:reduce){.hp-dial .hp-piece{transition:none}}
+@media(max-width:730px) and (orientation:portrait) and (max-height:790px){
+ .hp-dialog .hp-head{padding:5px 4%}
+ .hp-dialog .hp-ink{padding:8px 5%}
+ .hp-dialog .hp-ink .hp-voice button{min-height:31px;padding:5px 11px}
+ dialog.hp-dialog .hp-ink h2{font-size:21px;margin:3px 0 4px}
+ dialog.hp-dialog .hp-words{font-size:15px;line-height:1.35;margin:2px 0 6px}
+ .hp-dialog .hp-origin{padding-top:5px}
+ dialog.hp-dialog .hp-board{gap:6px;padding:8px 5%}
+ .hp-dialog .hp-how{font-size:14px;line-height:1.36}
+ .hp-dialog .hp-canvas{min-height:0;flex:1 0 auto}
+ dialog.hp-dialog .hp-canvas .hp-dial{height:min(36dvh,69vw);min-height:190px}
+ .hp-dialog .hp-grid{width:min(89%,39dvh)}
+ .hp-dialog .hp-trail{margin:7% 0}
+ .hp-dialog .hp-pads{margin-bottom:5%}
+ .hp-dialog .hp-controls button{min-height:39px;padding:5px 9px}
+}
+@media(max-width:730px) and (orientation:portrait) and (max-height:700px){
+ dialog.hp-dialog .hp-canvas .hp-dial{height:31dvh}
+ .hp-dialog .hp-board{padding-bottom:6px}
+ .hp-dialog .hp-eyebrow{font-size:11px}
+ .hp-dialog .hp-ink h2{font-size:20px}
+}
